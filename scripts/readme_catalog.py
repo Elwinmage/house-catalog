@@ -1,7 +1,7 @@
 """Write the lists of the catalog into README.md.
 
 The trees, the objects, the fish, the paths, the terraces, the walls, the copings and the
-fences and the sprinklers of the catalog are listed, with their pictures, between two markers of the
+fences, the sprinklers and the light fittings of the catalog are listed, with their pictures, between two markers of the
 README; the rest of the file is left alone:
 
     <!-- catalog:begin -->
@@ -318,6 +318,28 @@ def sprinklers_table(root: Path) -> list[str]:
     )
 
 
+def lights_table(root: Path) -> list[str]:
+    rows = []
+    entries = folders(root / "lights" / "items")
+    for folder in entries:
+        data = read_json(folder / "light.json")
+        rows.append(
+            [
+                f"{_cell(_name(data, folder.name))}<br>`{folder.name}`",
+                _cell(data.get("brand", "")),
+                data["kind"],
+                f"{_metres(data['height'])} m",
+                f"{_metres(data['width'])} m",
+                data["beam"],
+            ]
+        )
+    rows.sort(key=lambda row: (row[1].lower(), row[2], row[0].lower()))
+    return _details(
+        f"<b>Light fittings</b> ({len(entries)})",
+        _table(["Fitting", "Brand", "Kind", "Height", "Head", "Beam"], rows),
+    )
+
+
 def render(root: Path) -> str:
     """The generated block, markers included."""
     lines = [
@@ -341,6 +363,8 @@ def render(root: Path) -> str:
         *fences_table(root),
         "",
         *sprinklers_table(root),
+        "",
+        *lights_table(root),
         "",
         END,
     ]

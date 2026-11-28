@@ -167,6 +167,16 @@ SPRINKLER = {
     "arc": {"min": 1, "max": 360},
 }
 
+LIGHT = {
+    "name": {"en": "Hue Calla"},
+    "brand": "Philips Hue",
+    "kind": "bollard",
+    "height": 0.77,
+    "width": 0.11,
+    "mast": 0.82,
+    "beam": "down",
+}
+
 
 def dump(path: Path, data: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -219,6 +229,11 @@ def sprinkler() -> dict:
 
 
 @pytest.fixture
+def light() -> dict:
+    return copy.deepcopy(LIGHT)
+
+
+@pytest.fixture
 def root(tmp_path: Path) -> Path:
     """A minimal valid catalog: one entry of each kind, no picture."""
     shutil.copytree(REPO / "schema", tmp_path / "schema")
@@ -231,4 +246,5 @@ def root(tmp_path: Path) -> Path:
     dump(tmp_path / "copings/items/brick/coping.json", COPING)
     dump(tmp_path / "fences/items/mesh/fence.json", FENCE)
     dump(tmp_path / "sprinklers/items/hunter-psu-04-15a/sprinkler.json", SPRINKLER)
+    dump(tmp_path / "lights/items/hue-calla/light.json", LIGHT)
     return tmp_path

@@ -115,3 +115,16 @@ def test_painted_surfaces_join_up_from_one_tile_to_the_next():
             if not joints.get("vary"):
                 units = tile / length
                 assert abs(units - round(units)) < 1e-6, name
+
+
+def test_the_card_finds_its_own_light_fittings_in_the_catalog():
+    """The fittings the card draws by itself keep their ids: the catalog refines them."""
+    fittings = {entry_id(entry) for entry in collect(REPO, "lights")}
+    assert {
+        "spot",
+        "recessed",
+        "stake",
+        "bollard",
+        "lamppost",
+        "wall",
+    } <= fittings

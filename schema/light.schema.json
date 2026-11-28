@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Elwinmage/house-catalog/schema/light.schema.json",
+  "title": "Light fitting (lights/items/<id>/light.json)",
+  "description": "A model of outdoor or indoor light fitting, as a line of spots of the house view uses it: how tall it stands, how wide its head is, how much of its height is a post, and which way it throws its light. The numbers only pre-fill a fitting when a line is drawn: its height, its width and its beam stay the user's to set.",
+  "type": "object",
+  "required": ["name", "kind", "height", "width", "beam"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "Name of the model (Hue Calla). A model name seldom differs from one language to another: English alone is the rule here.",
+      "$ref": "common.schema.json#/$defs/i18n"
+    },
+    "icon": { "$ref": "common.schema.json#/$defs/icon" },
+    "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "brand": {
+      "description": "Maker (Philips Hue, Fumagalli, Roger Pradier). Left out for a model that belongs to none.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "kind": {
+      "description": "What it is: `recessed` sunk into the ground or a ceiling, `spot` sitting on what it is fixed to, `stake` on a spike pushed into the soil, `bollard` a low post along a path, `post` a lamp post, `wall` fixed to a wall.",
+      "enum": ["recessed", "spot", "stake", "bollard", "post", "wall"]
+    },
+    "height": {
+      "description": "How tall it stands over what carries it, in metres (a lamp post: 3; a recessed lens: 0.02).",
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 12
+    },
+    "width": {
+      "description": "Diameter of its head, in metres.",
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1
+    },
+    "mast": {
+      "description": "Share of its height taken by its post, from 0 (no post: the head stands on its own) to 0.95. A lamp post is near 0.9, a bollard 0.8, a spot 0.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.95
+    },
+    "beam": {
+      "description": "Which way it throws its light: `up` a facade, a tree, a wall; `down` a path, a terrace, the ground.",
+      "enum": ["up", "down"]
+    }
+  }
+}

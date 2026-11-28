@@ -35,4 +35,5 @@ SECTIONS: dict[str, dict[str, tuple[str, str]]] = {
     "copings": {"coping": ("items", "coping.json")},
     "fences": {"fence": ("items", "fence.json")},
     "sprinklers": {"sprinkler": ("items", "sprinkler.json")},
+    "lights": {"light": ("items", "light.json")},
 }

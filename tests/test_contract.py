@@ -83,6 +83,7 @@ def test_layout_is_the_one_of_the_client():
         "copings",
         "fences",
         "sprinklers",
+        "lights",
     }
     for section, kinds in LAYOUT.items():
         assert re.fullmatch(r"[a-z_]+", section)

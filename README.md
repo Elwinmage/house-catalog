@@ -535,6 +535,22 @@ own may replace them.
 
 </details>
 
+<details>
+<summary><b>Light fittings</b> (8)</summary>
+
+| Fitting | Brand | Kind | Height | Head | Beam |
+|---|---|---|---|---|---|
+| Bollard<br>`bollard` |  | bollard | 0.7 m | 0.12 m | down |
+| Lamp post<br>`lamppost` |  | post | 3 m | 0.26 m | down |
+| Recessed spot<br>`recessed` |  | recessed | 0.02 m | 0.12 m | up |
+| Spot<br>`spot` |  | spot | 0.1 m | 0.1 m | up |
+| Spike spot<br>`stake` |  | stake | 0.35 m | 0.09 m | up |
+| Wall light<br>`wall` |  | wall | 0.14 m | 0.12 m | up |
+| Hue Calla<br>`hue-calla` | Philips Hue | bollard | 0.77 m | 0.11 m | down |
+| Hue Lily<br>`hue-lily` | Philips Hue | stake | 0.4 m | 0.08 m | up |
+
+</details>
+
 <!-- catalog:end -->
 
 ## Development

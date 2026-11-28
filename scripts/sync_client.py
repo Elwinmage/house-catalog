@@ -67,6 +67,7 @@ TARGETS: dict[str, Target] = {
             "copings",
             "fences",
             "sprinklers",
+            "lights",
         ),
     ),
 }

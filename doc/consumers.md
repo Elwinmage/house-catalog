@@ -9,7 +9,7 @@ contract of [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog)
 ## Releases
 
 Each section (`trees`, `objects`, `pond_fish`, `paths`, `terraces`, `walls`,
-`copings`, `fences`, `sprinklers`) has:
+`copings`, `fences`, `sprinklers`, `lights`) has:
 
 - versioned releases `<section>-<version>` (`trees-2026.11.0`) holding the
   archives that changed in that version: `<kind>.<id>.zip` per entry (flat:
@@ -77,7 +77,7 @@ for section, kinds in house.SECTIONS.items():
 ```
 
 From then on the sections are downloaded from this repository, checked and
-merged like the ones of reeftech-catalog. A new section here (sprinklers, for
+merged like the ones of reeftech-catalog. A new section here (lights, for
 instance) is a change of that file and of the rules, with no change in
 reeftech-catalog.
 

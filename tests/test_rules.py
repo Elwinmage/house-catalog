@@ -45,6 +45,7 @@ def test_validators_cover_the_kinds_only(validators):
     assert sorted(validators) == [
         "coping",
         "fence",
+        "light",
         "object",
         "path",
         "pond_fish",
@@ -690,3 +691,30 @@ def test_a_coping_is_laid_on_a_wall_only(fence, validators):
     # and a fence that says it carries none is whatever it wants to be
     fence |= {"coping": False, "thickness": 0}
     assert report_of("fence", fence, validators).errors == []
+
+
+def test_a_light_on_no_post_cannot_have_one(light, validators):
+    assert report_of("light", light, validators).errors == []
+    light["kind"] = "wall"
+    report = report_of("light", light, validators)
+    assert report.errors == [
+        "lights/items/draft: a wall stands on no post: mast has to be left out, got 0.82"
+    ]
+
+
+def test_a_recessed_light_stands_flush_with_what_carries_it(light, validators):
+    light.update({"kind": "recessed", "mast": 0, "height": 0.4})
+    report = report_of("light", light, validators)
+    assert report.errors == [
+        "lights/items/draft: a recessed fitting stands at most 0.1 m over what "
+        "carries it, got 0.4"
+    ]
+
+
+def test_a_lamp_post_shorter_than_a_bollard_is_a_warning(light, validators):
+    light.update({"kind": "post", "height": 0.9})
+    report = report_of("light", light, validators)
+    assert report.errors == []
+    assert report.warnings == [
+        "lights/items/draft: a lamp post under 1.5 m is a bollard, got 0.9"
+    ]

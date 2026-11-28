@@ -1608,7 +1608,7 @@ PICTURES = {
     "wall": wall_pictures,
     "coping": coping_pictures,
     "fence": fence_pictures,
-    # no sprinkler: a model is picked from a list of names, under its icon
+    # no sprinkler and no light: a model is picked from a list of names, under its icon
 }
 
 

@@ -61,6 +61,12 @@ COPING_WALL = 0.4
 COPING_OVERHANG = 0.03
 #: Thinnest fence a coping can be laid on (a wall), in metres
 COPING_MIN_THICKNESS = 0.1
+#: Kinds of light fitting that stand on a post
+LIGHT_ON_POST = ("stake", "bollard", "post")
+#: Tallest a recessed fitting stands over what carries it, in metres
+LIGHT_RECESSED_MAX = 0.1
+#: Shortest a lamp post stands, in metres
+LIGHT_POST_MIN = 1.5
 
 #: Descriptor file of each kind of entry
 DESCRIPTORS = {
@@ -73,6 +79,7 @@ DESCRIPTORS = {
     "coping": "coping.json",
     "fence": "fence.json",
     "sprinkler": "sprinkler.json",
+    "light": "light.json",
 }
 #: Folder of each kind, from the root of the repository
 FOLDERS = {
@@ -85,6 +92,7 @@ FOLDERS = {
     "coping": "copings/items",
     "fence": "fences/items",
     "sprinkler": "sprinklers/items",
+    "light": "lights/items",
 }
 
 
@@ -115,6 +123,7 @@ class Context:
     copings: dict[str, dict[str, Any]] = field(default_factory=dict)
     fences: dict[str, dict[str, Any]] = field(default_factory=dict)
     sprinklers: dict[str, dict[str, Any]] = field(default_factory=dict)
+    lights: dict[str, dict[str, Any]] = field(default_factory=dict)
 
 
 def where_of(kind: str, entry_id: str) -> str:
@@ -591,6 +600,31 @@ def _check_sprinkler(report, where, entry_id, data, files, ctx) -> None:
     # (no picture is asked for: a model is picked from a list of names, under its icon)
 
 
+def _check_light(report, where, entry_id, data, files, ctx) -> None:
+    # (the name of a model is a proper noun: no translation is asked for)
+    kind = data["kind"]
+    mast = data.get("mast", 0)
+    # only a fitting carried by a post has one: a recessed lens or a wall light stands on what it is fixed to
+    if mast and kind not in LIGHT_ON_POST:
+        report.error(
+            where,
+            f"a {kind} stands on no post: mast has to be left out, got {mast}",
+        )
+    if kind == "recessed" and data["height"] > LIGHT_RECESSED_MAX:
+        report.error(
+            where,
+            f"a recessed fitting stands at most {LIGHT_RECESSED_MAX} m over what "
+            f"carries it, got {data['height']}",
+        )
+    # a lamp post under knee height is a bollard, and the view would draw it as a stick
+    if kind == "post" and data["height"] < LIGHT_POST_MIN:
+        report.warn(
+            where,
+            f"a lamp post under {LIGHT_POST_MIN} m is a bollard, got {data['height']}",
+        )
+    # (no picture is asked for: a model is picked from a list of names, under its icon)
+
+
 _RULES = {
     "tree": _check_tree,
     "object": _check_object,
@@ -601,6 +635,7 @@ _RULES = {
     "coping": _check_coping,
     "fence": _check_fence,
     "sprinkler": _check_sprinkler,
+    "light": _check_light,
 }
 #: Group of `Context` the accepted entries of each kind join
 _GROUPS = {
@@ -613,6 +648,7 @@ _GROUPS = {
     "coping": "copings",
     "fence": "fences",
     "sprinkler": "sprinklers",
+    "light": "lights",
 }
 
 

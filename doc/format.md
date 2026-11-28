@@ -301,6 +301,27 @@ stay the user's to set, between the bounds the model gives.
 A model is picked from a list of names, under its icon: these entries carry no
 picture, and none is drawn for them.
 
+## Light fittings
+
+A model of light fitting, as a line of spots of the house view uses it. The
+numbers only pre-fill a fitting when a line is drawn: its height, the width of
+its head and the way its beam goes stay the user's to set.
+
+| Field | Meaning |
+|---|---|
+| `brand` | Maker (Philips Hue, Fumagalli, Roger Pradier). Left out for a model that belongs to none. |
+| `kind` | What it is: `recessed` sunk into the ground or a ceiling, `spot` sitting on what it is fixed to, `stake` on a spike pushed into the soil, `bollard` a low post along a path, `post` a lamp post, `wall` fixed to a wall. |
+| `height` | How tall it stands over what carries it, in metres. A recessed fitting stays under 0.1 m; a lamp post under 1.5 m is a bollard. |
+| `width` | Diameter of its head, in metres. |
+| `mast` | Share of that height taken by its post, 0 to 0.95. Only a `stake`, a `bollard` or a `post` has one. |
+| `beam` | Which way it throws its light: `up` a facade, a tree, a wall; `down` a path, a terrace, the ground. |
+
+Like the sprinklers, a fitting is picked from a list of names under its icon:
+these entries carry no picture either. The six ids the card draws by itself —
+`spot`, `recessed`, `stake`, `bollard`, `lamppost`, `wall` — are in the catalog
+too: an entry of the same id refines the one the card holds, any other id is a
+model added to the list.
+
 ## Shared fields
 
 | Field | Meaning |
