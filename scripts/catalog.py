@@ -37,7 +37,9 @@ class Entry:
     """One release unit: a set of files archived together."""
 
     name: str  # release entry name, e.g. "tree.oak"
-    kind: str  # tree | object | pond_fish | path | terrace | wall | coping | fence
+    # tree | object | pond_fish | path | terrace | wall | coping | fence |
+    # sprinkler | light
+    kind: str
     files: dict[str, Path] = field(default_factory=dict)  # archive name -> path
 
     def content_hash(self) -> str:

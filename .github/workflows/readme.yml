@@ -5,6 +5,9 @@ name: README lists
 # contributor only adds the folder of an entry, and two open pull requests never
 # conflict on the README.
 #
+# The paths cannot be read from client/house_catalog_sections.py (GitHub
+# needs them before the checkout): a new section is named here as well.
+#
 # The push below needs the branch rules of 'main' to let github-actions[bot]
 # push directly (or to be bypassed by it).
 
@@ -20,6 +23,8 @@ on:
       - "walls/**"
       - "copings/**"
       - "fences/**"
+      - "sprinklers/**"
+      - "lights/**"
       - "scripts/catalog.py"
       - "scripts/readme_catalog.py"
   workflow_dispatch:

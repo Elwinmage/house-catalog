@@ -18,7 +18,23 @@ on:
         required: true
         type: choice
         default: all
-        options: [all, trees, objects, pond_fish, paths, terraces, walls, copings, fences]
+        # GitHub cannot fill a choice list by itself: a new section of
+        # client/house_catalog_sections.py has to be named here (and in the
+        # paths of readme.yml). Everything else reads the sections from it.
+        options:
+          [
+            all,
+            trees,
+            objects,
+            pond_fish,
+            paths,
+            terraces,
+            walls,
+            copings,
+            fences,
+            sprinklers,
+            lights,
+          ]
       version:
         description: "Release version (ex: 2026.11.0)"
         required: true
@@ -53,12 +69,32 @@ jobs:
         id: sections
         env:
           SECTION: ${{ inputs.section }}
+        # The sections come from client/house_catalog_sections.py, the one
+        # description the catalog and its tools share: a section added there is
+        # published by 'all' without a change here. A name that is not one of
+        # them stops the run instead of releasing nothing.
         run: |
-          if [ "$SECTION" = all ]; then
-            echo 'sections=["trees","objects","pond_fish","paths","terraces","walls","copings","fences"]' >> "$GITHUB_OUTPUT"
-          else
-            echo "sections=[\"$SECTION\"]" >> "$GITHUB_OUTPUT"
-          fi
+          python - <<'PY'
+          import json
+          import os
+          import sys
+
+          sys.path.insert(0, "scripts")
+          from catalog import SECTIONS
+
+          section = os.environ["SECTION"]
+          if section == "all":
+              sections = list(SECTIONS)
+          elif section in SECTIONS:
+              sections = [section]
+          else:
+              print(f"::error::Unknown section {section!r}; known: {', '.join(SECTIONS)}")
+              raise SystemExit(1)
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"sections={json.dumps(sections)}\n")
+          print("Publishing:", ", ".join(sections))
+          PY
 
   release:
     needs: check
