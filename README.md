@@ -394,10 +394,12 @@ own may replace them.
 </details>
 
 <details>
-<summary><b>Fish</b> (1)</summary>
+<summary><b>Fish</b> (3)</summary>
 
 |  | Id | Fish | Scientific name | Length | Varieties |
 |---|---|---|---|---|---|
+| <img src="pond_fish/items/comet/thumb.webp" width="48" alt=""> | `comet` | Comet goldfish | <i>Carassius auratus 'Comet'</i> | 0.18 m (0.07-0.3) | orange, sarasa, yellow, white, shubunkin |
+| <img src="pond_fish/items/goldfish/thumb.webp" width="48" alt=""> | `goldfish` | Common goldfish | <i>Carassius auratus</i> | 0.25 m (0.08-0.4) | orange, sarasa, yellow, white, red-cap, black |
 | <img src="pond_fish/items/koi/thumb.webp" width="48" alt=""> | `koi` | Koi carp | <i>Cyprinus rubrofuscus</i> | 0.5 m (0.15-0.9) | kohaku, sanke, showa, tancho, benigoi, yamabuki-ogon, platinum-ogon, kigoi, chagoi, asagi, karasugoi |
 
 </details>
