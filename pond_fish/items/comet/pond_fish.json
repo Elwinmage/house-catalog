@@ -1,0 +1,128 @@
+{
+  "name": {
+    "en": "Comet goldfish",
+    "fr": "Poisson rouge comète",
+    "de": "Kometenschweif-Goldfisch",
+    "es": "Carpín cometa",
+    "it": "Pesce rosso cometa",
+    "pl": "Karaś złocisty kometa",
+    "pt": "Peixe-vermelho cometa",
+    "nl": "Komeetgoudvis"
+  },
+  "latin": "Carassius auratus 'Comet'",
+  "icon": "mdi:fish",
+  "length": {
+    "default": 0.18,
+    "min": 0.07,
+    "max": 0.3
+  },
+  "body": {
+    "width": 0.12,
+    "height": 0.16,
+    "tail": 0.38,
+    "fins": "long"
+  },
+  "swim": {
+    "speed": 0.3,
+    "depth": "surface",
+    "school": true
+  },
+  "varieties": [
+    {
+      "id": "orange",
+      "name": {
+        "en": "Orange red",
+        "fr": "Rouge orangé",
+        "de": "Orangerot",
+        "es": "Rojo anaranjado",
+        "it": "Rosso arancio",
+        "pl": "Pomarańczowoczerwony",
+        "pt": "Vermelho-alaranjado",
+        "nl": "Oranjerood"
+      },
+      "base": "#e4651b",
+      "belly": "#f0a257"
+    },
+    {
+      "id": "sarasa",
+      "name": {
+        "en": "Sarasa (red and white)",
+        "fr": "Sarasa (rouge et blanc)",
+        "de": "Sarasa (rot und weiß)",
+        "es": "Sarasa (rojo y blanco)",
+        "it": "Sarasa (rosso e bianco)",
+        "pl": "Sarasa (czerwono-biały)",
+        "pt": "Sarasa (vermelho e branco)",
+        "nl": "Sarasa (rood en wit)"
+      },
+      "base": "#f4f0e8",
+      "patches": [
+        {
+          "color": "#cf3418",
+          "amount": 0.5,
+          "size": "large",
+          "where": "back"
+        }
+      ]
+    },
+    {
+      "id": "yellow",
+      "name": {
+        "en": "Lemon yellow",
+        "fr": "Jaune citron",
+        "de": "Zitronengelb",
+        "es": "Amarillo limón",
+        "it": "Giallo limone",
+        "pl": "Cytrynowożółty",
+        "pt": "Amarelo-limão",
+        "nl": "Citroengeel"
+      },
+      "base": "#e9c73c"
+    },
+    {
+      "id": "white",
+      "name": {
+        "en": "White",
+        "fr": "Blanc",
+        "de": "Weiß",
+        "es": "Blanco",
+        "it": "Bianco",
+        "pl": "Biały",
+        "pt": "Branco",
+        "nl": "Wit"
+      },
+      "base": "#ece9e2"
+    },
+    {
+      "id": "shubunkin",
+      "name": {
+        "en": "Shubunkin (calico)",
+        "fr": "Shubunkin (calico)",
+        "de": "Shubunkin (Calico)",
+        "es": "Shubunkin (calicó)",
+        "it": "Shubunkin (calicò)",
+        "pl": "Shubunkin (calico)",
+        "pt": "Shubunkin (calico)",
+        "nl": "Shubunkin (calico)"
+      },
+      "base": "#b6c4cc",
+      "patches": [
+        {
+          "color": "#d6531c",
+          "amount": 0.3,
+          "size": "medium"
+        },
+        {
+          "color": "#26242a",
+          "amount": 0.2,
+          "size": "small"
+        },
+        {
+          "color": "#f0f0ea",
+          "amount": 0.2,
+          "size": "medium"
+        }
+      ]
+    }
+  ]
+}
