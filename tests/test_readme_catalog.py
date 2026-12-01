@@ -171,3 +171,147 @@ def test_command(root: Path, capsys):
     readme.write_text(readme_catalog.END, encoding="utf-8")
     assert readme_catalog.main(args) == 1
     assert "markers" in capsys.readouterr().err
+
+
+def test_every_language_has_every_label():
+    keys = set(readme_catalog.TEXTS["en"])
+    assert set(readme_catalog.TEXTS) == {"en", *readme_catalog.LANGUAGES}
+    for lang, table in readme_catalog.TEXTS.items():
+        assert set(table) == keys, lang
+        assert all(table.values()), lang
+        # the sentences keep the place of what they are filled with
+        assert "{size}" in table["irregular"] and "{size}" in table["units"], lang
+        assert "{pattern}" in table["see_through"], lang
+
+
+def test_label_fallbacks():
+    assert readme_catalog._t("fr", "trees") == "Arbres"
+    # an unknown language reads English, an unknown key gives the default
+    assert readme_catalog._t("xx", "trees") == "Trees"
+    assert readme_catalog._t("fr", "tree.bushy", "bushy") == "bushy"
+    assert readme_catalog._t("fr", "nothing") == "nothing"
+    assert readme_catalog._header("de", "", "tree", "height") == ["", "Baum", "Höhe"]
+
+
+def test_tables_in_french(root: Path):
+    (root / "trees/items/oak/thumb.webp").write_bytes(b"x")
+    dump(
+        root / "trees/items/oak/tree.json",
+        TREE | {"name": {"en": "Oak", "fr": "Chêne"}},
+    )
+    seasons = {key: value for key, value in TREE["seasons"].items() if key != "winter"}
+    dump(
+        root / "trees/items/fig/tree.json",
+        TREE | {"name": {"en": "Fig"}, "seasons": seasons},
+    )
+    block = readme_catalog.render(root, "fr", "../../")
+    assert "<summary><b>Arbres</b> (2)</summary>" in block
+    assert (
+        "|  | Arbre | Nom botanique | Forme | Feuillage | Hauteur | Saisons |" in block
+    )
+    # the picture is found from doc/fr, the name is the French one
+    assert (
+        '| <img src="../../trees/items/oak/thumb.webp" width="48" alt=""> '
+        "| Chêne<br>`oak` | <i>Quercus robur</i> | arrondi | caduc | 9 m (4-25) "
+        "| 4 saisons |"
+    ) in block
+    # no French name: the English one
+    assert (
+        "|  | Fig<br>`fig` | <i>Quercus robur</i> | arrondi | caduc | 9 m (4-25) "
+        "| printemps, été, automne |"
+    ) in block
+    assert "|  | `stool` | Stool | assise | 0.3 x 0.3 x 0.45 m | 2 |" in block
+    assert "|  | Gravel<br>`gravel` | surface | d'un seul tenant |" in block
+    assert "| éléments de 2.4 x 0.15 m | 0.12 m |" in block
+    assert "| éléments de 0.3 x 0.2 m, irréguliers | oui |" in block
+    assert "| ajourée (grillage) | 1.5 m (0.5-3) | 0 m | oui |  |" in block
+    assert "| Arroseur | Marque | Jet | Portée | Arc |" in block
+    assert "| Hunter | tuyère | 4.6 m (3.4-4.6) | 1-360° |" in block
+    assert "| Philips Hue | borne | 0.77 m | 0.11 m | vers le bas |" in block
+    # the English block is the one written without a language
+    assert readme_catalog.render(root, "en") == readme_catalog.render(root)
+
+
+def test_paths_and_fences_in_french(root: Path):
+    surface = PATH["surface"]
+    dump(
+        root / "paths/items/pavers/path.json",
+        PATH | {"surface": surface | {"joints": {"cell": [0.1, 0.2]}}},
+    )
+    dump(
+        root / "paths/items/tracks/path.json",
+        PATH | {"surface": surface | {"wheels": {"width": 0.5, "gap": 1.2}}},
+    )
+    stones = {key: value for key, value in PATH.items() if key != "surface"}
+    dump(
+        root / "paths/items/stones/path.json",
+        stones
+        | {
+            "kind": "module",
+            "module": {"shapes": ["round", "half-moon"], "color": "#888888"},
+        },
+    )
+    dump(
+        root / "terraces/items/crazy/terrace.json",
+        TERRACE
+        | {
+            "surface": TERRACE["surface"]
+            | {"joints": {"cell": [0.4, 0.6], "pattern": "irregular"}}
+        },
+    )
+    hedge = {key: value for key, value in FENCE.items() if key not in ("open", "posts")}
+    dump(root / "fences/items/hedge/fence.json", hedge | {"foliage": {"amount": 1}})
+    dump(root / "fences/items/wall/fence.json", hedge | {"coping": True})
+    block = readme_catalog.render(root, "fr")
+    assert "| surface | éléments posés |" in block
+    assert "| surface | bandes de roulement |" in block
+    assert "| module | rond, demi-lune |" in block
+    assert "| pierres irrégulières, environ 0.6 x 0.4 m |" in block
+    assert "| haie | 1.5 m (0.5-3) |" in block
+    assert "| pleine | 1.5 m (0.5-3) |" in block
+
+
+def test_targets_are_the_readmes_that_exist(root: Path):
+    assert readme_catalog.targets(root) == [(root / "README.md", "en", "")]
+    for lang in ("nl", "fr"):
+        (root / "doc" / lang).mkdir(parents=True)
+        (root / "doc" / lang / f"README.{lang}.md").write_text("", encoding="utf-8")
+    # in the order of LANGUAGES, each with the way back to the root
+    assert readme_catalog.targets(root) == [
+        (root / "README.md", "en", ""),
+        (root / "doc/fr/README.fr.md", "fr", "../../"),
+        (root / "doc/nl/README.nl.md", "nl", "../../"),
+    ]
+
+
+def test_command_refreshes_the_translations(root: Path, capsys):
+    (root / "trees/items/oak/thumb.webp").write_bytes(b"x")
+    readme = root / "README.md"
+    readme.write_text("# Catalog\n", encoding="utf-8")
+    french = root / "doc/fr/README.fr.md"
+    french.parent.mkdir(parents=True)
+    french.write_text("# Catalogue\n", encoding="utf-8")
+    args = ["--root", str(root)]
+
+    assert readme_catalog.main([*args, "--check"]) == 1
+    err = capsys.readouterr().err
+    assert "README.md is not up to date" in err
+    assert "doc/fr/README.fr.md is not up to date" in err
+
+    assert readme_catalog.main(args) == 0
+    out = capsys.readouterr().out
+    assert "README.md updated" in out and "doc/fr/README.fr.md updated" in out
+    text = french.read_text(encoding="utf-8")
+    assert "## Contenu du catalogue" in text and "<b>Arbres</b> (1)" in text
+    assert 'src="../../trees/items/oak/thumb.webp"' in text
+    assert 'src="trees/items/oak/thumb.webp"' in readme.read_text(encoding="utf-8")
+    assert readme_catalog.main([*args, "--check"]) == 0
+
+    # one broken file is reported, the others are still refreshed
+    readme.write_text(readme_catalog.END, encoding="utf-8")
+    french.write_text("# Catalogue\n", encoding="utf-8")
+    assert readme_catalog.main(args) == 1
+    captured = capsys.readouterr()
+    assert "README.md: " in captured.err and "markers" in captured.err
+    assert "doc/fr/README.fr.md updated" in captured.out
+    assert "<b>Arbres</b> (1)" in french.read_text(encoding="utf-8")
