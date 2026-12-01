@@ -73,6 +73,15 @@ sprinklers/
   items/<sprinkler_id>/
     sprinkler.json              name, brand, what it throws, reach, arc
                                 (no picture: a model is picked by name, under its icon)
+lights/
+  items/<light_id>/
+    light.json                  name, brand, kind, height, head, beam
+                                (no picture: a model is picked by name, under its icon)
+solar/
+  items/<solar_panel_id>/
+    solar_panel.json            name, brand, size standing up, nominal power,
+                                colours of the face and of the frame
+                                (no picture: a model is picked by name, under its icon)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -550,6 +559,22 @@ own may replace them.
 | Wall light<br>`wall` |  | wall | 0.14 m | 0.12 m | up |
 | Hue Calla<br>`hue-calla` | Philips Hue | bollard | 0.77 m | 0.11 m | down |
 | Hue Lily<br>`hue-lily` | Philips Hue | stake | 0.4 m | 0.08 m | up |
+
+</details>
+
+<details>
+<summary><b>Solar panels</b> (8)</summary>
+
+| Module | Brand | Size | Power | Efficiency |
+|---|---|---|---|---|
+| 108 half-cells (1.76 × 1.13 m)<br>`half-cells-108` |  | 1.13 × 1.76 m | 430 Wp | 22% |
+| 108 half-cells, all black (1.76 × 1.13 m)<br>`half-cells-108-black` |  | 1.13 × 1.76 m | 420 Wp | 21% |
+| 120 half-cells (1.77 × 1.04 m)<br>`half-cells-120` |  | 1.04 × 1.76 m | 400 Wp | 22% |
+| 132 half-cells (1.72 × 1.13 m)<br>`half-cells-132` |  | 1.13 × 1.72 m | 415 Wp | 21% |
+| 144 half-cells (2.38 × 1.10 m)<br>`half-cells-144` |  | 1.1 × 2.38 m | 545 Wp | 21% |
+| 36 cells (1.20 × 0.54 m)<br>`cells-36` |  | 0.54 × 1.2 m | 100 Wp | 15% |
+| 60 cells (1.65 × 0.99 m)<br>`cells-60` |  | 0.99 × 1.65 m | 320 Wp | 20% |
+| 72 cells (1.96 × 0.99 m)<br>`cells-72` |  | 0.99 × 1.96 m | 390 Wp | 20% |
 
 </details>
 

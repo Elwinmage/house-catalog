@@ -167,6 +167,14 @@ SPRINKLER = {
     "arc": {"min": 1, "max": 360},
 }
 
+SOLAR_PANEL = {
+    "name": {"en": "108 half-cells (1.76 \u00d7 1.13 m)"},
+    "icon": "mdi:solar-panel",
+    "width": 1.134,
+    "height": 1.762,
+    "power": 430,
+}
+
 LIGHT = {
     "name": {"en": "Hue Calla"},
     "brand": "Philips Hue",
@@ -234,6 +242,11 @@ def light() -> dict:
 
 
 @pytest.fixture
+def solar_panel() -> dict:
+    return copy.deepcopy(SOLAR_PANEL)
+
+
+@pytest.fixture
 def root(tmp_path: Path) -> Path:
     """A minimal valid catalog: one entry of each kind, no picture."""
     shutil.copytree(REPO / "schema", tmp_path / "schema")
@@ -247,4 +260,5 @@ def root(tmp_path: Path) -> Path:
     dump(tmp_path / "fences/items/mesh/fence.json", FENCE)
     dump(tmp_path / "sprinklers/items/hunter-psu-04-15a/sprinkler.json", SPRINKLER)
     dump(tmp_path / "lights/items/hue-calla/light.json", LIGHT)
+    dump(tmp_path / "solar/items/half-cells-108/solar_panel.json", SOLAR_PANEL)
     return tmp_path

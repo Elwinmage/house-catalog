@@ -67,6 +67,9 @@ LIGHT_ON_POST = ("stake", "bollard", "post")
 LIGHT_RECESSED_MAX = 0.1
 #: Shortest a lamp post stands, in metres
 LIGHT_POST_MIN = 1.5
+#: How efficient a photovoltaic module may be, its power over its area (1000 W/m² of sun):
+#: outside these bounds, the size or the power of the entry is wrong
+PANEL_EFFICIENCY = (0.05, 0.33)
 
 #: Descriptor file of each kind of entry
 DESCRIPTORS = {
@@ -80,6 +83,7 @@ DESCRIPTORS = {
     "fence": "fence.json",
     "sprinkler": "sprinkler.json",
     "light": "light.json",
+    "solar_panel": "solar_panel.json",
 }
 #: Folder of each kind, from the root of the repository
 FOLDERS = {
@@ -93,6 +97,7 @@ FOLDERS = {
     "fence": "fences/items",
     "sprinkler": "sprinklers/items",
     "light": "lights/items",
+    "solar_panel": "solar/items",
 }
 
 
@@ -124,6 +129,7 @@ class Context:
     fences: dict[str, dict[str, Any]] = field(default_factory=dict)
     sprinklers: dict[str, dict[str, Any]] = field(default_factory=dict)
     lights: dict[str, dict[str, Any]] = field(default_factory=dict)
+    solar_panels: dict[str, dict[str, Any]] = field(default_factory=dict)
 
 
 def where_of(kind: str, entry_id: str) -> str:
@@ -625,6 +631,27 @@ def _check_light(report, where, entry_id, data, files, ctx) -> None:
     # (no picture is asked for: a model is picked from a list of names, under its icon)
 
 
+def _check_solar_panel(report, where, entry_id, data, files, ctx) -> None:
+    # (the name of a model is a proper noun: no translation is asked for)
+    width, height, power = data["width"], data["height"], data["power"]
+    # a module is given standing up: a field lays it on its side when the user asks for it
+    if height < width:
+        report.error(
+            where,
+            f"a module is given standing up: height has to be its long side, "
+            f"got {width} x {height} m",
+        )
+    efficiency = power / (width * height * 1000)
+    low, high = PANEL_EFFICIENCY
+    if not low <= efficiency <= high:
+        report.error(
+            where,
+            f"{power} W over {width} x {height} m is {efficiency:.0%} efficient, "
+            f"outside {low:.0%}-{high:.0%}: check the size or the power",
+        )
+    # (no picture is asked for: a model is picked from a list of names, under its icon)
+
+
 _RULES = {
     "tree": _check_tree,
     "object": _check_object,
@@ -636,6 +663,7 @@ _RULES = {
     "fence": _check_fence,
     "sprinkler": _check_sprinkler,
     "light": _check_light,
+    "solar_panel": _check_solar_panel,
 }
 #: Group of `Context` the accepted entries of each kind join
 _GROUPS = {
@@ -649,6 +677,7 @@ _GROUPS = {
     "fence": "fences",
     "sprinkler": "sprinklers",
     "light": "lights",
+    "solar_panel": "solar_panels",
 }
 
 

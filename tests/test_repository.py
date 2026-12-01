@@ -96,6 +96,18 @@ def test_the_card_finds_its_own_sprinklers_in_the_catalog():
     } <= heads
 
 
+def test_the_card_finds_its_own_solar_panels_in_the_catalog():
+    """The module formats the card knew before the catalog keep their ids."""
+    modules = {entry_id(entry) for entry in collect(REPO, "solar")}
+    assert {
+        "cells-60",
+        "cells-72",
+        "half-cells-108",
+        "half-cells-120",
+        "half-cells-144",
+    } <= modules
+
+
 def test_painted_surfaces_join_up_from_one_tile_to_the_next():
     """A whole number of rows in a tile (even when staggered), and of even units."""
     for section in SURROUNDINGS:

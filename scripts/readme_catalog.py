@@ -1,7 +1,7 @@
 """Write the lists of the catalog into README.md.
 
 The trees, the objects, the fish, the paths, the terraces, the walls, the copings and the
-fences, the sprinklers and the light fittings of the catalog are listed, with their pictures, between two markers of the
+fences, the sprinklers, the light fittings and the solar panels of the catalog are listed, with their pictures, between two markers of the
 README; the rest of the file is left alone:
 
     <!-- catalog:begin -->
@@ -340,6 +340,29 @@ def lights_table(root: Path) -> list[str]:
     )
 
 
+def solar_table(root: Path) -> list[str]:
+    rows = []
+    entries = folders(root / "solar" / "items")
+    for folder in entries:
+        data = read_json(folder / "solar_panel.json")
+        power = data["power"]
+        area = data["width"] * data["height"]
+        rows.append(
+            [
+                f"{_cell(_name(data, folder.name))}<br>`{folder.name}`",
+                _cell(data.get("brand", "")),
+                f"{_metres(data['width'])} \u00d7 {_metres(data['height'])} m",
+                f"{power:g} Wp",
+                f"{power / (area * 1000):.0%}",
+            ]
+        )
+    rows.sort(key=lambda row: (row[1].lower(), row[0].lower()))
+    return _details(
+        f"<b>Solar panels</b> ({len(entries)})",
+        _table(["Module", "Brand", "Size", "Power", "Efficiency"], rows),
+    )
+
+
 def render(root: Path) -> str:
     """The generated block, markers included."""
     lines = [
@@ -365,6 +388,8 @@ def render(root: Path) -> str:
         *sprinklers_table(root),
         "",
         *lights_table(root),
+        "",
+        *solar_table(root),
         "",
         END,
     ]

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Elwinmage/house-catalog/schema/solar_panel.schema.json",
+  "title": "Solar panel (solar/items/<id>/solar_panel.json)",
+  "description": "A model of photovoltaic module, as a field of panels of the house view draws it: the size of the module standing up, its nominal power, and the colours of its face and of its frame. The numbers only pre-fill a field when it is placed: how many rows and columns it holds stays the user's to set. A module is picked from a list of names, so it asks for no picture.",
+  "type": "object",
+  "required": ["name", "width", "height", "power"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "Name of the model (108 half-cells, Maxeon 3). A model name seldom differs from one language to another: English alone is the rule here.",
+      "$ref": "common.schema.json#/$defs/i18n"
+    },
+    "icon": { "$ref": "common.schema.json#/$defs/icon" },
+    "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "brand": {
+      "description": "Maker (SunPower, Trina, DMEGC). Left out for a generic format, which belongs to none.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "width": {
+      "description": "Width of the module standing up, in metres: its short side (a field lays it on its side when asked to).",
+      "type": "number",
+      "exclusiveMinimum": 0.2,
+      "maximum": 2.5
+    },
+    "height": {
+      "description": "Height of the module standing up, in metres: its long side, down the slope of the roof.",
+      "type": "number",
+      "exclusiveMinimum": 0.3,
+      "maximum": 3.0
+    },
+    "power": {
+      "description": "Nominal power of the module in watts (Wp, at standard test conditions): what the colour of the panel in the view is a share of.",
+      "type": "number",
+      "exclusiveMinimum": 5,
+      "maximum": 1200
+    },
+    "face": {
+      "description": "Colour of the cells seen from the front (a dark blue, a black for an all-black module). The resting colour of the view when it is left out.",
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "frame": {
+      "description": "Colour of the frame around the module (an aluminium grey, a black for a black frame).",
+      "$ref": "common.schema.json#/$defs/color"
+    }
+  }
+}

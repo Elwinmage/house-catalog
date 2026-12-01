@@ -49,6 +49,7 @@ def test_validators_cover_the_kinds_only(validators):
         "object",
         "path",
         "pond_fish",
+        "solar_panel",
         "sprinkler",
         "terrace",
         "tree",
@@ -665,6 +666,29 @@ def test_a_sprinkler_that_can_only_be_a_full_circle_is_a_warning(sprinkler, vali
             "this head can only be a full circle"
         ],
     )
+
+
+def test_a_solar_panel_stands_up_and_makes_a_believable_power(solar_panel, validators):
+    assert report_of("solar_panel", solar_panel, validators).errors == []
+    # a model asks for no picture and no translation: a name is a proper noun
+    bare = report_of(
+        "solar_panel", solar_panel, validators, files={"solar_panel.json": 400}
+    )
+    assert (bare.errors, bare.warnings) == ([], [])
+
+    lying = solar_panel | {"width": 1.762, "height": 1.134}
+    assert report_of("solar_panel", lying, validators).errors == [
+        "solar/items/draft: a module is given standing up: height has to be its "
+        "long side, got 1.762 x 1.134 m"
+    ]
+
+
+@pytest.mark.parametrize("power", [60, 900])
+def test_a_solar_panel_of_an_unlikely_power_is_refused(solar_panel, validators, power):
+    solar_panel["power"] = power
+    report = report_of("solar_panel", solar_panel, validators)
+    assert len(report.errors) == 1
+    assert "efficient" in report.errors[0]
 
 
 def test_a_coping_is_laid_on_a_wall_only(fence, validators):
