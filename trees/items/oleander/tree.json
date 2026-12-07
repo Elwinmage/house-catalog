@@ -1,0 +1,66 @@
+{
+  "name": {
+    "en": "Oleander",
+    "fr": "Laurier-rose",
+    "de": "Oleander",
+    "es": "Adelfa",
+    "it": "Oleandro",
+    "pl": "Oleander pospolity",
+    "pt": "Loendro",
+    "nl": "Oleander"
+  },
+  "latin": "Nerium oleander",
+  "icon": "mdi:leaf",
+  "keywords": [
+    "oleander",
+    "laurier rose",
+    "nerium",
+    "adelfa",
+    "oleandro",
+    "loendro",
+    "rose bay"
+  ],
+  "shape": "round",
+  "evergreen": true,
+  "height": {
+    "default": 3,
+    "min": 1,
+    "max": 6
+  },
+  "crown_radius": 1.5,
+  "trunk": {
+    "height": 0.3,
+    "radius": 0.07,
+    "color": "#8a8272"
+  },
+  "seasons": {
+    "spring": {
+      "foliage": "#4f7a4c",
+      "flowers": {
+        "color": "#ee82a8",
+        "amount": 0.15
+      }
+    },
+    "summer": {
+      "foliage": "#48734a",
+      "flowers": {
+        "color": "#ee82a8",
+        "amount": 0.6
+      },
+      "fallen": {
+        "color": "#f3b3c9",
+        "amount": 0.2
+      }
+    },
+    "autumn": {
+      "foliage": "#456e47",
+      "flowers": {
+        "color": "#ee82a8",
+        "amount": 0.25
+      }
+    },
+    "winter": {
+      "foliage": "#426844"
+    }
+  }
+}

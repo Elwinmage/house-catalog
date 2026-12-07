@@ -1,0 +1,83 @@
+{
+  "name": {
+    "en": "Judas tree",
+    "fr": "Arbre de Judée",
+    "de": "Judasbaum",
+    "es": "Árbol del amor",
+    "it": "Albero di Giuda",
+    "pl": "Judaszowiec południowy",
+    "pt": "Olaia",
+    "nl": "Judasboom"
+  },
+  "latin": "Cercis siliquastrum",
+  "icon": "mdi:tree",
+  "keywords": [
+    "judas tree",
+    "redbud",
+    "arbre de judee",
+    "gainier",
+    "cercis",
+    "judasbaum",
+    "arbol del amor",
+    "arbol de judas",
+    "ciclamor",
+    "albero di giuda",
+    "judaszowiec",
+    "olaia",
+    "judasboom"
+  ],
+  "shape": "round",
+  "evergreen": false,
+  "height": {
+    "default": 6,
+    "min": 3,
+    "max": 10
+  },
+  "crown_radius": 3,
+  "trunk": {
+    "height": 1.5,
+    "radius": 0.16,
+    "color": "#3f3532"
+  },
+  "seasons": {
+    "spring": {
+      "foliage": "#a8cf7a",
+      "density": 0.3,
+      "flowers": {
+        "color": "#d65fa3",
+        "amount": 0.9
+      },
+      "fallen": {
+        "color": "#e39bc4",
+        "amount": 0.4
+      }
+    },
+    "summer": {
+      "foliage": "#5c9455",
+      "fruits": {
+        "color": "#8a4a52",
+        "amount": 0.3
+      }
+    },
+    "autumn": {
+      "foliage": "#d9b83a",
+      "density": 0.7,
+      "fruits": {
+        "color": "#6b4636",
+        "amount": 0.35
+      },
+      "fallen": {
+        "color": "#cfa93a",
+        "amount": 0.45
+      }
+    },
+    "winter": {
+      "foliage": "#5a4a40",
+      "density": 0,
+      "fruits": {
+        "color": "#5a4032",
+        "amount": 0.3
+      }
+    }
+  }
+}
