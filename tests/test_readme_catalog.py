@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import pytest
-from conftest import FENCE, PATH, TERRACE, TREE, WALL, dump
+from conftest import FENCE, PATH, TERRACE, TREE, VEHICLE, WALL, dump
 
 import readme_catalog
 
@@ -132,6 +132,21 @@ def test_the_terraces_walls_and_fences_tables(root: Path):
     assert TERRACE["thickness"] == 0.12 and "coping" in WALL
 
 
+def test_the_vehicles_table(root: Path):
+    dump(
+        root / "vehicles/items/convertible/vehicle.json",
+        VEHICLE | {"name": {"en": "Convertible"}, "roof": "soft"},
+    )
+    block = readme_catalog.render(root)
+    assert "<summary><b>Vehicles</b> (2)</summary>" in block
+    assert "| Silhouette | Size | Wheelbase | Roof |" in block
+    rows = [line for line in block.splitlines() if "\u00d7 1.89 \u00d7" in line]
+    assert rows == [
+        "| Convertible<br>`convertible` | 4.72 \u00d7 1.89 \u00d7 1.68 m | 2.86 m | soft top |",
+        "| SUV<br>`suv` | 4.72 \u00d7 1.89 \u00d7 1.68 m | 2.86 m | hard |",
+    ]
+
+
 def test_name_falls_back_to_the_id(root: Path):
     dump(root / "trees/items/oak/tree.json", TREE | {"name": "Oak"})
     assert "| oak<br>`oak` |" in readme_catalog.render(root)
@@ -228,6 +243,10 @@ def test_tables_in_french(root: Path):
     assert "| Arroseur | Marque | Jet | Portée | Arc |" in block
     assert "| Hunter | tuyère | 4.6 m (3.4-4.6) | 1-360° |" in block
     assert "| Philips Hue | borne | 0.77 m | 0.11 m | vers le bas |" in block
+    assert "| Silhouette | Dimensions | Empattement | Toit |" in block
+    assert (
+        "| SUV<br>`suv` | 4.72 \u00d7 1.89 \u00d7 1.68 m | 2.86 m | rigide |" in block
+    )
     # the English block is the one written without a language
     assert readme_catalog.render(root, "en") == readme_catalog.render(root)
 

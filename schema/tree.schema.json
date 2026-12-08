@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/Elwinmage/house-catalog/schema/tree.schema.json",
   "title": "Tree (trees/items/<id>/tree.json)",
-  "description": "A tree or a shrub as the house view draws it: a simple shape and up to four renderings, one per season.",
+  "description": "A tree, a shrub or a plant of the water as the house view draws it: a simple shape and up to four renderings, one per season.",
   "type": "object",
   "required": ["name", "shape", "evergreen", "height", "crown_radius", "trunk", "seasons"],
   "additionalProperties": false,
@@ -17,25 +17,25 @@
     "icon": { "$ref": "common.schema.json#/$defs/icon" },
     "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
     "shape": {
-      "description": "round: a crown of leafy blobs (oak, birch, cherry, a shrub); conical: stacked cones, tapering all the way down (spruce, fir); columnar: a column of foliage down to the ground, rounded off at the top (yew, cypress, thuja); weeping: a low dome with curtains of branches hanging from it (weeping willow); palm: a bare trunk and a tuft of fronds (date palm, coconut palm).",
-      "enum": ["round", "conical", "columnar", "weeping", "palm"]
+      "description": "round: a crown of leafy blobs (oak, birch, cherry, a shrub); conical: stacked cones, tapering all the way down (spruce, fir); columnar: a column of foliage down to the ground, rounded off at the top (yew, cypress, thuja); weeping: a low dome with curtains of branches hanging from it (weeping willow); palm: a bare trunk and a tuft of fronds (date palm, coconut palm). Two shapes are plants of the water, planted on a basin and not on the ground: floating: leaves lying on the water and blossoms among them (water lily); emergent: leaves and blossoms held over the water on their stalks (lotus).",
+      "enum": ["round", "conical", "columnar", "weeping", "palm", "floating", "emergent"]
     },
     "evergreen": {
       "description": "Keeps its foliage in winter (snow settles on it). A deciduous tree should give its four seasons.",
       "type": "boolean"
     },
     "height": {
-      "description": "Height of the top of the tree, in metres: the usual one in a garden, and the bounds offered when it is placed.",
+      "description": "Height of the top of the tree, in metres: the usual one in a garden, and the bounds offered when it is placed. For a plant of the water, how high it stands over the water.",
       "$ref": "common.schema.json#/$defs/bounded_length"
     },
     "crown_radius": {
-      "description": "Widest radius of the crown, in metres, for a tree of the default height.",
+      "description": "Widest radius of the crown, in metres, for a tree of the default height. For a plant of the water, how far its leaves spread on the water.",
       "type": "number",
       "exclusiveMinimum": 0,
       "maximum": 20
     },
     "trunk": {
-      "description": "The trunk, for a tree of the default height.",
+      "description": "The trunk, for a tree of the default height. A plant of the water has none: its height is 0, and its radius is the one of the stalks.",
       "type": "object",
       "required": ["height", "radius", "color"],
       "additionalProperties": false,

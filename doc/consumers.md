@@ -9,7 +9,7 @@ contract of [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog)
 ## Releases
 
 Each section (`trees`, `objects`, `pond_fish`, `paths`, `terraces`, `walls`,
-`copings`, `fences`, `sprinklers`, `lights`) has:
+`copings`, `fences`, `sprinklers`, `lights`, `solar`, `vehicles`) has:
 
 - versioned releases `<section>-<version>` (`trees-2026.11.0`) holding the
   archives that changed in that version: `<kind>.<id>.zip` per entry (flat:
@@ -112,6 +112,10 @@ TERRACES = CatalogSpec(DOMAIN, "terraces", "Terraces", by_section=True)
 WALLS = CatalogSpec(DOMAIN, "walls", "Walls", by_section=True)
 COPINGS = CatalogSpec(DOMAIN, "copings", "Copings", by_section=True)
 FENCES = CatalogSpec(DOMAIN, "fences", "Fences", by_section=True)
+SPRINKLERS = CatalogSpec(DOMAIN, "sprinklers", "Sprinklers", by_section=True)
+LIGHTS = CatalogSpec(DOMAIN, "lights", "Lights", by_section=True)
+SOLAR = CatalogSpec(DOMAIN, "solar", "Solar panels", by_section=True)
+VEHICLES = CatalogSpec(DOMAIN, "vehicles", "Vehicles", by_section=True)
 ```
 
 (one `CatalogSpec` per section, the ones after the first with `by_section=True`: see
@@ -122,7 +126,7 @@ and the built-in snapshots the integration ships, used before the first
 download and offline:
 `catalog_builtin/` (trees), then one `catalog_builtin_<section>/` per other
 section (`objects`, `pond_fish`, `paths`, `terraces`, `walls`, `copings`,
-`fences`), and
+`fences`, `sprinklers`, `lights`, `solar`, `vehicles`), and
 its `--check` fails when one is out of date.
 
 The pack is shared (`<config>/reeftech_catalog/pack/<section>/`) with the

@@ -35,6 +35,48 @@ TREE = {
     },
 }
 
+WATER_LILY = {
+    "name": {"en": "Water lily"},
+    "latin": "Nymphaea",
+    "shape": "floating",
+    "evergreen": False,
+    "height": {"default": 0.15, "min": 0.08, "max": 0.3},
+    "crown_radius": 0.6,
+    "trunk": {"height": 0, "radius": 0.01, "color": "#4f6b3a"},
+    "seasons": {
+        "spring": {"foliage": "#8fbf58", "density": 0.4},
+        "summer": {
+            "foliage": "#3f7d3c",
+            "flowers": {"color": "#f7f3ee", "amount": 0.6},
+        },
+        "autumn": {"foliage": "#9a9440", "density": 0.4},
+        "winter": {"foliage": "#7d7446", "density": 0},
+    },
+}
+
+LOTUS = {
+    "name": {"en": "Lotus"},
+    "latin": "Nelumbo nucifera",
+    "shape": "emergent",
+    "evergreen": False,
+    "height": {"default": 1.1, "min": 0.5, "max": 2},
+    "crown_radius": 0.8,
+    "trunk": {"height": 0, "radius": 0.012, "color": "#5d7a3c"},
+    "seasons": {
+        "spring": {"foliage": "#9cc662", "density": 0.35},
+        "summer": {
+            "foliage": "#4c8f47",
+            "flowers": {"color": "#f2a3bf", "amount": 0.5},
+        },
+        "autumn": {
+            "foliage": "#a58f45",
+            "density": 0.4,
+            "fruits": {"color": "#6e5a34", "amount": 0.5},
+        },
+        "winter": {"foliage": "#7a6a44", "density": 0},
+    },
+}
+
 OBJECT = {
     "name": {"en": "Stool"},
     "category": "seating",
@@ -185,6 +227,30 @@ LIGHT = {
     "beam": "down",
 }
 
+VEHICLE = {
+    "name": {
+        "en": "SUV",
+        "fr": "SUV",
+        "de": "SUV",
+        "es": "SUV",
+        "it": "SUV",
+        "pl": "SUV",
+        "pt": "SUV",
+    },
+    "icon": "mdi:car-estate",
+    "keywords": ["suv", "x3"],
+    "length": 4.72,
+    "width": 1.89,
+    "height": 1.68,
+    "wheelbase": 2.86,
+    "wheel": 0.74,
+    "hood": 0.25,
+    "windscreen": 0.13,
+    "rear_window": 0.08,
+    "deck": 0.03,
+    "belt": 0.6,
+}
+
 
 def dump(path: Path, data: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -247,6 +313,11 @@ def solar_panel() -> dict:
 
 
 @pytest.fixture
+def vehicle() -> dict:
+    return copy.deepcopy(VEHICLE)
+
+
+@pytest.fixture
 def root(tmp_path: Path) -> Path:
     """A minimal valid catalog: one entry of each kind, no picture."""
     shutil.copytree(REPO / "schema", tmp_path / "schema")
@@ -261,4 +332,5 @@ def root(tmp_path: Path) -> Path:
     dump(tmp_path / "sprinklers/items/hunter-psu-04-15a/sprinkler.json", SPRINKLER)
     dump(tmp_path / "lights/items/hue-calla/light.json", LIGHT)
     dump(tmp_path / "solar/items/half-cells-108/solar_panel.json", SOLAR_PANEL)
+    dump(tmp_path / "vehicles/items/suv/vehicle.json", VEHICLE)
     return tmp_path

@@ -41,6 +41,23 @@ placing a tree of another height scales the whole tree by
     the tree, and nine fronds around it that leave the top, rise a little and
     droop (date palm, coconut palm). `trunk.height` is the height of the bare
     trunk, so the tuft is `crown_radius` wide above it.
+- Two shapes are **plants of the water**, planted on a basin and not on the
+  ground. They have no trunk (`trunk.height` is 0, `trunk.radius` is the radius
+  of their stalks), `crown_radius` is how far their leaves spread on the water
+  and `height.default` how high they stand over it:
+  - `floating`: sixteen round leaves lying on the water, each with the notch of
+    a lily pad turned to the heart of the plant, and up to five blossoms open
+    among them (water lily).
+  - `emergent`: a few leaves lying on the water, nine more held over it like
+    shallow funnels, each on its stalk, higher in the middle of the plant than
+    on its edge, and up to four blossoms above them, each at the top of a stalk
+    with its bud (lotus). Its `fruits` are the seed heads left on those stalks.
+
+  The whole plant shrinks toward its foot with the `density` of its foliage, and
+  under a density of 0.25 nothing of it shows: with 0 in winter and a low density
+  in spring and in autumn, it is gone through the winter, comes out of the water
+  in spring and goes back to it in autumn. The blossoms are drawn from the heart
+  of the plant outward, `amount` being the share of them that is open.
 - The **trunk** goes from the ground into the crown, thinner toward the top,
   in `trunk.color`. A `round` tree has a few branches inside its crown: they
   show when the foliage is thin or gone.
@@ -321,6 +338,39 @@ these entries carry no picture either. The six ids the card draws by itself —
 `spot`, `recessed`, `stake`, `bollard`, `lamppost`, `wall` — are in the catalog
 too: an entry of the same id refines the one the card holds, any other id is a
 model added to the list.
+
+## Vehicles
+
+The silhouette of a car, as the view draws the vehicles of the home. A few
+lengths, and the way the body is shared out along its length; the view builds
+the car from them, in the colour the user gives (or the one the car reports).
+
+```
+           roof
+        ╭─────────╮        ── height
+  rear ╱           ╲ windscreen
+window╱             ╲
+ ────╯               ╰──────╮   ── belt x height
+│ deck                 hood  │
+╰──◯───────────────────◯────╯  ── clearance
+   └──── wheelbase ─────┘
+└───────────── length ───────┘
+```
+
+| Field | Meaning |
+|---|---|
+| `length`, `width`, `height` | Size of the car in metres: bumper to bumper, body without its mirrors, ground to roof (roof up for a convertible). |
+| `wheelbase` | Distance between the axles, in metres; they are set evenly about the middle of the car. |
+| `wheel` | Diameter of a wheel, tyre included, in metres. |
+| `clearance` | Height of the floor over the ground, in metres (0.16 when left out). |
+| `hood`, `windscreen`, `rear_window`, `deck` | Shares of the length, from the nose to the tail: the bonnet, the run of the windscreen up to the roof, the run of the rear window down from it, and what is left behind its foot (the lid of a boot). What they leave is the roof: at least 0.08 of the length, unless `roof` is `none`. |
+| `belt` | Height of the belt line, the foot of the windows, as a share of `height`. The wheels stay under it. |
+| `roof` | `hard` (the default) a roof in the colour of the body; `soft` a folding top, in the colour `top` (a black fabric when left out), which the view draws open when the car says its roof is down; `none` no roof at all. |
+| `color` | Colour of the body when neither the user nor the car gives one. |
+| `keywords` | Words that name the silhouette in the model or the body code of a car (`x3`, `touring`, `cabrio`, `g23`): a car whose description holds one of them is given this silhouette when it is added to a view. The longest word found wins. |
+
+A silhouette is picked from a list of names under its icon: these entries
+carry no picture, like the sprinklers.
 
 ## Shared fields
 

@@ -26,6 +26,8 @@ on:
       - "fences/**"
       - "sprinklers/**"
       - "lights/**"
+      - "solar/**"
+      - "vehicles/**"
       - "scripts/catalog.py"
       - "scripts/readme_catalog.py"
   workflow_dispatch:

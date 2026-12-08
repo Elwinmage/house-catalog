@@ -20,7 +20,7 @@ repos:
         language: python
         additional_dependencies: [jsonschema>=4.23, referencing>=0.35]
         pass_filenames: false
-        files: ^(trees|objects|pond_fish|paths|terraces|walls|copings|fences|sprinklers|lights|schema|scripts|client)/
+        files: ^(trees|objects|pond_fish|paths|terraces|walls|copings|fences|sprinklers|lights|solar|vehicles|schema|scripts|client)/
 
       - id: pyright
         name: Pyright
@@ -47,4 +47,4 @@ repos:
           - numpy>=2
           - pillow>=11
         pass_filenames: false
-        files: ^(client|scripts|schema|trees|objects|pond_fish|paths|terraces|walls|copings|fences|sprinklers|lights|tests|README\.md|pyproject\.toml)
+        files: ^(client|scripts|schema|trees|objects|pond_fish|paths|terraces|walls|copings|fences|sprinklers|lights|solar|vehicles|tests|README\.md|pyproject\.toml)

@@ -80,6 +80,7 @@ def test_the_house_view_gets_a_snapshot_of_each_section(tmp_path: Path, root: Pa
     sprinklers = "ha-house-view-component/catalog_builtin_sprinklers"
     lights = "ha-house-view-component/catalog_builtin_lights"
     solar = "ha-house-view-component/catalog_builtin_solar"
+    vehicles = "ha-house-view-component/catalog_builtin_vehicles"
 
     assert sync_client.sync(tmp_path, check=True, root=root) == [
         SECTIONS,
@@ -96,6 +97,7 @@ def test_the_house_view_gets_a_snapshot_of_each_section(tmp_path: Path, root: Pa
         sprinklers,
         lights,
         solar,
+        vehicles,
     ]
     assert list(house.iterdir()) == []
     sync_client.sync(tmp_path, root=root)
@@ -115,6 +117,7 @@ def test_the_house_view_gets_a_snapshot_of_each_section(tmp_path: Path, root: Pa
         "catalog_builtin_solar/items/half-cells-108/solar_panel.json",
         "catalog_builtin_sprinklers/items/hunter-psu-04-15a/sprinkler.json",
         "catalog_builtin_terraces/items/wood-decking/terrace.json",
+        "catalog_builtin_vehicles/items/suv/vehicle.json",
         "catalog_builtin_walls/items/rubble-stone/wall.json",
         "house_catalog_sections.py",
     ]

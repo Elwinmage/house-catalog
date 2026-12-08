@@ -47,6 +47,9 @@ ASSET_FILES = {
 DESCRIPTOR_MAX = 32_000
 
 SEASONS = ("spring", "summer", "autumn", "winter")
+#: Shapes of the plants that live on the water of a basin: no trunk, and leaves that spread wider than
+#: the plant is high
+WATER_SHAPES = ("floating", "emergent")
 
 #: How far the footprint of an object may be off its origin, in metres
 CENTER_TOLERANCE = 0.02
@@ -70,6 +73,10 @@ LIGHT_POST_MIN = 1.5
 #: How efficient a photovoltaic module may be, its power over its area (1000 W/m² of sun):
 #: outside these bounds, the size or the power of the entry is wrong
 PANEL_EFFICIENCY = (0.05, 0.33)
+#: Height of the floor of a car over the ground when its entry gives none, in metres
+VEHICLE_CLEARANCE = 0.16
+#: Smallest share of the length a roof takes over the seats of a car that has one
+VEHICLE_ROOF_MIN = 0.08
 
 #: Descriptor file of each kind of entry
 DESCRIPTORS = {
@@ -84,6 +91,7 @@ DESCRIPTORS = {
     "sprinkler": "sprinkler.json",
     "light": "light.json",
     "solar_panel": "solar_panel.json",
+    "vehicle": "vehicle.json",
 }
 #: Folder of each kind, from the root of the repository
 FOLDERS = {
@@ -98,6 +106,7 @@ FOLDERS = {
     "sprinkler": "sprinklers/items",
     "light": "lights/items",
     "solar_panel": "solar/items",
+    "vehicle": "vehicles/items",
 }
 
 
@@ -130,6 +139,7 @@ class Context:
     sprinklers: dict[str, dict[str, Any]] = field(default_factory=dict)
     lights: dict[str, dict[str, Any]] = field(default_factory=dict)
     solar_panels: dict[str, dict[str, Any]] = field(default_factory=dict)
+    vehicles: dict[str, dict[str, Any]] = field(default_factory=dict)
 
 
 def where_of(kind: str, entry_id: str) -> str:
@@ -292,6 +302,13 @@ def _check_tree(report, where, entry_id, data, files, ctx) -> None:
     if not height["min"] <= height["default"] <= height["max"]:
         report.error(where, f"height needs min <= default <= max, got {height}")
     trunk = data["trunk"]
+    water = data["shape"] in WATER_SHAPES
+    if water and trunk["height"]:
+        report.error(
+            where,
+            f"a plant of the water has no trunk: trunk height must be 0, got {trunk['height']} "
+            "(trunk radius is the one of its stalks)",
+        )
     if trunk["height"] >= height["default"]:
         report.error(
             where,
@@ -302,7 +319,8 @@ def _check_tree(report, where, entry_id, data, files, ctx) -> None:
             where,
             f"trunk radius {trunk['radius']} must be below the crown radius {data['crown_radius']}",
         )
-    if data["crown_radius"] > height["default"]:
+    # (the leaves of a plant of the water lie on it: they spread wider than it is high)
+    if not water and data["crown_radius"] > height["default"]:
         report.error(
             where,
             f"crown radius {data['crown_radius']} is implausible for a tree of {height['default']} m",
@@ -652,6 +670,63 @@ def _check_solar_panel(report, where, entry_id, data, files, ctx) -> None:
     # (no picture is asked for: a model is picked from a list of names, under its icon)
 
 
+def vehicle_roof(data: Mapping[str, Any]) -> float:
+    """Share of the length left to the roof, once the bonnet, the two windows and the boot are taken."""
+    return 1 - data["hood"] - data["windscreen"] - data["rear_window"] - data["deck"]
+
+
+def _check_vehicle(report, where, entry_id, data, files, ctx) -> None:
+    # a silhouette is a common noun (an estate car, a convertible): it is read in every language
+    _check_i18n(report, where, data["name"])
+
+    length, width, height = data["length"], data["width"], data["height"]
+    if width >= length or height >= length:
+        report.error(
+            where,
+            f"a car is longer than it is wide and tall, got {length} x {width} x {height} m",
+        )
+    wheel = data["wheel"]
+    # the axles are set evenly about the middle: both wheels have to stay under the body
+    if data["wheelbase"] + wheel > length:
+        report.error(
+            where,
+            f"wheelbase {data['wheelbase']} and wheels of {wheel} m do not fit "
+            f"in a length of {length} m",
+        )
+    belt = data["belt"] * height
+    if wheel >= belt:
+        report.error(
+            where,
+            f"wheels of {wheel} m reach the belt line, {belt:.2f} m over the ground",
+        )
+    clearance = data.get("clearance", VEHICLE_CLEARANCE)
+    if clearance >= wheel / 2:
+        report.error(
+            where,
+            f"clearance {clearance} m puts the floor over the axles "
+            f"(wheels of {wheel} m)",
+        )
+    roof = vehicle_roof(data)
+    kind = data.get("roof", "hard")
+    # a car left open needs no roof at all, any other keeps a little of one over the seats
+    if kind != "none" and roof < VEHICLE_ROOF_MIN:
+        report.error(
+            where,
+            f"hood, windscreen, rear_window and deck leave {roof:.2f} of the "
+            f"length to the roof, at least {VEHICLE_ROOF_MIN} is needed",
+        )
+    elif roof < 0:
+        report.error(
+            where,
+            "hood, windscreen, rear_window and deck add up to more than the length",
+        )
+    if "top" in data and kind != "soft":
+        report.error(
+            where, f"top is the colour of a soft top: not with a roof that is {kind}"
+        )
+    # (no picture is asked for: a silhouette is picked from a list of names, under its icon)
+
+
 _RULES = {
     "tree": _check_tree,
     "object": _check_object,
@@ -664,6 +739,7 @@ _RULES = {
     "sprinkler": _check_sprinkler,
     "light": _check_light,
     "solar_panel": _check_solar_panel,
+    "vehicle": _check_vehicle,
 }
 #: Group of `Context` the accepted entries of each kind join
 _GROUPS = {
@@ -678,6 +754,7 @@ _GROUPS = {
     "sprinkler": "sprinklers",
     "light": "lights",
     "solar_panel": "solar_panels",
+    "vehicle": "vehicles",
 }
 
 

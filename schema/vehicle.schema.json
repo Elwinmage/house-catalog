@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Elwinmage/house-catalog/schema/vehicle.schema.json",
+  "title": "Vehicle (vehicles/items/<id>/vehicle.json)",
+  "description": "The silhouette of a car, as the house view draws the vehicles of the home: a few lengths and the way the body is shared out between its bonnet, its windscreen, its roof, its rear window and its boot. The view draws the car from these numbers, in the colour the user (or the car itself) gives.",
+  "type": "object",
+  "required": ["name", "length", "width", "height", "wheelbase", "wheel", "hood", "windscreen", "rear_window", "deck", "belt"],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "description": "Name of the silhouette (SUV, Convertible, Estate car).",
+      "$ref": "common.schema.json#/$defs/i18n"
+    },
+    "icon": { "$ref": "common.schema.json#/$defs/icon" },
+    "keywords": {
+      "description": "Words that name this silhouette in the model or in the body code of a car, in any language (lower case, no accent): a car whose description holds one of them is given this silhouette when it is added (x3, touring, cabrio, g23).",
+      "$ref": "common.schema.json#/$defs/keywords"
+    },
+    "length": {
+      "description": "Length of the car, bumper to bumper, in metres.",
+      "type": "number",
+      "minimum": 2,
+      "maximum": 8
+    },
+    "width": {
+      "description": "Width of the body, mirrors left out, in metres.",
+      "type": "number",
+      "minimum": 1.2,
+      "maximum": 2.6
+    },
+    "height": {
+      "description": "Height of the car, from the ground to the roof, in metres. A convertible is given with its roof up.",
+      "type": "number",
+      "minimum": 1,
+      "maximum": 3.5
+    },
+    "wheelbase": {
+      "description": "Distance between the front and the rear axle, in metres. The axles are set evenly about the middle of the car.",
+      "type": "number",
+      "minimum": 1.5,
+      "maximum": 5
+    },
+    "wheel": {
+      "description": "Diameter of a wheel, tyre included, in metres.",
+      "type": "number",
+      "minimum": 0.4,
+      "maximum": 1.1
+    },
+    "clearance": {
+      "description": "Height of the floor of the car over the ground, in metres. 0.16 when it is left out.",
+      "type": "number",
+      "minimum": 0.08,
+      "maximum": 0.5
+    },
+    "hood": {
+      "description": "Share of the length taken by the bonnet, from the nose to the foot of the windscreen.",
+      "type": "number",
+      "minimum": 0.02,
+      "maximum": 0.5
+    },
+    "windscreen": {
+      "description": "Share of the length the windscreen runs over, from its foot to the roof: the more, the more it leans back.",
+      "type": "number",
+      "minimum": 0.03,
+      "maximum": 0.3
+    },
+    "rear_window": {
+      "description": "Share of the length the rear window runs over, from the roof down to its foot: next to nothing on a van, a lot on a coupé.",
+      "type": "number",
+      "minimum": 0.01,
+      "maximum": 0.35
+    },
+    "deck": {
+      "description": "Share of the length left behind the foot of the rear window: the lid of the boot of a saloon, next to nothing on a hatchback.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.4
+    },
+    "belt": {
+      "description": "Height of the belt line (the foot of the windows) as a share of the height of the car.",
+      "type": "number",
+      "minimum": 0.35,
+      "maximum": 0.8
+    },
+    "roof": {
+      "description": "What covers the cabin: `hard` a roof in the colour of the body (the default), `soft` a folding top the view can draw open, `none` nothing at all (a roadster left open, a buggy).",
+      "enum": ["hard", "soft", "none"]
+    },
+    "color": {
+      "description": "Colour of the body when the user gives none and the car reports none.",
+      "$ref": "common.schema.json#/$defs/color"
+    },
+    "top": {
+      "description": "Colour of a soft top (a black fabric when it is left out). Only with `roof` set to `soft`.",
+      "$ref": "common.schema.json#/$defs/color"
+    }
+  }
+}

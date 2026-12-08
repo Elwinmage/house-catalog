@@ -1,7 +1,7 @@
 """Write the lists of the catalog into README.md and into its translations.
 
 The trees, the objects, the fish, the paths, the terraces, the walls, the copings and the
-fences, the sprinklers, the light fittings and the solar panels of the catalog are listed, with their pictures, between two markers of the
+fences, the sprinklers, the light fittings, the solar panels and the vehicles of the catalog are listed, with their pictures, between two markers of the
 README; the rest of the file is left alone:
 
     <!-- catalog:begin -->
@@ -51,6 +51,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Sprinklers",
         "lights": "Light fittings",
         "solar": "Solar panels",
+        "vehicles": "Vehicles",
         "content": "Catalog content",
         "h.id": "Id",
         "h.tree": "Tree",
@@ -92,6 +93,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Size",
         "h.power": "Power",
         "h.efficiency": "Efficiency",
+        "h.silhouette": "Silhouette",
+        "h.wheelbase": "Wheelbase",
+        "h.roof": "Roof",
+        "roof.hard": "hard",
+        "roof.soft": "soft top",
+        "roof.none": "none",
         "evergreen": "evergreen",
         "deciduous": "deciduous",
         "four_seasons": "4 seasons",
@@ -104,6 +111,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "columnar",
         "tree.weeping": "weeping",
         "tree.palm": "palm",
+        "tree.floating": "floating",
+        "tree.emergent": "emergent",
         "category.seating": "seating",
         "category.table": "table",
         "category.bed": "bed",
@@ -158,6 +167,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Arroseurs",
         "lights": "Luminaires",
         "solar": "Panneaux solaires",
+        "vehicles": "Véhicules",
         "content": "Contenu du catalogue",
         "h.id": "Id",
         "h.tree": "Arbre",
@@ -199,6 +209,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Dimensions",
         "h.power": "Puissance",
         "h.efficiency": "Rendement",
+        "h.silhouette": "Silhouette",
+        "h.wheelbase": "Empattement",
+        "h.roof": "Toit",
+        "roof.hard": "rigide",
+        "roof.soft": "capote",
+        "roof.none": "aucun",
         "evergreen": "persistant",
         "deciduous": "caduc",
         "four_seasons": "4 saisons",
@@ -211,6 +227,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "colonnaire",
         "tree.weeping": "pleureur",
         "tree.palm": "palmier",
+        "tree.floating": "flottant",
+        "tree.emergent": "émergé",
         "category.seating": "assise",
         "category.table": "table",
         "category.bed": "lit",
@@ -265,6 +283,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Aspersores",
         "lights": "Luminarias",
         "solar": "Paneles solares",
+        "vehicles": "Vehículos",
         "content": "Contenido del catálogo",
         "h.id": "Id",
         "h.tree": "Árbol",
@@ -306,6 +325,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Dimensiones",
         "h.power": "Potencia",
         "h.efficiency": "Rendimiento",
+        "h.silhouette": "Silueta",
+        "h.wheelbase": "Batalla",
+        "h.roof": "Techo",
+        "roof.hard": "rígido",
+        "roof.soft": "capota",
+        "roof.none": "ninguno",
         "evergreen": "perenne",
         "deciduous": "caduco",
         "four_seasons": "4 estaciones",
@@ -318,6 +343,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "columnar",
         "tree.weeping": "llorón",
         "tree.palm": "palmera",
+        "tree.floating": "flotante",
+        "tree.emergent": "emergente",
         "category.seating": "asiento",
         "category.table": "mesa",
         "category.bed": "cama",
@@ -372,6 +399,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Regner",
         "lights": "Leuchten",
         "solar": "Solarmodule",
+        "vehicles": "Fahrzeuge",
         "content": "Kataloginhalt",
         "h.id": "ID",
         "h.tree": "Baum",
@@ -413,6 +441,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Abmessungen",
         "h.power": "Leistung",
         "h.efficiency": "Wirkungsgrad",
+        "h.silhouette": "Silhouette",
+        "h.wheelbase": "Radstand",
+        "h.roof": "Dach",
+        "roof.hard": "fest",
+        "roof.soft": "Stoffverdeck",
+        "roof.none": "keines",
         "evergreen": "immergrün",
         "deciduous": "laubabwerfend",
         "four_seasons": "4 Jahreszeiten",
@@ -425,6 +459,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "säulenförmig",
         "tree.weeping": "hängend",
         "tree.palm": "Palme",
+        "tree.floating": "schwimmend",
+        "tree.emergent": "aufragend",
         "category.seating": "Sitzmöbel",
         "category.table": "Tisch",
         "category.bed": "Bett",
@@ -479,6 +515,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Zraszacze",
         "lights": "Oprawy oświetleniowe",
         "solar": "Panele słoneczne",
+        "vehicles": "Pojazdy",
         "content": "Zawartość katalogu",
         "h.id": "Id",
         "h.tree": "Drzewo",
@@ -520,6 +557,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Wymiary",
         "h.power": "Moc",
         "h.efficiency": "Sprawność",
+        "h.silhouette": "Sylwetka",
+        "h.wheelbase": "Rozstaw osi",
+        "h.roof": "Dach",
+        "roof.hard": "sztywny",
+        "roof.soft": "miękki dach",
+        "roof.none": "brak",
         "evergreen": "zimozielone",
         "deciduous": "zrzucające liście",
         "four_seasons": "4 pory roku",
@@ -532,6 +575,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "kolumnowy",
         "tree.weeping": "płaczący",
         "tree.palm": "palma",
+        "tree.floating": "pływający",
+        "tree.emergent": "wynurzony",
         "category.seating": "siedzisko",
         "category.table": "stół",
         "category.bed": "łóżko",
@@ -586,6 +631,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Aspersores",
         "lights": "Luminárias",
         "solar": "Painéis solares",
+        "vehicles": "Veículos",
         "content": "Conteúdo do catálogo",
         "h.id": "Id",
         "h.tree": "Árvore",
@@ -627,6 +673,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Dimensões",
         "h.power": "Potência",
         "h.efficiency": "Rendimento",
+        "h.silhouette": "Silhueta",
+        "h.wheelbase": "Distância entre eixos",
+        "h.roof": "Tejadilho",
+        "roof.hard": "rígido",
+        "roof.soft": "capota",
+        "roof.none": "nenhum",
         "evergreen": "perene",
         "deciduous": "caduca",
         "four_seasons": "4 estações",
@@ -639,6 +691,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "colunar",
         "tree.weeping": "chorão",
         "tree.palm": "palmeira",
+        "tree.floating": "flutuante",
+        "tree.emergent": "emergente",
         "category.seating": "assento",
         "category.table": "mesa",
         "category.bed": "cama",
@@ -693,6 +747,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Irrigatori",
         "lights": "Apparecchi di illuminazione",
         "solar": "Pannelli solari",
+        "vehicles": "Veicoli",
         "content": "Contenuto del catalogo",
         "h.id": "Id",
         "h.tree": "Albero",
@@ -734,6 +789,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Dimensioni",
         "h.power": "Potenza",
         "h.efficiency": "Rendimento",
+        "h.silhouette": "Sagoma",
+        "h.wheelbase": "Passo",
+        "h.roof": "Tetto",
+        "roof.hard": "rigido",
+        "roof.soft": "capote",
+        "roof.none": "nessuno",
         "evergreen": "sempreverde",
         "deciduous": "caducifoglio",
         "four_seasons": "4 stagioni",
@@ -746,6 +807,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "colonnare",
         "tree.weeping": "piangente",
         "tree.palm": "palma",
+        "tree.floating": "galleggiante",
+        "tree.emergent": "emergente",
         "category.seating": "seduta",
         "category.table": "tavolo",
         "category.bed": "letto",
@@ -800,6 +863,7 @@ TEXTS: dict[str, dict[str, str]] = {
         "sprinklers": "Sproeiers",
         "lights": "Armaturen",
         "solar": "Zonnepanelen",
+        "vehicles": "Voertuigen",
         "content": "Inhoud van de catalogus",
         "h.id": "Id",
         "h.tree": "Boom",
@@ -841,6 +905,12 @@ TEXTS: dict[str, dict[str, str]] = {
         "h.size2": "Afmetingen",
         "h.power": "Vermogen",
         "h.efficiency": "Rendement",
+        "h.silhouette": "Silhouet",
+        "h.wheelbase": "Wielbasis",
+        "h.roof": "Dak",
+        "roof.hard": "vast",
+        "roof.soft": "softtop",
+        "roof.none": "geen",
         "evergreen": "wintergroen",
         "deciduous": "bladverliezend",
         "four_seasons": "4 seizoenen",
@@ -853,6 +923,8 @@ TEXTS: dict[str, dict[str, str]] = {
         "tree.columnar": "zuilvormig",
         "tree.weeping": "treurvorm",
         "tree.palm": "palm",
+        "tree.floating": "drijvend",
+        "tree.emergent": "boven water",
         "category.seating": "zitmeubel",
         "category.table": "tafel",
         "category.bed": "bed",
@@ -1257,6 +1329,28 @@ def solar_table(root: Path, lang: str = "en", prefix: str = "") -> list[str]:
     )
 
 
+def vehicles_table(root: Path, lang: str = "en", prefix: str = "") -> list[str]:
+    rows = []
+    entries = folders(root / "vehicles" / "items")
+    for folder in entries:
+        data = read_json(folder / "vehicle.json")
+        roof = data.get("roof", "hard")
+        rows.append(
+            [
+                f"{_cell(_name(data, folder.name, lang))}<br>`{folder.name}`",
+                f"{_metres(data['length'])} \u00d7 {_metres(data['width'])} "
+                f"\u00d7 {_metres(data['height'])} m",
+                f"{_metres(data['wheelbase'])} m",
+                _t(lang, f"roof.{roof}", roof),
+            ]
+        )
+    rows.sort(key=lambda row: row[0].lower())
+    return _details(
+        f"<b>{_t(lang, 'vehicles')}</b> ({len(entries)})",
+        _table(_header(lang, "silhouette", "size2", "wheelbase", "roof"), rows),
+    )
+
+
 def render(root: Path, lang: str = "en", prefix: str = "") -> str:
     """The generated block, markers included.
 
@@ -1289,6 +1383,8 @@ def render(root: Path, lang: str = "en", prefix: str = "") -> str:
         *lights_table(root, lang, prefix),
         "",
         *solar_table(root, lang, prefix),
+        "",
+        *vehicles_table(root, lang, prefix),
         "",
         END,
     ]

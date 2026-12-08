@@ -7,7 +7,7 @@ import math
 from pathlib import Path
 
 import pytest
-from conftest import REPO
+from conftest import LOTUS, REPO, WATER_LILY
 
 import house_catalog_rules as rules
 from house_catalog_rules import (
@@ -24,6 +24,7 @@ from house_catalog_rules import (
     rotation,
     validate_draft,
     validate_entry,
+    vehicle_roof,
     where_of,
 )
 
@@ -53,6 +54,7 @@ def test_validators_cover_the_kinds_only(validators):
         "sprinkler",
         "terrace",
         "tree",
+        "vehicle",
         "wall",
     ]
     assert where_of("sprinkler", "hunter-mp2000") == "sprinklers/items/hunter-mp2000"
@@ -121,6 +123,25 @@ def test_tree_sizes_must_agree(tree, validators):
     assert "trunk height 2 must be below the tree height 2" in errors[1]
     assert "trunk radius 2.5 must be below the crown radius 2.5" in errors[2]
     assert "crown radius 2.5 is implausible for a tree of 2 m" in errors[3]
+
+
+def test_a_plant_of_the_water_has_no_trunk_and_spreads_wider_than_it_is_high(
+    tree, validators
+):
+    lily = copy.deepcopy(WATER_LILY)
+    # 0.6 m of leaves around a plant 0.15 m high: what would be an error for a tree
+    assert check("tree", lily, validators, FILES).errors == []
+    assert check("tree", copy.deepcopy(LOTUS), validators, FILES).errors == []
+    lily["trunk"]["height"] = 0.05
+    assert check("tree", lily, validators, FILES).errors == [
+        "trees/items/draft: a plant of the water has no trunk: trunk height must be 0, "
+        "got 0.05 (trunk radius is the one of its stalks)"
+    ]
+    # a tree keeps its own rule
+    tree["crown_radius"] = 12
+    assert check("tree", tree, validators, FILES).errors == [
+        "trees/items/draft: crown radius 12 is implausible for a tree of 9 m"
+    ]
 
 
 def test_latin_name_is_unique_whatever_the_case(tree, validators):
@@ -689,6 +710,58 @@ def test_a_solar_panel_of_an_unlikely_power_is_refused(solar_panel, validators, 
     report = report_of("solar_panel", solar_panel, validators)
     assert len(report.errors) == 1
     assert "efficient" in report.errors[0]
+
+
+def test_a_vehicle_is_a_silhouette_that_holds_together(vehicle, validators):
+    assert report_of("vehicle", vehicle, validators).errors == []
+    # no picture is asked for; the name is a common noun, read in every language
+    bare = report_of("vehicle", vehicle, validators, files={"vehicle.json": 700})
+    assert (bare.errors, bare.warnings) == ([], [])
+    english = vehicle | {"name": {"en": "SUV"}}
+    assert report_of("vehicle", english, validators).warnings == [
+        "vehicles/items/draft: missing translations: fr, de, es, it, pl, pt"
+    ]
+    assert vehicle_roof(vehicle) == pytest.approx(0.51)
+
+    wide = vehicle | {"length": 2.0, "width": 2.2, "wheelbase": 1.5, "wheel": 0.4}
+    assert report_of("vehicle", wide, validators).errors == [
+        "vehicles/items/draft: a car is longer than it is wide and tall, "
+        "got 2.0 x 2.2 x 1.68 m"
+    ]
+    assert report_of("vehicle", vehicle | {"wheelbase": 4.2}, validators).errors == [
+        "vehicles/items/draft: wheelbase 4.2 and wheels of 0.74 m do not fit in "
+        "a length of 4.72 m"
+    ]
+    assert report_of("vehicle", vehicle | {"wheel": 1.05}, validators).errors == [
+        "vehicles/items/draft: wheels of 1.05 m reach the belt line, 1.01 m over "
+        "the ground"
+    ]
+    assert report_of("vehicle", vehicle | {"clearance": 0.4}, validators).errors == [
+        "vehicles/items/draft: clearance 0.4 m puts the floor over the axles "
+        "(wheels of 0.74 m)"
+    ]
+
+
+def test_a_vehicle_keeps_a_roof_unless_it_is_left_open(vehicle, validators):
+    crowded = vehicle | {"hood": 0.4, "rear_window": 0.3, "deck": 0.15}
+    assert report_of("vehicle", crowded, validators).errors == [
+        "vehicles/items/draft: hood, windscreen, rear_window and deck leave 0.02 "
+        "of the length to the roof, at least 0.08 is needed"
+    ]
+    # a car left open has no roof to fit: the shares only have to stay within the length
+    assert report_of("vehicle", crowded | {"roof": "none"}, validators).errors == []
+    over = crowded | {"roof": "none", "deck": 0.3}
+    assert report_of("vehicle", over, validators).errors == [
+        "vehicles/items/draft: hood, windscreen, rear_window and deck add up to "
+        "more than the length"
+    ]
+    # the colour of a top goes with a soft top only
+    soft = vehicle | {"roof": "soft", "top": "#1c1c1f"}
+    assert report_of("vehicle", soft, validators).errors == []
+    assert report_of("vehicle", vehicle | {"top": "#1c1c1f"}, validators).errors == [
+        "vehicles/items/draft: top is the colour of a soft top: not with a roof "
+        "that is hard"
+    ]
 
 
 def test_a_coping_is_laid_on_a_wall_only(fence, validators):

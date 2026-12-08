@@ -34,7 +34,13 @@ from PIL import Image, ImageDraw, ImageFilter
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "client"))
 
 from catalog import SECTIONS, collect, entry_id, read_json
-from house_catalog_rules import DESCRIPTORS, SEASONS, object_bounds, rotation
+from house_catalog_rules import (
+    DESCRIPTORS,
+    SEASONS,
+    WATER_SHAPES,
+    object_bounds,
+    rotation,
+)
 
 IMAGE_SIZE = 512
 THUMB_SIZE = 128
@@ -47,6 +53,8 @@ SHADE = 0.58
 DOT_SHADE = 0.86
 #: Camera: turned about the vertical axis, then tilted down, in degrees
 TREE_VIEW = (30.0, 14.0)
+#: ... and a plant of the water from higher up: its leaves lie flat on it
+WATER_VIEW = (30.0, 38.0)
 OBJECT_VIEW = (35.0, 28.0)
 
 Color = tuple[float, float, float]
@@ -434,8 +442,182 @@ def _on_crown(
     )
 
 
+# -- plants of the water --------------------------------------------------------
+
+#: The patch of water a plant of the water is drawn on, and how thick it is (a share of the spread)
+WATER = "#6fa8cf"
+WATER_THICK = 0.04
+#: Density of the foliage under which nothing of the plant shows: it stays under the water
+WATER_DORMANT = 0.25
+#: Leaves lying on the water and blossoms at most, by shape; leaves an emergent plant holds over the water
+WATER_PADS = {"floating": 16, "emergent": 5}
+WATER_FLOWERS = {"floating": 5, "emergent": 4}
+WATER_LEAVES = 9
+#: Wedge missing from a leaf lying on the water, where its stalk meets it, in radians
+NOTCH = 0.55
+#: Heart of a blossom of the water, whatever the colour of its petals
+HEART = "#f2c230"
+_GOLDEN = 2.399963
+
+
+def water_growth(density: float) -> float:
+    """How much of a plant of the water is out: 0 dormant under it, 1 full grown."""
+    return min(max((density - WATER_DORMANT) / (1 - WATER_DORMANT), 0.0), 1.0)
+
+
+def _pad(
+    x: float, z: float, y: float, radius: float, turn: float, sides: int = 14
+) -> np.ndarray:
+    """A round leaf lying on the water at height y, less the wedge that looks at `turn`.
+
+    Its middle is a hair higher than its rim: the leaf faces up, whatever the rounding.
+    """
+    angles = turn + NOTCH / 2 + np.arange(sides + 1) * ((2 * math.pi - NOTCH) / sides)
+    rim = np.stack(
+        [
+            x + radius * np.cos(angles),
+            np.full(sides + 1, y),
+            z + radius * np.sin(angles),
+        ],
+        axis=1,
+    )
+    middle = np.broadcast_to(np.array([x, y + radius * 0.04, z]), (sides, 3))
+    return np.stack([middle, rim[1:], rim[:-1]], axis=1)
+
+
+def water_layout(data: dict[str, Any], rng: random.Random) -> dict[str, list[tuple]]:
+    """Where the parts of a plant of the water are, the water being y = 0.
+
+    pads [(x, z, radius, turn)] lie on the water, leaves and flowers [(x, z, y, radius)]
+    are held at height y (the blossoms of a floating plant just over the water). The
+    parts are spread from the heart of the plant outward, as the view lays them out.
+    """
+    radius, top = data["crown_radius"], data["height"]["default"]
+    emergent = data["shape"] == "emergent"
+
+    def ring(index: int, count: int, reach: float) -> tuple[float, float, float]:
+        distance = radius * reach * math.sqrt((index + 0.6) / count)
+        angle = index * _GOLDEN + (rng.random() - 0.5) * 0.5
+        return distance * math.cos(angle), distance * math.sin(angle), angle
+
+    pads = []
+    count = WATER_PADS[data["shape"]]
+    for index in range(count):
+        x, z, angle = ring(index, count, 0.95 if emergent else 0.8)
+        size = radius * (0.2 if emergent else 0.21) * (0.8 + 0.4 * rng.random())
+        # the notch of a pad looks back at the heart of the plant, where its stalk comes from
+        pads.append((x, z, size, angle + math.pi + (rng.random() - 0.5) * 0.8))
+    leaves = []
+    if emergent:
+        for index in range(WATER_LEAVES):
+            x, z, _ = ring(index, WATER_LEAVES, 0.72)
+            # held high in the middle of the plant, lower on its edge
+            y = top * (0.82 - 0.32 * math.hypot(x, z) / radius)
+            y *= 0.88 + 0.24 * rng.random()
+            leaves.append((x, z, y, radius * (0.26 + 0.1 * rng.random())))
+    flowers = []
+    count = WATER_FLOWERS[data["shape"]]
+    for index in range(count):
+        x, z, _ = ring(index, count, 0.5 if emergent else 0.62)
+        if emergent:
+            y = top * (0.86 + 0.14 * (1 if index == 0 else rng.random()))
+            flowers.append((x, z, y, radius * 0.17))
+        else:
+            flowers.append((x, z, top * 0.12, min(radius * 0.16, top * 0.65)))
+    return {"pads": pads, "leaves": leaves, "flowers": flowers}
+
+
+def water_mesh(data: dict[str, Any], season: str) -> Mesh:
+    """A plant of the water on its patch of water, as a season renders it.
+
+    The whole plant shrinks toward its foot with the density of its foliage: it comes
+    out of the water in spring and goes back to it in autumn. Under WATER_DORMANT
+    nothing of it shows, and the picture is the water alone.
+    """
+    look = data["seasons"].get(season, data["seasons"]["summer"])
+    grown = water_growth(look.get("density", 1))
+    radius, stalk = data["crown_radius"], data["trunk"]["radius"]
+    emergent = data["shape"] == "emergent"
+    mesh = Mesh()
+    mesh.add(
+        frustum(
+            (0, -radius * WATER_THICK, 0), (0, 0, 0), radius * 1.1, radius * 1.1, 36
+        ),
+        rgb(WATER),
+    )
+    if not grown:
+        return mesh
+    # (the same plant in every season: only what it shows changes)
+    layout = water_layout(data, random.Random(f"{data.get('latin', '')}:water"))
+    leaf = rgb(look["foliage"])
+    green = [
+        # none in the plane of another: they overlap without one showing through the other
+        _pad(x, z, 0.012 + index * 0.0012, size, turn)
+        for index, (x, z, size, turn) in enumerate(layout["pads"])
+    ]
+    for x, z, y, size in layout["leaves"]:
+        # a round leaf held like a shallow funnel, its stalk under the middle of it
+        cup = size * 0.32
+        green.append(frustum((x, y - cup, z), (x, y, z), size * 0.05, size, 12))
+        green.append(
+            frustum((x * 0.55, 0, z * 0.55), (x, y - cup, z), stalk, stalk * 0.7, 5)
+        )
+    if emergent:
+        for x, z, y, size in layout["flowers"]:
+            # the stalk of a blossom and its bud, which the open blossom hides
+            green.append(
+                frustum((x * 0.5, 0, z * 0.5), (x, y, z), stalk, stalk * 0.7, 5)
+            )
+            green.append(
+                blob(
+                    (x, y + size * 0.3, z),
+                    (size * 0.3, size * 0.48, size * 0.3),
+                    level=0,
+                )
+            )
+    for index, triangles in enumerate(green):
+        tone = 1 - 0.05 * (index % 3)
+        mesh.add(triangles * grown, (leaf[0] * tone, leaf[1] * tone, leaf[2] * tone))
+
+    def shown(key: str) -> list[tuple]:
+        """The blossoms (or seed heads) a season shows: the ones in the heart first."""
+        count = (
+            round(look[key]["amount"] * len(layout["flowers"])) if key in look else 0
+        )
+        return layout["flowers"][:count]
+
+    # a blossom: petals opening into a cup around its heart, held higher over the water by a lotus
+    lift, wide = (0.8, 0.85) if emergent else (0.5, 1.0)
+    for x, z, y, size in shown("flowers"):
+        mesh.add(
+            frustum((x, y, z), (x, y + size * lift, z), size * 0.3, size * wide, 10)
+            * grown,
+            rgb(look["flowers"]["color"]),
+            DOT_SHADE,
+        )
+        mesh.add(
+            blob(
+                (x, y + size * lift, z), (size * 0.3, size * 0.14, size * 0.3), level=0
+            )
+            * grown,
+            rgb(HEART),
+            DOT_SHADE,
+        )
+    # a seed head: what the blossom leaves at the top of its stalk
+    for x, z, y, size in shown("fruits"):
+        mesh.add(
+            frustum((x, y, z), (x, y + size * 0.6, z), size * 0.15, size * 0.5, 8)
+            * grown,
+            rgb(look["fruits"]["color"]),
+            DOT_SHADE,
+        )
+    return mesh
+
+
 def tree_mesh(data: dict[str, Any], season: str) -> Mesh:
     """A tree of the default height, as a season renders it."""
+    if data["shape"] in WATER_SHAPES:
+        return water_mesh(data, season)
     look = data["seasons"].get(season, data["seasons"]["summer"])
     density = look.get("density", 1)
     top, radius = data["height"]["default"], data["crown_radius"]
@@ -620,6 +802,13 @@ def _on_ground(picture: Image.Image, strength: int = 46) -> Image.Image:
 def tree_box(data: dict[str, Any]) -> tuple[tuple, tuple]:
     """The box every season of a tree is framed on: the pictures compare."""
     reach, top = data["crown_radius"] * 1.12, data["height"]["default"]
+    if data["shape"] in WATER_SHAPES:
+        # with the patch of water it lies on, and the blossoms that stand over its top
+        return (-reach, -data["crown_radius"] * WATER_THICK, -reach), (
+            reach,
+            top * 1.15,
+            reach,
+        )
     return (-reach, 0, -reach), (reach, top, reach)
 
 
@@ -630,11 +819,17 @@ def tree_pictures(
     box = tree_box(data)
     tile = size // 2
     sheet = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    # a plant of the water lies on its patch of water, seen from higher up: no shadow on the ground
+    water = data["shape"] in WATER_SHAPES
+    view = WATER_VIEW if water else TREE_VIEW
+
+    def picture(season: str, side: int) -> Image.Image:
+        drawn = render(tree_mesh(data, season), side, view, box)
+        return drawn if water else _on_ground(drawn)
+
     for index, season in enumerate(SEASONS):
-        picture = _on_ground(render(tree_mesh(data, season), tile, TREE_VIEW, box))
-        sheet.paste(picture, ((index % 2) * tile, (index // 2) * tile))
-    summer = _on_ground(render(tree_mesh(data, "summer"), thumb, TREE_VIEW, box))
-    return sheet, summer
+        sheet.paste(picture(season, tile), ((index % 2) * tile, (index // 2) * tile))
+    return sheet, picture("summer", thumb)
 
 
 def object_pictures(

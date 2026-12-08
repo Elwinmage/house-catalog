@@ -38,7 +38,7 @@ class Entry:
 
     name: str  # release entry name, e.g. "tree.oak"
     # tree | object | pond_fish | path | terrace | wall | coping | fence |
-    # sprinkler | light
+    # sprinkler | light | solar_panel | vehicle
     kind: str
     files: dict[str, Path] = field(default_factory=dict)  # archive name -> path
 

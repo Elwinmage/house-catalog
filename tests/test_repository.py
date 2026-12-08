@@ -12,7 +12,7 @@ from PIL import Image
 
 import validate
 from catalog import SECTIONS, collect, entry_id, read_json
-from house_catalog_rules import DESCRIPTORS, KNOWN_LANGS, SEASONS
+from house_catalog_rules import DESCRIPTORS, KNOWN_LANGS, SEASONS, WATER_SHAPES
 
 #: The entries the catalog started with: complete, they are the examples to copy
 FIRST = {
@@ -106,6 +106,30 @@ def test_the_card_finds_its_own_solar_panels_in_the_catalog():
         "half-cells-120",
         "half-cells-144",
     } <= modules
+
+
+def test_the_card_finds_its_own_plants_of_the_water_in_the_catalog():
+    """The water lily and the lotus the card plants on a basin keep their ids and their shapes."""
+    shapes = {
+        entry_id(entry): read_json(entry.files["tree.json"])["shape"]
+        for entry in collect(REPO, "trees")
+    }
+    assert shapes["water-lily"] == "floating" and shapes["lotus"] == "emergent"
+    assert set(shapes.values()) >= set(WATER_SHAPES)
+
+
+def test_the_card_finds_its_own_vehicles_in_the_catalog():
+    """The silhouettes the card draws by itself keep their ids."""
+    silhouettes = {entry_id(entry) for entry in collect(REPO, "vehicles")}
+    assert {
+        "city-car",
+        "hatchback",
+        "sedan",
+        "estate",
+        "suv",
+        "coupe",
+        "convertible",
+    } <= silhouettes
 
 
 def test_painted_surfaces_join_up_from_one_tile_to_the_next():

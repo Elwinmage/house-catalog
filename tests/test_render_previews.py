@@ -8,7 +8,18 @@ from pathlib import Path
 
 import numpy as np
 import pytest
-from conftest import COPING, FENCE, FISH, OBJECT, TERRACE, TREE, WALL, dump
+from conftest import (
+    COPING,
+    FENCE,
+    FISH,
+    LOTUS,
+    OBJECT,
+    TERRACE,
+    TREE,
+    WALL,
+    WATER_LILY,
+    dump,
+)
 from PIL import Image
 
 import render_previews as rp
@@ -400,6 +411,133 @@ def test_weeping_tree_hangs_curtains_to_the_trunk():
     assert len(rp._weeping(9, 3.8, 1.5, 1)) == 5 + rp._CURTAINS
     # bare in winter: branches only, and the blossom of a bare weeping tree sits on them
     assert len(rp.tree_mesh(willow, "winter").arrays()[0]) < 400
+
+
+def test_a_plant_of_the_water_comes_out_of_it_with_its_foliage():
+    assert rp.water_growth(0) == rp.water_growth(rp.WATER_DORMANT) == 0
+    assert rp.water_growth(0.4) == pytest.approx(0.2)
+    assert rp.water_growth(1) == rp.water_growth(3) == 1
+
+    # in winter the picture is the patch of water alone, a little wider than the plant
+    water = rp.tree_mesh(WATER_LILY, "winter").arrays()
+    low, high = extent(water[0])
+    assert {tuple(color) for color in water[2]} == {rp.rgb(rp.WATER)}
+    assert high[0] == pytest.approx(0.6 * 1.1, rel=0.01) and high[1] == 0
+    assert low[1] == pytest.approx(-0.6 * rp.WATER_THICK)
+
+    # in spring it has hardly come out: the same plant, a fifth of its size
+    def plant(season):
+        triangles, _, colors, _ = rp.tree_mesh(WATER_LILY, season).arrays()
+        green = np.all(
+            colors == rp.rgb(WATER_LILY["seasons"][season]["foliage"]), axis=1
+        )
+        tones = len({tuple(color) for color in colors})
+        return extent(triangles[len(water[0]) :]), int(green.sum()), tones
+
+    (_, small), leaves, _ = plant("spring")
+    (_, full), in_summer, tones = plant("summer")
+    assert small[0] == pytest.approx(full[0] * 0.2, rel=0.01)
+    assert full[0] < 0.6 and full[1] < WATER_LILY["height"]["default"]
+    # sixteen leaves lying on the water, in three tones of the foliage
+    assert (
+        leaves < in_summer * 3 and tones == 1 + 3 + 2
+    )  # water, leaves, petals and hearts
+
+
+def test_a_leaf_lying_on_the_water_faces_up_and_is_notched():
+    pad = rp._pad(1, 2, 0.01, 0.2, 0.0)
+    assert pad.shape == (14, 3, 3)
+    normal = np.cross(pad[:, 1] - pad[:, 0], pad[:, 2] - pad[:, 0])
+    assert np.all(normal[:, 1] > 0)
+    # nothing of it in the wedge that looks at `turn` (here +x)
+    rim = pad[:, 1:].reshape(-1, 3)
+    angles = np.arctan2(rim[:, 2] - 2, rim[:, 0] - 1)
+    assert np.all(np.abs(angles) >= rp.NOTCH / 2 - 1e-9)
+    mesh = rp.Mesh()
+    mesh.add(pad, (0, 0, 0))
+    assert np.all(mesh.arrays()[1][:, 1] > 0.9)  # and stays so once in a mesh
+
+
+def test_the_blossoms_of_the_water_open_from_the_heart_of_the_plant():
+    layout = rp.water_layout(WATER_LILY, random.Random(1))
+    assert [len(layout[key]) for key in ("pads", "leaves", "flowers")] == [16, 0, 5]
+    reach = [math.hypot(x, z) for x, z, *_ in layout["flowers"]]
+    assert reach == sorted(reach) and reach[-1] < 0.6
+    assert all(y == pytest.approx(0.15 * 0.12) for _, _, y, _ in layout["flowers"])
+
+    def blossoms(data, season):
+        colors = rp.tree_mesh(data, season).arrays()[2]
+        return int(np.all(colors == rp.rgb(rp.HEART), axis=1).sum()) // 20
+
+    assert blossoms(WATER_LILY, "summer") == 3  # 0.6 of the five
+    assert blossoms(WATER_LILY, "spring") == 0
+    one = WATER_LILY | {
+        "seasons": {
+            "summer": {
+                "foliage": "#3f7d3c",
+                "flowers": {"color": "#ffffff", "amount": 1},
+            }
+        }
+    }
+    assert (
+        blossoms(one, "summer") == blossoms(one, "winter") == 5
+    )  # (drawn like summer)
+
+
+def test_an_emergent_plant_holds_its_leaves_and_blossoms_over_the_water():
+    layout = rp.water_layout(LOTUS, random.Random(1))
+    assert [len(layout[key]) for key in ("pads", "leaves", "flowers")] == [5, 9, 4]
+    top = LOTUS["height"]["default"]
+    assert all(0.3 * top < y < top for _, _, y, _ in layout["leaves"])
+    assert layout["flowers"][0][2] == pytest.approx(
+        top
+    )  # the one in the heart, the highest
+    assert all(y >= 0.86 * top for _, _, y, _ in layout["flowers"])
+
+    _, high = extent(rp.tree_mesh(LOTUS, "summer").arrays()[0])
+    assert top < high[1] < top * 1.15  # the blossom stands over the top of its stalk
+    # the seed heads of autumn: half of the four, at the size of the season
+    triangles, _, colors, _ = rp.tree_mesh(LOTUS, "autumn").arrays()
+    heads = np.all(colors == rp.rgb("#6e5a34"), axis=1)
+    assert int(heads.sum()) == 2 * 8 * 4  # two frustums of eight sides
+    grown = rp.water_growth(0.4)
+    assert triangles[heads][:, :, 1].max() < top * 1.15 * grown
+    assert not np.any(np.all(colors == rp.rgb(rp.HEART), axis=1))  # and no blossom left
+
+
+def test_pictures_of_a_plant_of_the_water_show_it_on_its_patch_of_water():
+    low, high = rp.tree_box(LOTUS)
+    assert low[1] == pytest.approx(-0.8 * rp.WATER_THICK) and high[1] > 1.1
+    assert rp.tree_box(TREE)[0][1] == 0
+
+    sheet, thumb = rp.tree_pictures(WATER_LILY, size=96, thumb=32)
+    assert sheet.size == (96, 96) and thumb.size == (32, 32)
+    tiles = {
+        season: sheet.crop(
+            ((i % 2) * 48, (i // 2) * 48, (i % 2) * 48 + 48, (i // 2) * 48 + 48)
+        )
+        for i, season in enumerate(rp.SEASONS)
+    }
+    assert pixels(tiles["winter"], rp.WATER) > 300
+    assert pixels(tiles["winter"], "#3f7d3c") == 0
+    assert pixels(tiles["summer"], "#3f7d3c", 90) > 60  # the leaves over the water
+    assert pixels(tiles["summer"], rp.WATER) < pixels(tiles["winter"], rp.WATER)
+    # seen from higher up than a tree: its patch of water is more than half as high as it is wide
+    opaque = np.array(tiles["winter"])[:, :, 3]
+    rows = np.flatnonzero(opaque.max(axis=1) > 200)
+    columns = np.flatnonzero(opaque.max(axis=0) > 200)
+    assert (rows[-1] - rows[0]) > 0.5 * (columns[-1] - columns[0])
+
+    # and it lies on the water: no shadow on the ground under it, as a tree has
+    def shadow(picture: Image.Image) -> int:
+        data = np.array(picture)
+        return int(
+            ((data[:, :, :3] == (30, 40, 30)).all(axis=2) & (data[:, :, 3] > 0)).sum()
+        )
+
+    assert shadow(sheet) == 0 and shadow(thumb) == 0
+    assert shadow(rp.tree_pictures(TREE, size=96, thumb=32)[0]) > 0
+    assert pixels(thumb, "#3f7d3c", 90) > 8
 
 
 def test_palm_has_a_bare_trunk_and_a_tuft_of_turned_fronds():
