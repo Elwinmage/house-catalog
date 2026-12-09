@@ -425,11 +425,65 @@ rysunkiem.
 </details>
 
 <details>
-<summary><b>Obiekty</b> (1)</summary>
+<summary><b>Obiekty</b> (55)</summary>
 
 |  | Id | Obiekt | Kategoria | Szerokość x głębokość x wysokość | Części |
 |---|---|---|---|---|---|
+| <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Dywan | dekoracja | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lampa podłogowa | dekoracja | 0.4 x 0.4 x 1.68 m | 3 |
+| <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lampka nocna | dekoracja | 0.28 x 0.28 x 0.5 m | 4 |
+| <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Lustro stojące | dekoracja | 0.6 x 0.67 x 1.69 m | 3 |
+| <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Pianino | dekoracja | 1.5 x 0.6 x 1.25 m | 5 |
+| <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Roślina w doniczce | dekoracja | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/planter/thumb.webp" width="48" alt=""> | `planter` | Donica | ogród | 1 x 0.4 x 0.68 m | 6 |
+| <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Grill ogrodowy | ogród | 0.91 x 0.5 x 1.17 m | 9 |
+| <img src="../../objects/items/garden-chair/thumb.webp" width="48" alt=""> | `garden-chair` | Krzesło ogrodowe | ogród | 0.5 x 0.5 x 0.89 m | 8 |
+| <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Leżak | ogród | 0.66 x 1.86 x 0.72 m | 6 |
+| <img src="../../objects/items/parasol/thumb.webp" width="48" alt=""> | `parasol` | Parasol ogrodowy | ogród | 2.6 x 2.6 x 2.45 m | 3 |
+| <img src="../../objects/items/garden-table/thumb.webp" width="48" alt=""> | `garden-table` | Stół ogrodowy | ogród | 1.5 x 0.9 x 0.74 m | 5 |
+| <img src="../../objects/items/chest-of-drawers/thumb.webp" width="48" alt=""> | `chest-of-drawers` | Komoda | przechowywanie | 0.9 x 0.48 x 0.85 m | 11 |
+| <img src="../../objects/items/sideboard/thumb.webp" width="48" alt=""> | `sideboard` | Kredens | przechowywanie | 1.6 x 0.48 x 0.8 m | 13 |
+| <img src="../../objects/items/wall-shelf/thumb.webp" width="48" alt=""> | `wall-shelf` | Półka ścienna | przechowywanie | 1 x 0.25 x 1.8 m | 6 |
+| <img src="../../objects/items/bookcase/thumb.webp" width="48" alt=""> | `bookcase` | Regał na książki | przechowywanie | 0.8 x 0.32 x 2 m | 18 |
+| <img src="../../objects/items/wardrobe/thumb.webp" width="48" alt=""> | `wardrobe` | Szafa | przechowywanie | 1.2 x 0.6 x 2.1 m | 5 |
+| <img src="../../objects/items/kitchen-base-cabinet/thumb.webp" width="48" alt=""> | `kitchen-base-cabinet` | Szafka dolna kuchenna | przechowywanie | 0.6 x 0.62 x 0.9 m | 9 |
+| <img src="../../objects/items/bedside-table/thumb.webp" width="48" alt=""> | `bedside-table` | Szafka nocna | przechowywanie | 0.45 x 0.43 x 0.54 m | 9 |
+| <img src="../../objects/items/tv-stand/thumb.webp" width="48" alt=""> | `tv-stand` | Szafka RTV | przechowywanie | 1.6 x 0.41 x 0.46 m | 4 |
+| <img src="../../objects/items/kitchen-wall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-wall-cabinet` | Szafka wisząca kuchenna | przechowywanie | 0.6 x 0.38 x 2.15 m | 5 |
+| <img src="../../objects/items/kitchen-sink-unit/thumb.webp" width="48" alt=""> | `kitchen-sink-unit` | Szafka zlewozmywakowa | przechowywanie | 1.2 x 0.62 x 1.16 m | 11 |
+| <img src="../../objects/items/kitchen-tall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-tall-cabinet` | Słupek kuchenny | przechowywanie | 0.6 x 0.61 x 2.15 m | 6 |
+| <img src="../../objects/items/kitchen-island/thumb.webp" width="48" alt=""> | `kitchen-island` | Wyspa kuchenna | przechowywanie | 2 x 1 x 0.94 m | 9 |
+| <img src="../../objects/items/shower/thumb.webp" width="48" alt=""> | `shower` | Prysznic | sanitariaty | 0.9 x 0.9 x 2.2 m | 6 |
+| <img src="../../objects/items/vanity-unit/thumb.webp" width="48" alt=""> | `vanity-unit` | Szafka pod umywalkę | sanitariaty | 0.8 x 0.5 x 2.1 m | 10 |
+| <img src="../../objects/items/toilet/thumb.webp" width="48" alt=""> | `toilet` | Toaleta | sanitariaty | 0.36 x 0.58 x 0.82 m | 4 |
+| <img src="../../objects/items/washbasin/thumb.webp" width="48" alt=""> | `washbasin` | Umywalka | sanitariaty | 0.56 x 0.44 x 1.04 m | 5 |
+| <img src="../../objects/items/bathtub/thumb.webp" width="48" alt=""> | `bathtub` | Wanna | sanitariaty | 0.75 x 1.7 x 0.75 m | 4 |
+| <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Fotel | siedzisko | 0.84 x 0.84 x 0.6 m | 5 |
+| <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Hoker | siedzisko | 0.42 x 0.42 x 0.76 m | 4 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Krzesło | siedzisko | 0.42 x 0.42 x 0.9 m | 7 |
+| <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Krzesło biurowe | siedzisko | 0.64 x 0.64 x 1.1 m | 13 |
+| <img src="../../objects/items/sofa-2-seats/thumb.webp" width="48" alt=""> | `sofa-2-seats` | Sofa 2-osobowa | siedzisko | 1.5 x 0.9 x 0.58 m | 7 |
+| <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Sofa 3-osobowa | siedzisko | 2.1 x 0.9 x 0.58 m | 8 |
+| <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Taboret | siedzisko | 0.34 x 0.34 x 0.46 m | 5 |
+| <img src="../../objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Ławka | siedzisko | 1.4 x 0.36 x 0.47 m | 5 |
+| <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Kuchenka | sprzęt AGD | 0.6 x 0.64 x 0.95 m | 15 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Lodówka | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Lodówka side by side | sprzęt AGD | 0.91 x 0.75 x 1.78 m | 5 |
+| <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Mikrofalówka | sprzęt AGD | 0.48 x 0.37 x 0.28 m | 3 |
+| <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Okap | sprzęt AGD | 0.6 x 0.5 x 2.43 m | 3 |
+| <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Piekarnik | sprzęt AGD | 0.6 x 0.6 x 0.6 m | 4 |
+| <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Pralka | sprzęt AGD | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Płyta grzewcza | sprzęt AGD | 0.6 x 0.52 x 0.01 m | 5 |
+| <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Suszarka | sprzęt AGD | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Telewizor | sprzęt AGD | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Zmywarka | sprzęt AGD | 0.6 x 0.64 x 0.85 m | 3 |
+| <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Biurko | stół | 1.4 x 0.74 x 0.75 m | 10 |
+| <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Okrągły stół | stół | 1.1 x 1.1 x 0.77 m | 3 |
+| <img src="../../objects/items/side-table/thumb.webp" width="48" alt=""> | `side-table` | Stolik boczny | stół | 0.45 x 0.45 x 0.55 m | 3 |
+| <img src="../../objects/items/coffee-table/thumb.webp" width="48" alt=""> | `coffee-table` | Stolik kawowy | stół | 1.1 x 0.6 x 0.42 m | 6 |
+| <img src="../../objects/items/dining-table/thumb.webp" width="48" alt=""> | `dining-table` | Stół jadalniany | stół | 1.6 x 0.9 x 0.76 m | 5 |
+| <img src="../../objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Łóżko podwójne | łóżko | 1.66 x 2.1 x 0.9 m | 6 |
+| <img src="../../objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Łóżko pojedyncze | łóżko | 0.96 x 2.1 x 0.9 m | 5 |
 
 </details>
 

@@ -432,11 +432,65 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 </details>
 
 <details>
-<summary><b>Oggetti</b> (1)</summary>
+<summary><b>Oggetti</b> (55)</summary>
 
 |  | Id | Oggetto | Categoria | Larghezza x profondità x altezza | Parti |
 |---|---|---|---|---|---|
+| <img src="../../objects/items/wardrobe/thumb.webp" width="48" alt=""> | `wardrobe` | Armadio | contenitore | 1.2 x 0.6 x 2.1 m | 5 |
+| <img src="../../objects/items/kitchen-base-cabinet/thumb.webp" width="48" alt=""> | `kitchen-base-cabinet` | Base da cucina | contenitore | 0.6 x 0.62 x 0.9 m | 9 |
+| <img src="../../objects/items/chest-of-drawers/thumb.webp" width="48" alt=""> | `chest-of-drawers` | Cassettiera | contenitore | 0.9 x 0.48 x 0.85 m | 11 |
+| <img src="../../objects/items/kitchen-tall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-tall-cabinet` | Colonna da cucina | contenitore | 0.6 x 0.61 x 2.15 m | 6 |
+| <img src="../../objects/items/bedside-table/thumb.webp" width="48" alt=""> | `bedside-table` | Comodino | contenitore | 0.45 x 0.43 x 0.54 m | 9 |
+| <img src="../../objects/items/sideboard/thumb.webp" width="48" alt=""> | `sideboard` | Credenza | contenitore | 1.6 x 0.48 x 0.8 m | 13 |
+| <img src="../../objects/items/kitchen-island/thumb.webp" width="48" alt=""> | `kitchen-island` | Isola da cucina | contenitore | 2 x 1 x 0.94 m | 9 |
+| <img src="../../objects/items/bookcase/thumb.webp" width="48" alt=""> | `bookcase` | Libreria | contenitore | 0.8 x 0.32 x 2 m | 18 |
+| <img src="../../objects/items/wall-shelf/thumb.webp" width="48" alt=""> | `wall-shelf` | Mensola | contenitore | 1 x 0.25 x 1.8 m | 6 |
+| <img src="../../objects/items/kitchen-sink-unit/thumb.webp" width="48" alt=""> | `kitchen-sink-unit` | Mobile lavello | contenitore | 1.2 x 0.62 x 1.16 m | 11 |
+| <img src="../../objects/items/tv-stand/thumb.webp" width="48" alt=""> | `tv-stand` | Mobile TV | contenitore | 1.6 x 0.41 x 0.46 m | 4 |
+| <img src="../../objects/items/kitchen-wall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-wall-cabinet` | Pensile da cucina | contenitore | 0.6 x 0.38 x 2.15 m | 5 |
+| <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lampada da tavolo | decorazione | 0.28 x 0.28 x 0.5 m | 4 |
+| <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lampada da terra | decorazione | 0.4 x 0.4 x 1.68 m | 3 |
+| <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Pianoforte verticale | decorazione | 1.5 x 0.6 x 1.25 m | 5 |
+| <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Pianta in vaso | decorazione | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Specchio da terra | decorazione | 0.6 x 0.67 x 1.69 m | 3 |
+| <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tappeto | decorazione | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Asciugatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Cappa | elettrodomestico | 0.6 x 0.5 x 2.43 m | 3 |
+| <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cucina a gas | elettrodomestico | 0.6 x 0.64 x 0.95 m | 15 |
+| <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno | elettrodomestico | 0.6 x 0.6 x 0.6 m | 4 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorifero | elettrodomestico | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorifero americano | elettrodomestico | 0.91 x 0.75 x 1.78 m | 5 |
+| <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Lavastoviglie | elettrodomestico | 0.6 x 0.64 x 0.85 m | 3 |
+| <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Lavatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Microonde | elettrodomestico | 0.48 x 0.37 x 0.28 m | 3 |
+| <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Piano cottura | elettrodomestico | 0.6 x 0.52 x 0.01 m | 5 |
+| <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisore | elettrodomestico | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Barbecue a carbone | giardino | 0.91 x 0.5 x 1.17 m | 9 |
+| <img src="../../objects/items/planter/thumb.webp" width="48" alt=""> | `planter` | Fioriera | giardino | 1 x 0.4 x 0.68 m | 6 |
+| <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Lettino | giardino | 0.66 x 1.86 x 0.72 m | 6 |
+| <img src="../../objects/items/parasol/thumb.webp" width="48" alt=""> | `parasol` | Ombrellone | giardino | 2.6 x 2.6 x 2.45 m | 3 |
+| <img src="../../objects/items/garden-chair/thumb.webp" width="48" alt=""> | `garden-chair` | Sedia da giardino | giardino | 0.5 x 0.5 x 0.89 m | 8 |
+| <img src="../../objects/items/garden-table/thumb.webp" width="48" alt=""> | `garden-table` | Tavolo da giardino | giardino | 1.5 x 0.9 x 0.74 m | 5 |
+| <img src="../../objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Letto matrimoniale | letto | 1.66 x 2.1 x 0.9 m | 6 |
+| <img src="../../objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Letto singolo | letto | 0.96 x 2.1 x 0.9 m | 5 |
+| <img src="../../objects/items/shower/thumb.webp" width="48" alt=""> | `shower` | Doccia | sanitario | 0.9 x 0.9 x 2.2 m | 6 |
+| <img src="../../objects/items/washbasin/thumb.webp" width="48" alt=""> | `washbasin` | Lavabo a colonna | sanitario | 0.56 x 0.44 x 1.04 m | 5 |
+| <img src="../../objects/items/vanity-unit/thumb.webp" width="48" alt=""> | `vanity-unit` | Mobile bagno | sanitario | 0.8 x 0.5 x 2.1 m | 10 |
+| <img src="../../objects/items/bathtub/thumb.webp" width="48" alt=""> | `bathtub` | Vasca da bagno | sanitario | 0.75 x 1.7 x 0.75 m | 4 |
+| <img src="../../objects/items/toilet/thumb.webp" width="48" alt=""> | `toilet` | WC a pavimento | sanitario | 0.36 x 0.58 x 0.82 m | 4 |
+| <img src="../../objects/items/sofa-2-seats/thumb.webp" width="48" alt=""> | `sofa-2-seats` | Divano 2 posti | seduta | 1.5 x 0.9 x 0.58 m | 7 |
+| <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Divano 3 posti | seduta | 2.1 x 0.9 x 0.58 m | 8 |
+| <img src="../../objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Panca | seduta | 1.4 x 0.36 x 0.47 m | 5 |
+| <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Poltrona | seduta | 0.84 x 0.84 x 0.6 m | 5 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Sedia | seduta | 0.42 x 0.42 x 0.9 m | 7 |
+| <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Sedia da ufficio | seduta | 0.64 x 0.64 x 1.1 m | 13 |
+| <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Sgabello basso | seduta | 0.34 x 0.34 x 0.46 m | 5 |
+| <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Sgabello da bar | seduta | 0.42 x 0.42 x 0.76 m | 4 |
+| <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Scrivania | tavolo | 1.4 x 0.74 x 0.75 m | 10 |
+| <img src="../../objects/items/coffee-table/thumb.webp" width="48" alt=""> | `coffee-table` | Tavolino | tavolo | 1.1 x 0.6 x 0.42 m | 6 |
+| <img src="../../objects/items/side-table/thumb.webp" width="48" alt=""> | `side-table` | Tavolino laterale | tavolo | 0.45 x 0.45 x 0.55 m | 3 |
+| <img src="../../objects/items/dining-table/thumb.webp" width="48" alt=""> | `dining-table` | Tavolo da pranzo | tavolo | 1.6 x 0.9 x 0.76 m | 5 |
+| <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Tavolo rotondo | tavolo | 1.1 x 1.1 x 0.77 m | 3 |
 
 </details>
 

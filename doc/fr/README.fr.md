@@ -432,11 +432,65 @@ Une photo ou un dessin de votre main peut les remplacer.
 </details>
 
 <details>
-<summary><b>Objets</b> (1)</summary>
+<summary><b>Objets</b> (55)</summary>
 
 |  | Id | Objet | Catégorie | Largeur x profondeur x hauteur | Pièces |
 |---|---|---|---|---|---|
+| <img src="../../objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Banc | assise | 1.4 x 0.36 x 0.47 m | 5 |
+| <img src="../../objects/items/sofa-2-seats/thumb.webp" width="48" alt=""> | `sofa-2-seats` | Canapé 2 places | assise | 1.5 x 0.9 x 0.58 m | 7 |
+| <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Canapé 3 places | assise | 2.1 x 0.9 x 0.58 m | 8 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Chaise | assise | 0.42 x 0.42 x 0.9 m | 7 |
+| <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Chaise de bureau | assise | 0.64 x 0.64 x 1.1 m | 13 |
+| <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Fauteuil | assise | 0.84 x 0.84 x 0.6 m | 5 |
+| <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Tabouret | assise | 0.34 x 0.34 x 0.46 m | 5 |
+| <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Tabouret de bar | assise | 0.42 x 0.42 x 0.76 m | 4 |
+| <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lampadaire | décoration | 0.4 x 0.4 x 1.68 m | 3 |
+| <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lampe de chevet | décoration | 0.28 x 0.28 x 0.5 m | 4 |
+| <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Miroir sur pied | décoration | 0.6 x 0.67 x 1.69 m | 3 |
+| <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano droit | décoration | 1.5 x 0.6 x 1.25 m | 5 |
+| <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Plante en pot | décoration | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tapis | décoration | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Bain de soleil | jardin | 0.66 x 1.86 x 0.72 m | 6 |
+| <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Barbecue | jardin | 0.91 x 0.5 x 1.17 m | 9 |
+| <img src="../../objects/items/garden-chair/thumb.webp" width="48" alt=""> | `garden-chair` | Chaise de jardin | jardin | 0.5 x 0.5 x 0.89 m | 8 |
+| <img src="../../objects/items/planter/thumb.webp" width="48" alt=""> | `planter` | Jardinière | jardin | 1 x 0.4 x 0.68 m | 6 |
+| <img src="../../objects/items/parasol/thumb.webp" width="48" alt=""> | `parasol` | Parasol | jardin | 2.6 x 2.6 x 2.45 m | 3 |
+| <img src="../../objects/items/garden-table/thumb.webp" width="48" alt=""> | `garden-table` | Table de jardin | jardin | 1.5 x 0.9 x 0.74 m | 5 |
+| <img src="../../objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Lit double | lit | 1.66 x 2.1 x 0.9 m | 6 |
+| <img src="../../objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Lit simple | lit | 0.96 x 2.1 x 0.9 m | 5 |
+| <img src="../../objects/items/wardrobe/thumb.webp" width="48" alt=""> | `wardrobe` | Armoire | rangement | 1.2 x 0.6 x 2.1 m | 5 |
+| <img src="../../objects/items/bookcase/thumb.webp" width="48" alt=""> | `bookcase` | Bibliothèque | rangement | 0.8 x 0.32 x 2 m | 18 |
+| <img src="../../objects/items/sideboard/thumb.webp" width="48" alt=""> | `sideboard` | Buffet | rangement | 1.6 x 0.48 x 0.8 m | 13 |
+| <img src="../../objects/items/kitchen-tall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-tall-cabinet` | Colonne de cuisine | rangement | 0.6 x 0.61 x 2.15 m | 6 |
+| <img src="../../objects/items/chest-of-drawers/thumb.webp" width="48" alt=""> | `chest-of-drawers` | Commode | rangement | 0.9 x 0.48 x 0.85 m | 11 |
+| <img src="../../objects/items/kitchen-base-cabinet/thumb.webp" width="48" alt=""> | `kitchen-base-cabinet` | Meuble bas de cuisine | rangement | 0.6 x 0.62 x 0.9 m | 9 |
+| <img src="../../objects/items/kitchen-wall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-wall-cabinet` | Meuble haut de cuisine | rangement | 0.6 x 0.38 x 2.15 m | 5 |
+| <img src="../../objects/items/tv-stand/thumb.webp" width="48" alt=""> | `tv-stand` | Meuble TV | rangement | 1.6 x 0.41 x 0.46 m | 4 |
+| <img src="../../objects/items/kitchen-sink-unit/thumb.webp" width="48" alt=""> | `kitchen-sink-unit` | Meuble évier | rangement | 1.2 x 0.62 x 1.16 m | 11 |
+| <img src="../../objects/items/bedside-table/thumb.webp" width="48" alt=""> | `bedside-table` | Table de chevet | rangement | 0.45 x 0.43 x 0.54 m | 9 |
+| <img src="../../objects/items/wall-shelf/thumb.webp" width="48" alt=""> | `wall-shelf` | Étagère murale | rangement | 1 x 0.25 x 1.8 m | 6 |
+| <img src="../../objects/items/kitchen-island/thumb.webp" width="48" alt=""> | `kitchen-island` | Îlot de cuisine | rangement | 2 x 1 x 0.94 m | 9 |
+| <img src="../../objects/items/bathtub/thumb.webp" width="48" alt=""> | `bathtub` | Baignoire | sanitaire | 0.75 x 1.7 x 0.75 m | 4 |
+| <img src="../../objects/items/shower/thumb.webp" width="48" alt=""> | `shower` | Douche | sanitaire | 0.9 x 0.9 x 2.2 m | 6 |
+| <img src="../../objects/items/washbasin/thumb.webp" width="48" alt=""> | `washbasin` | Lavabo | sanitaire | 0.56 x 0.44 x 1.04 m | 5 |
+| <img src="../../objects/items/vanity-unit/thumb.webp" width="48" alt=""> | `vanity-unit` | Meuble vasque | sanitaire | 0.8 x 0.5 x 2.1 m | 10 |
+| <img src="../../objects/items/toilet/thumb.webp" width="48" alt=""> | `toilet` | WC | sanitaire | 0.36 x 0.58 x 0.82 m | 4 |
+| <img src="../../objects/items/side-table/thumb.webp" width="48" alt=""> | `side-table` | Bout de canapé | table | 0.45 x 0.45 x 0.55 m | 3 |
+| <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Bureau | table | 1.4 x 0.74 x 0.75 m | 10 |
+| <img src="../../objects/items/coffee-table/thumb.webp" width="48" alt=""> | `coffee-table` | Table basse | table | 1.1 x 0.6 x 0.42 m | 6 |
+| <img src="../../objects/items/dining-table/thumb.webp" width="48" alt=""> | `dining-table` | Table de salle à manger | table | 1.6 x 0.9 x 0.76 m | 5 |
+| <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Table ronde | table | 1.1 x 1.1 x 0.77 m | 3 |
+| <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cuisinière | électroménager | 0.6 x 0.64 x 0.95 m | 15 |
+| <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Four encastrable | électroménager | 0.6 x 0.6 x 0.6 m | 4 |
+| <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Hotte | électroménager | 0.6 x 0.5 x 2.43 m | 3 |
+| <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Lave-linge | électroménager | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Lave-vaisselle | électroménager | 0.6 x 0.64 x 0.85 m | 3 |
+| <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Micro-ondes | électroménager | 0.48 x 0.37 x 0.28 m | 3 |
+| <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Plaque de cuisson | électroménager | 0.6 x 0.52 x 0.01 m | 5 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Réfrigérateur | électroménager | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Réfrigérateur américain | électroménager | 0.91 x 0.75 x 1.78 m | 5 |
+| <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Sèche-linge | électroménager | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Télévision | électroménager | 1.24 x 0.22 x 0.82 m | 4 |
 
 </details>
 
