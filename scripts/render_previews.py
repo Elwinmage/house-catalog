@@ -8,7 +8,7 @@ its four seasons on the picture (spring, summer / autumn, winter) and its summer
 on the thumbnail; an object is seen from three quarters; a fish is seen from
 above, one fish per variety on the picture and the first variety on the
 thumbnail; a path and a terrace are seen from above, a wall and a fence from
-the front.
+the front, a material as a swatch from above.
 
 The pictures are drawn exactly from what the descriptor says (see
 doc/format.md), with a small software renderer (flat shading, depth buffer):
@@ -1516,13 +1516,15 @@ def _shadow(
     return shadow.filter(ImageFilter.GaussianBlur(max(2.0, blur)))
 
 
-def terrace_picture(data: dict[str, Any], size: int) -> Image.Image:
-    """A square of terrace seen from straight above, its rows running across."""
+def _slab_picture(
+    surface: dict[str, Any], seed: str, size: int, span: float, thickness: float
+) -> Image.Image:
+    """A square of a painted surface seen from straight above, `span` metres across."""
     big = size * SUPERSAMPLE
     side = round(big * TERRACE_SIDE)
-    px_per_m = side / TERRACE_SPAN
-    rng = random.Random(f"terrace:{data['name']['en']}")
-    layer = surface_layer(data["surface"], side, side, px_per_m, rng)
+    px_per_m = side / span
+    rng = random.Random(seed)
+    layer = surface_layer(surface, side, side, px_per_m, rng)
     corner = round(side * 0.035)
     mask = Image.new("L", (side, side), 0)
     ImageDraw.Draw(mask).rounded_rectangle(
@@ -1530,8 +1532,8 @@ def terrace_picture(data: dict[str, Any], size: int) -> Image.Image:
     )
     layer.putalpha(mask)
     at = (big - side) // 2
-    # the thicker the terrace, the further its shadow falls
-    drop = data.get("thickness", 0.05) * px_per_m * SLAB_DROP
+    # the thicker the slab, the further its shadow falls
+    drop = thickness * px_per_m * SLAB_DROP
     picture = _shadow(
         big,
         (at + drop * 0.6, at + drop, at + side + drop * 0.6, at + side + drop),
@@ -1542,11 +1544,47 @@ def terrace_picture(data: dict[str, Any], size: int) -> Image.Image:
     return picture.resize((size, size), Image.Resampling.LANCZOS)
 
 
+def terrace_picture(data: dict[str, Any], size: int) -> Image.Image:
+    """A square of terrace seen from straight above, its rows running across."""
+    return _slab_picture(
+        data["surface"],
+        f"terrace:{data['name']['en']}",
+        size,
+        TERRACE_SPAN,
+        data.get("thickness", 0.05),
+    )
+
+
 def terrace_pictures(
     data: dict[str, Any], size: int = IMAGE_SIZE, thumb: int = THUMB_SIZE
 ) -> tuple[Image.Image, Image.Image]:
     """The same square of terrace at both sizes."""
     return terrace_picture(data, size), terrace_picture(data, thumb)
+
+
+# -- materials, a swatch -------------------------------------------------------------
+
+#: Metres of a material shown across its swatch, and how thick the swatch looks
+MATERIAL_SPAN = 0.6
+MATERIAL_THICKNESS = 0.012
+
+
+def material_picture(data: dict[str, Any], size: int) -> Image.Image:
+    """A swatch of the material seen from straight above, at its real scale."""
+    return _slab_picture(
+        data["surface"],
+        f"material:{data['name']['en']}",
+        size,
+        MATERIAL_SPAN,
+        MATERIAL_THICKNESS,
+    )
+
+
+def material_pictures(
+    data: dict[str, Any], size: int = IMAGE_SIZE, thumb: int = THUMB_SIZE
+) -> tuple[Image.Image, Image.Image]:
+    """The same swatch at both sizes."""
+    return material_picture(data, size), material_picture(data, thumb)
 
 
 # -- walls, copings and fences, seen from the front --------------------------------
@@ -1803,6 +1841,7 @@ PICTURES = {
     "wall": wall_pictures,
     "coping": coping_pictures,
     "fence": fence_pictures,
+    "material": material_pictures,
     # no sprinkler and no light: a model is picked from a list of names, under its icon
 }
 

@@ -1,7 +1,7 @@
 """Write the lists of the catalog into README.md and into its translations.
 
 The trees, the objects, the fish, the paths, the terraces, the walls, the copings and the
-fences, the sprinklers, the light fittings, the solar panels and the vehicles of the catalog are listed, with their pictures, between two markers of the
+fences, the sprinklers, the light fittings, the solar panels, the vehicles and the materials of the catalog are listed, with their pictures, between two markers of the
 README; the rest of the file is left alone:
 
     <!-- catalog:begin -->
@@ -99,6 +99,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "hard",
         "roof.soft": "soft top",
         "roof.none": "none",
+        "materials": "Materials",
+        "h.material": "Material",
+        "h.finish": "Finish",
+        "material.wood": "wood",
+        "material.fabric": "fabric",
+        "material.leather": "leather",
+        "material.stone": "stone",
+        "material.metal": "metal",
+        "material.ceramic": "ceramic",
+        "material.plastic": "plastic",
+        "material.paint": "paint",
+        "material.other": "other",
+        "finish.matt": "matt",
+        "finish.satin": "satin",
+        "finish.glossy": "glossy",
+        "finish.metallic": "metallic",
         "evergreen": "evergreen",
         "deciduous": "deciduous",
         "four_seasons": "4 seasons",
@@ -215,6 +231,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "rigide",
         "roof.soft": "capote",
         "roof.none": "aucun",
+        "materials": "Matières",
+        "h.material": "Matière",
+        "h.finish": "Fini",
+        "material.wood": "bois",
+        "material.fabric": "tissu",
+        "material.leather": "cuir",
+        "material.stone": "pierre",
+        "material.metal": "métal",
+        "material.ceramic": "céramique",
+        "material.plastic": "plastique",
+        "material.paint": "peinture",
+        "material.other": "autre",
+        "finish.matt": "mat",
+        "finish.satin": "satiné",
+        "finish.glossy": "brillant",
+        "finish.metallic": "métallique",
         "evergreen": "persistant",
         "deciduous": "caduc",
         "four_seasons": "4 saisons",
@@ -331,6 +363,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "rígido",
         "roof.soft": "capota",
         "roof.none": "ninguno",
+        "materials": "Materiales",
+        "h.material": "Material",
+        "h.finish": "Acabado",
+        "material.wood": "madera",
+        "material.fabric": "tejido",
+        "material.leather": "cuero",
+        "material.stone": "piedra",
+        "material.metal": "metal",
+        "material.ceramic": "cerámica",
+        "material.plastic": "plástico",
+        "material.paint": "pintura",
+        "material.other": "otro",
+        "finish.matt": "mate",
+        "finish.satin": "satinado",
+        "finish.glossy": "brillante",
+        "finish.metallic": "metálico",
         "evergreen": "perenne",
         "deciduous": "caduco",
         "four_seasons": "4 estaciones",
@@ -447,6 +495,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "fest",
         "roof.soft": "Stoffverdeck",
         "roof.none": "keines",
+        "materials": "Materialien",
+        "h.material": "Material",
+        "h.finish": "Oberfläche",
+        "material.wood": "Holz",
+        "material.fabric": "Stoff",
+        "material.leather": "Leder",
+        "material.stone": "Stein",
+        "material.metal": "Metall",
+        "material.ceramic": "Keramik",
+        "material.plastic": "Kunststoff",
+        "material.paint": "Lack",
+        "material.other": "Sonstiges",
+        "finish.matt": "matt",
+        "finish.satin": "seidenmatt",
+        "finish.glossy": "glänzend",
+        "finish.metallic": "metallisch",
         "evergreen": "immergrün",
         "deciduous": "laubabwerfend",
         "four_seasons": "4 Jahreszeiten",
@@ -563,6 +627,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "sztywny",
         "roof.soft": "miękki dach",
         "roof.none": "brak",
+        "materials": "Materiały",
+        "h.material": "Materiał",
+        "h.finish": "Wykończenie",
+        "material.wood": "drewno",
+        "material.fabric": "tkanina",
+        "material.leather": "skóra",
+        "material.stone": "kamień",
+        "material.metal": "metal",
+        "material.ceramic": "ceramika",
+        "material.plastic": "tworzywo",
+        "material.paint": "farba",
+        "material.other": "inne",
+        "finish.matt": "matowe",
+        "finish.satin": "satynowe",
+        "finish.glossy": "błyszczące",
+        "finish.metallic": "metaliczne",
         "evergreen": "zimozielone",
         "deciduous": "zrzucające liście",
         "four_seasons": "4 pory roku",
@@ -679,6 +759,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "rígido",
         "roof.soft": "capota",
         "roof.none": "nenhum",
+        "materials": "Materiais",
+        "h.material": "Material",
+        "h.finish": "Acabamento",
+        "material.wood": "madeira",
+        "material.fabric": "tecido",
+        "material.leather": "couro",
+        "material.stone": "pedra",
+        "material.metal": "metal",
+        "material.ceramic": "cerâmica",
+        "material.plastic": "plástico",
+        "material.paint": "pintura",
+        "material.other": "outro",
+        "finish.matt": "mate",
+        "finish.satin": "acetinado",
+        "finish.glossy": "brilhante",
+        "finish.metallic": "metálico",
         "evergreen": "perene",
         "deciduous": "caduca",
         "four_seasons": "4 estações",
@@ -795,6 +891,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "rigido",
         "roof.soft": "capote",
         "roof.none": "nessuno",
+        "materials": "Materiali",
+        "h.material": "Materiale",
+        "h.finish": "Finitura",
+        "material.wood": "legno",
+        "material.fabric": "tessuto",
+        "material.leather": "pelle",
+        "material.stone": "pietra",
+        "material.metal": "metallo",
+        "material.ceramic": "ceramica",
+        "material.plastic": "plastica",
+        "material.paint": "vernice",
+        "material.other": "altro",
+        "finish.matt": "opaco",
+        "finish.satin": "satinato",
+        "finish.glossy": "lucido",
+        "finish.metallic": "metallico",
         "evergreen": "sempreverde",
         "deciduous": "caducifoglio",
         "four_seasons": "4 stagioni",
@@ -911,6 +1023,22 @@ TEXTS: dict[str, dict[str, str]] = {
         "roof.hard": "vast",
         "roof.soft": "softtop",
         "roof.none": "geen",
+        "materials": "Materialen",
+        "h.material": "Materiaal",
+        "h.finish": "Afwerking",
+        "material.wood": "hout",
+        "material.fabric": "stof",
+        "material.leather": "leer",
+        "material.stone": "steen",
+        "material.metal": "metaal",
+        "material.ceramic": "keramiek",
+        "material.plastic": "kunststof",
+        "material.paint": "verf",
+        "material.other": "overig",
+        "finish.matt": "mat",
+        "finish.satin": "zijdeglans",
+        "finish.glossy": "glanzend",
+        "finish.metallic": "metallic",
         "evergreen": "wintergroen",
         "deciduous": "bladverliezend",
         "four_seasons": "4 seizoenen",
@@ -1351,6 +1479,47 @@ def vehicles_table(root: Path, lang: str = "en", prefix: str = "") -> list[str]:
     )
 
 
+#: Roughness under which a material reads satin, then glossy
+FINISH_SATIN = 0.7
+FINISH_GLOSSY = 0.35
+
+
+def _finish(data: dict, lang: str) -> str:
+    """How a material catches the light, in words: matt, satin or glossy, metallic."""
+    rough = data["surface"].get("roughness", 0.9)
+    key = (
+        "matt"
+        if rough >= FINISH_SATIN
+        else "satin"
+        if rough >= FINISH_GLOSSY
+        else "glossy"
+    )
+    words = [_t(lang, f"finish.{key}")]
+    if data.get("metalness", 0) >= 0.5:
+        words.append(_t(lang, "finish.metallic"))
+    return ", ".join(words)
+
+
+def materials_table(root: Path, lang: str = "en", prefix: str = "") -> list[str]:
+    rows = []
+    entries = folders(root / "materials" / "items")
+    for folder in entries:
+        data = read_json(folder / "material.json")
+        rows.append(
+            [
+                _visual(root, folder, prefix),
+                f"{_cell(_name(data, folder.name, lang))}<br>`{folder.name}`",
+                _cell(_t(lang, f"material.{data['category']}", data["category"])),
+                _finish(data, lang),
+            ]
+        )
+    rows.sort(key=lambda row: (row[2], row[1].lower()))
+    return _details(
+        f"<b>{_t(lang, 'materials')}</b> ({len(entries)})",
+        _table(_header(lang, "", "material", "family", "finish"), rows),
+    )
+
+
 def render(root: Path, lang: str = "en", prefix: str = "") -> str:
     """The generated block, markers included.
 
@@ -1385,6 +1554,8 @@ def render(root: Path, lang: str = "en", prefix: str = "") -> str:
         *solar_table(root, lang, prefix),
         "",
         *vehicles_table(root, lang, prefix),
+        "",
+        *materials_table(root, lang, prefix),
         "",
         END,
     ]

@@ -44,6 +44,7 @@ een pull request, geen nieuwe release van de integratie of van de kaart.
 | `fences` | soorten omheiningen: hoogte, dikte, palen, doorkijk of dicht, hagen | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `sprinklers` | modellen van gazonsproeiers: wat ze sproeien, hoe ver ze reiken, de sector die ze bestrijken | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `vehicles` | silhouetten van auto's: een paar lengtes en de verdeling van de carrosserie over motorkap, ruiten, dak en kofferbak | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `materials` | waarmee de delen van een geplaatst meubel bekleed kunnen worden: houtsoorten, stoffen, leer, steen, metaal, geschilderd uit een paar getallen | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 
 De catalogus volgt de conventies van
 [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog): één map per item,
@@ -112,6 +113,10 @@ vehicles/
     vehicle.json                name, size, wheelbase, wheels, shares of the length
                                 (bonnet, windows, boot), belt line, roof
                                 (no picture: a silhouette is picked by name, under its icon)
+materials/
+  items/<material_id>/
+    material.json               name, family, metalness, painted surface
+    image.webp, thumb.webp      a square of it (render_previews.py)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -430,7 +435,7 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 </details>
 
 <details>
-<summary><b>Objecten</b> (55)</summary>
+<summary><b>Objecten</b> (58)</summary>
 
 |  | Id | Object | Categorie | Breedte x diepte x hoogte | Onderdelen |
 |---|---|---|---|---|---|
@@ -444,6 +449,7 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Vloerkleed | decoratie | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Afzuigkap | huishoudtoestel | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Amerikaanse koelkast | huishoudtoestel | 0.91 x 0.75 x 1.78 m | 5 |
+| <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer | huishoudtoestel | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Droger | huishoudtoestel | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Fornuis | huishoudtoestel | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Inbouwoven | huishoudtoestel | 0.6 x 0.6 x 0.6 m | 4 |
@@ -451,6 +457,7 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Kookplaat | huishoudtoestel | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Magnetron | huishoudtoestel | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisie | huishoudtoestel | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Tv aan de muur | huishoudtoestel | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Vaatwasser | huishoudtoestel | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Wasmachine | huishoudtoestel | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/bookcase/thumb.webp" width="48" alt=""> | `bookcase` | Boekenkast | opbergruimte | 0.8 x 0.32 x 2 m | 18 |
@@ -486,6 +493,7 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Bureaustoel | zitmeubel | 0.64 x 0.64 x 1.1 m | 13 |
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Driezitsbank | zitmeubel | 2.1 x 0.9 x 0.58 m | 8 |
 | <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Fauteuil | zitmeubel | 0.84 x 0.84 x 0.6 m | 5 |
+| <img src="../../objects/items/gaming-chair/thumb.webp" width="48" alt=""> | `gaming-chair` | Gamestoel | zitmeubel | 0.68 x 0.71 x 1.34 m | 18 |
 | <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Kruk | zitmeubel | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Stoel | zitmeubel | 0.42 x 0.42 x 0.9 m | 7 |
 | <img src="../../objects/items/sofa-2-seats/thumb.webp" width="48" alt=""> | `sofa-2-seats` | Tweezitsbank | zitmeubel | 1.5 x 0.9 x 0.58 m | 7 |
@@ -680,6 +688,34 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | Stadsauto<br>`city-car` | 3.85 × 1.73 × 1.5 m | 2.5 m | vast |
 | Stationwagen<br>`estate` | 4.75 × 1.83 × 1.46 m | 2.85 m | vast |
 | SUV<br>`suv` | 4.72 × 1.89 × 1.68 m | 2.86 m | vast |
+
+</details>
+
+<details>
+<summary><b>Materialen</b> (20)</summary>
+
+|  | Materiaal | Familie | Afwerking |
+|---|---|---|---|
+| <img src="../../materials/items/oak-boards/thumb.webp" width="48" alt=""> | Eiken planken<br>`oak-boards` | hout | mat |
+| <img src="../../materials/items/pine/thumb.webp" width="48" alt=""> | Grenen<br>`pine` | hout | mat |
+| <img src="../../materials/items/light-oak/thumb.webp" width="48" alt=""> | Licht eiken<br>`light-oak` | hout | mat |
+| <img src="../../materials/items/walnut/thumb.webp" width="48" alt=""> | Notenhout<br>`walnut` | hout | mat |
+| <img src="../../materials/items/rattan/thumb.webp" width="48" alt=""> | Rotan<br>`rattan` | hout | mat |
+| <img src="../../materials/items/white-ceramic/thumb.webp" width="48" alt=""> | Wit keramiek<br>`white-ceramic` | keramiek | glanzend |
+| <img src="../../materials/items/white-plastic/thumb.webp" width="48" alt=""> | Wit kunststof<br>`white-plastic` | kunststof | zijdeglans |
+| <img src="../../materials/items/cognac-leather/thumb.webp" width="48" alt=""> | Cognac leer<br>`cognac-leather` | leer | zijdeglans |
+| <img src="../../materials/items/black-leather/thumb.webp" width="48" alt=""> | Zwart leer<br>`black-leather` | leer | zijdeglans |
+| <img src="../../materials/items/brushed-steel/thumb.webp" width="48" alt=""> | Geborsteld staal<br>`brushed-steel` | metaal | zijdeglans, metallic |
+| <img src="../../materials/items/black-metal/thumb.webp" width="48" alt=""> | Mat zwart metaal<br>`black-metal` | metaal | mat, metallic |
+| <img src="../../materials/items/brass/thumb.webp" width="48" alt=""> | Messing<br>`brass` | metaal | glanzend, metallic |
+| <img src="../../materials/items/white-marble/thumb.webp" width="48" alt=""> | Wit marmer<br>`white-marble` | steen | glanzend |
+| <img src="../../materials/items/black-granite/thumb.webp" width="48" alt=""> | Zwart graniet<br>`black-granite` | steen | glanzend |
+| <img src="../../materials/items/beige-linen/thumb.webp" width="48" alt=""> | Beige linnen<br>`beige-linen` | stof | mat |
+| <img src="../../materials/items/blue-velvet/thumb.webp" width="48" alt=""> | Blauw fluweel<br>`blue-velvet` | stof | mat |
+| <img src="../../materials/items/grey-fabric/thumb.webp" width="48" alt=""> | Grijze stof<br>`grey-fabric` | stof | mat |
+| <img src="../../materials/items/green-velvet/thumb.webp" width="48" alt=""> | Groen fluweel<br>`green-velvet` | stof | mat |
+| <img src="../../materials/items/white-lacquer/thumb.webp" width="48" alt=""> | Wit gelakt<br>`white-lacquer` | verf | glanzend |
+| <img src="../../materials/items/black-lacquer/thumb.webp" width="48" alt=""> | Zwart gelakt<br>`black-lacquer` | verf | glanzend |
 
 </details>
 

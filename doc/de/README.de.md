@@ -44,6 +44,7 @@ Integration oder der Karte.
 | `fences` | Zaunarten: Höhe, Dicke, Pfosten, durchsichtig oder blickdicht, Hecken | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `sprinklers` | Modelle von Rasenregnern: was sie ausbringen, wie weit sie reichen, welchen Sektor sie abdecken | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `vehicles` | Silhouetten von Autos: ein paar Längen und die Aufteilung der Karosserie in Motorhaube, Scheiben, Dach und Heck | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `materials` | womit die Teile eines platzierten Möbels überzogen werden können: Hölzer, Stoffe, Leder, Steine, Metalle, aus wenigen Zahlen gemalt | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 
 Der Katalog folgt den Konventionen von
 [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog): ein Ordner je
@@ -112,6 +113,10 @@ vehicles/
     vehicle.json                name, size, wheelbase, wheels, shares of the length
                                 (bonnet, windows, boot), belt line, roof
                                 (no picture: a silhouette is picked by name, under its icon)
+materials/
+  items/<material_id>/
+    material.json               name, family, metalness, painted surface
+    image.webp, thumb.webp      a square of it (render_previews.py)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -433,7 +438,7 @@ Höhe, mit seinen Pfosten. Ein eigenes Foto oder eine eigene Zeichnung kann sie 
 </details>
 
 <details>
-<summary><b>Objekte</b> (55)</summary>
+<summary><b>Objekte</b> (58)</summary>
 
 |  | ID | Objekt | Kategorie | Breite x Tiefe x Höhe | Teile |
 |---|---|---|---|---|---|
@@ -451,6 +456,7 @@ Höhe, mit seinen Pfosten. Ein eigenes Foto oder eine eigene Zeichnung kann sie 
 | <img src="../../objects/items/planter/thumb.webp" width="48" alt=""> | `planter` | Pflanzkübel | Garten | 1 x 0.4 x 0.68 m | 6 |
 | <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Sonnenliege | Garten | 0.66 x 1.86 x 0.72 m | 6 |
 | <img src="../../objects/items/parasol/thumb.webp" width="48" alt=""> | `parasol` | Sonnenschirm | Garten | 2.6 x 2.6 x 2.45 m | 3 |
+| <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer | Haushaltsgerät | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Dunstabzugshaube | Haushaltsgerät | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Einbaubackofen | Haushaltsgerät | 0.6 x 0.6 x 0.6 m | 4 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Fernseher | Haushaltsgerät | 1.24 x 0.22 x 0.82 m | 4 |
@@ -460,6 +466,7 @@ Höhe, mit seinen Pfosten. Ein eigenes Foto oder eine eigene Zeichnung kann sie 
 | <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Kühlschrank | Haushaltsgerät | 0.6 x 0.67 x 1.85 m | 4 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Mikrowelle | Haushaltsgerät | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Side-by-Side-Kühlschrank | Haushaltsgerät | 0.91 x 0.75 x 1.78 m | 5 |
+| <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Wand-TV | Haushaltsgerät | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Waschmaschine | Haushaltsgerät | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Wäschetrockner | Haushaltsgerät | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/bathtub/thumb.webp" width="48" alt=""> | `bathtub` | Badewanne | Sanitär | 0.75 x 1.7 x 0.75 m | 4 |
@@ -471,6 +478,7 @@ Höhe, mit seinen Pfosten. Ein eigenes Foto oder eine eigene Zeichnung kann sie 
 | <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Barhocker | Sitzmöbel | 0.42 x 0.42 x 0.76 m | 4 |
 | <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Bürostuhl | Sitzmöbel | 0.64 x 0.64 x 1.1 m | 13 |
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Dreisitzer-Sofa | Sitzmöbel | 2.1 x 0.9 x 0.58 m | 8 |
+| <img src="../../objects/items/gaming-chair/thumb.webp" width="48" alt=""> | `gaming-chair` | Gaming-Stuhl | Sitzmöbel | 0.68 x 0.71 x 1.34 m | 18 |
 | <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Hocker | Sitzmöbel | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Sessel | Sitzmöbel | 0.84 x 0.84 x 0.6 m | 5 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Stuhl | Sitzmöbel | 0.42 x 0.42 x 0.9 m | 7 |
@@ -683,6 +691,34 @@ Höhe, mit seinen Pfosten. Ein eigenes Foto oder eine eigene Zeichnung kann sie 
 | Kompaktwagen<br>`hatchback` | 4.32 × 1.8 × 1.45 m | 2.67 m | fest |
 | Limousine<br>`sedan` | 4.75 × 1.83 × 1.44 m | 2.85 m | fest |
 | SUV<br>`suv` | 4.72 × 1.89 × 1.68 m | 2.86 m | fest |
+
+</details>
+
+<details>
+<summary><b>Materialien</b> (20)</summary>
+
+|  | Material | Familie | Oberfläche |
+|---|---|---|---|
+| <img src="../../materials/items/oak-boards/thumb.webp" width="48" alt=""> | Eichendielen<br>`oak-boards` | Holz | matt |
+| <img src="../../materials/items/light-oak/thumb.webp" width="48" alt=""> | Helle Eiche<br>`light-oak` | Holz | matt |
+| <img src="../../materials/items/pine/thumb.webp" width="48" alt=""> | Kiefer<br>`pine` | Holz | matt |
+| <img src="../../materials/items/walnut/thumb.webp" width="48" alt=""> | Nussbaum<br>`walnut` | Holz | matt |
+| <img src="../../materials/items/rattan/thumb.webp" width="48" alt=""> | Rattan<br>`rattan` | Holz | matt |
+| <img src="../../materials/items/white-ceramic/thumb.webp" width="48" alt=""> | Weiße Keramik<br>`white-ceramic` | Keramik | glänzend |
+| <img src="../../materials/items/white-plastic/thumb.webp" width="48" alt=""> | Weißer Kunststoff<br>`white-plastic` | Kunststoff | seidenmatt |
+| <img src="../../materials/items/black-lacquer/thumb.webp" width="48" alt=""> | Schwarzlack<br>`black-lacquer` | Lack | glänzend |
+| <img src="../../materials/items/white-lacquer/thumb.webp" width="48" alt=""> | Weißlack<br>`white-lacquer` | Lack | glänzend |
+| <img src="../../materials/items/cognac-leather/thumb.webp" width="48" alt=""> | Cognacfarbenes Leder<br>`cognac-leather` | Leder | seidenmatt |
+| <img src="../../materials/items/black-leather/thumb.webp" width="48" alt=""> | Schwarzes Leder<br>`black-leather` | Leder | seidenmatt |
+| <img src="../../materials/items/brushed-steel/thumb.webp" width="48" alt=""> | Gebürsteter Edelstahl<br>`brushed-steel` | Metall | seidenmatt, metallisch |
+| <img src="../../materials/items/black-metal/thumb.webp" width="48" alt=""> | Mattschwarzes Metall<br>`black-metal` | Metall | matt, metallisch |
+| <img src="../../materials/items/brass/thumb.webp" width="48" alt=""> | Messing<br>`brass` | Metall | glänzend, metallisch |
+| <img src="../../materials/items/black-granite/thumb.webp" width="48" alt=""> | Schwarzer Granit<br>`black-granite` | Stein | glänzend |
+| <img src="../../materials/items/white-marble/thumb.webp" width="48" alt=""> | Weißer Marmor<br>`white-marble` | Stein | glänzend |
+| <img src="../../materials/items/beige-linen/thumb.webp" width="48" alt=""> | Beiges Leinen<br>`beige-linen` | Stoff | matt |
+| <img src="../../materials/items/blue-velvet/thumb.webp" width="48" alt=""> | Blauer Samt<br>`blue-velvet` | Stoff | matt |
+| <img src="../../materials/items/grey-fabric/thumb.webp" width="48" alt=""> | Grauer Stoff<br>`grey-fabric` | Stoff | matt |
+| <img src="../../materials/items/green-velvet/thumb.webp" width="48" alt=""> | Grüner Samt<br>`green-velvet` | Stoff | matt |
 
 </details>
 

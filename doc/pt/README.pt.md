@@ -44,6 +44,7 @@ integração ou do cartão.
 | `fences` | tipos de vedação: altura, espessura, postes, vazadas ou cheias, sebes | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `sprinklers` | modelos de aspersores de relvado: o que lançam, até onde chegam, o arco que cobrem | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `vehicles` | silhuetas de automóveis: alguns comprimentos e a repartição da carroçaria entre capô, vidros, tejadilho e bagageira | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `materials` | com que se podem revestir as partes de um móvel colocado: madeiras, tecidos, couros, pedras, metais, pintados a partir de poucos números | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 
 O catálogo segue as convenções do
 [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog): uma pasta por
@@ -112,6 +113,10 @@ vehicles/
     vehicle.json                name, size, wheelbase, wheels, shares of the length
                                 (bonnet, windows, boot), belt line, roof
                                 (no picture: a silhouette is picked by name, under its icon)
+materials/
+  items/<material_id>/
+    material.json               name, family, metalness, painted surface
+    image.webp, thumb.webp      a square of it (render_previews.py)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -431,7 +436,7 @@ fotografia ou um desenho seu pode substituí-las.
 </details>
 
 <details>
-<summary><b>Objetos</b> (55)</summary>
+<summary><b>Objetos</b> (58)</summary>
 
 |  | Id | Objeto | Categoria | Largura x profundidade x altura | Peças |
 |---|---|---|---|---|---|
@@ -452,6 +457,7 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Banco de bar | assento | 0.42 x 0.42 x 0.76 m | 4 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Cadeira | assento | 0.42 x 0.42 x 0.9 m | 7 |
 | <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Cadeira de escritório | assento | 0.64 x 0.64 x 1.1 m | 13 |
+| <img src="../../objects/items/gaming-chair/thumb.webp" width="48" alt=""> | `gaming-chair` | Cadeira gamer | assento | 0.68 x 0.71 x 1.34 m | 18 |
 | <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Poltrona | assento | 0.84 x 0.84 x 0.6 m | 5 |
 | <img src="../../objects/items/sofa-2-seats/thumb.webp" width="48" alt=""> | `sofa-2-seats` | Sofá de 2 lugares | assento | 1.5 x 0.9 x 0.58 m | 7 |
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Sofá de 3 lugares | assento | 2.1 x 0.9 x 0.58 m | 8 |
@@ -463,6 +469,7 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano vertical de parede | decoração | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Planta em vaso | decoração | 0.62 x 0.62 x 1.18 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tapete | decoração | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computador | eletrodoméstico | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Exaustor | eletrodoméstico | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Fogão | eletrodoméstico | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno encastrável | eletrodoméstico | 0.6 x 0.6 x 0.6 m | 4 |
@@ -474,6 +481,7 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Máquina de secar | eletrodoméstico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Placa | eletrodoméstico | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisão | eletrodoméstico | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | TV de parede | eletrodoméstico | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/garden-chair/thumb.webp" width="48" alt=""> | `garden-chair` | Cadeira de jardim | jardim | 0.5 x 0.5 x 0.89 m | 8 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Churrasqueira | jardim | 0.91 x 0.5 x 1.17 m | 9 |
 | <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Espreguiçadeira | jardim | 0.66 x 1.86 x 0.72 m | 6 |
@@ -681,6 +689,34 @@ fotografia ou um desenho seu pode substituí-las.
 | Coupé<br>`coupe` | 4.7 × 1.85 × 1.38 m | 2.85 m | rígido |
 | Descapotável<br>`convertible` | 4.7 × 1.85 × 1.38 m | 2.85 m | capota |
 | SUV<br>`suv` | 4.72 × 1.89 × 1.68 m | 2.86 m | rígido |
+
+</details>
+
+<details>
+<summary><b>Materiais</b> (20)</summary>
+
+|  | Material | Família | Acabamento |
+|---|---|---|---|
+| <img src="../../materials/items/white-ceramic/thumb.webp" width="48" alt=""> | Cerâmica branca<br>`white-ceramic` | cerâmica | brilhante |
+| <img src="../../materials/items/cognac-leather/thumb.webp" width="48" alt=""> | Couro conhaque<br>`cognac-leather` | couro | acetinado |
+| <img src="../../materials/items/black-leather/thumb.webp" width="48" alt=""> | Couro preto<br>`black-leather` | couro | acetinado |
+| <img src="../../materials/items/light-oak/thumb.webp" width="48" alt=""> | Carvalho claro<br>`light-oak` | madeira | mate |
+| <img src="../../materials/items/walnut/thumb.webp" width="48" alt=""> | Nogueira<br>`walnut` | madeira | mate |
+| <img src="../../materials/items/pine/thumb.webp" width="48" alt=""> | Pinho<br>`pine` | madeira | mate |
+| <img src="../../materials/items/oak-boards/thumb.webp" width="48" alt=""> | Tábuas de carvalho<br>`oak-boards` | madeira | mate |
+| <img src="../../materials/items/rattan/thumb.webp" width="48" alt=""> | Vime<br>`rattan` | madeira | mate |
+| <img src="../../materials/items/brushed-steel/thumb.webp" width="48" alt=""> | Aço escovado<br>`brushed-steel` | metal | acetinado, metálico |
+| <img src="../../materials/items/brass/thumb.webp" width="48" alt=""> | Latão<br>`brass` | metal | brilhante, metálico |
+| <img src="../../materials/items/black-metal/thumb.webp" width="48" alt=""> | Metal preto mate<br>`black-metal` | metal | mate, metálico |
+| <img src="../../materials/items/black-granite/thumb.webp" width="48" alt=""> | Granito preto<br>`black-granite` | pedra | brilhante |
+| <img src="../../materials/items/white-marble/thumb.webp" width="48" alt=""> | Mármore branco<br>`white-marble` | pedra | brilhante |
+| <img src="../../materials/items/white-lacquer/thumb.webp" width="48" alt=""> | Lacado branco<br>`white-lacquer` | pintura | brilhante |
+| <img src="../../materials/items/black-lacquer/thumb.webp" width="48" alt=""> | Lacado preto<br>`black-lacquer` | pintura | brilhante |
+| <img src="../../materials/items/white-plastic/thumb.webp" width="48" alt=""> | Plástico branco<br>`white-plastic` | plástico | acetinado |
+| <img src="../../materials/items/beige-linen/thumb.webp" width="48" alt=""> | Linho bege<br>`beige-linen` | tecido | mate |
+| <img src="../../materials/items/grey-fabric/thumb.webp" width="48" alt=""> | Tecido cinzento<br>`grey-fabric` | tecido | mate |
+| <img src="../../materials/items/blue-velvet/thumb.webp" width="48" alt=""> | Veludo azul<br>`blue-velvet` | tecido | mate |
+| <img src="../../materials/items/green-velvet/thumb.webp" width="48" alt=""> | Veludo verde<br>`green-velvet` | tecido | mate |
 
 </details>
 

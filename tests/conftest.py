@@ -317,6 +317,33 @@ def vehicle() -> dict:
     return copy.deepcopy(VEHICLE)
 
 
+MATERIAL = {
+    "name": {
+        "en": "Oak",
+        "fr": "Chêne",
+        "de": "Eiche",
+        "es": "Roble",
+        "it": "Rovere",
+        "pl": "Dąb",
+        "pt": "Carvalho",
+    },
+    "category": "wood",
+    "icon": "mdi:tree",
+    "surface": {
+        "color": "#c9a46c",
+        "roughness": 0.75,
+        "tile": 0.6,
+        "grain": 0.2,
+        "speckles": [{"color": "#9c7643", "amount": 0.3, "size": 0.004, "stretch": 8}],
+    },
+}
+
+
+@pytest.fixture
+def material() -> dict:
+    return copy.deepcopy(MATERIAL)
+
+
 @pytest.fixture
 def root(tmp_path: Path) -> Path:
     """A minimal valid catalog: one entry of each kind, no picture."""
@@ -333,4 +360,5 @@ def root(tmp_path: Path) -> Path:
     dump(tmp_path / "lights/items/hue-calla/light.json", LIGHT)
     dump(tmp_path / "solar/items/half-cells-108/solar_panel.json", SOLAR_PANEL)
     dump(tmp_path / "vehicles/items/suv/vehicle.json", VEHICLE)
+    dump(tmp_path / "materials/items/light-oak/material.json", MATERIAL)
     return tmp_path

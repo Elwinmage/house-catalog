@@ -13,6 +13,7 @@ from conftest import (
     FENCE,
     FISH,
     LOTUS,
+    MATERIAL,
     OBJECT,
     TERRACE,
     TREE,
@@ -264,6 +265,7 @@ def test_only_missing_pictures_are_drawn(root: Path, quick):
     ):
         (root / folder / "image.webp").write_bytes(b"drawn")
     (root / "fences/items/mesh/thumb.webp").write_bytes(b"drawn")
+    (root / "materials/items/light-oak/image.webp").write_bytes(b"drawn")
     assert rp.write_pictures(root) == ["trees/oak"]
     assert quick == ["Oak"]
     with Image.open(root / "trees/items/oak/image.webp") as image:
@@ -286,6 +288,7 @@ EVERY_ENTRY = [
     "walls/rubble-stone",
     "copings/brick",
     "fences/mesh",
+    "materials/light-oak",
 ]
 
 
@@ -293,7 +296,7 @@ def test_command(root: Path, quick, capsys):
     args = ["--root", str(root)]
     assert rp.main(args) == 0
     assert (
-        "".join(f"drawn: {name}\n" for name in EVERY_ENTRY) + "8 entries drawn"
+        "".join(f"drawn: {name}\n" for name in EVERY_ENTRY) + "9 entries drawn"
         in capsys.readouterr().out
     )
     assert rp.main([*args, "oak"]) == 0
@@ -313,6 +316,7 @@ def test_real_drawing_ends_in_a_file(root: Path, monkeypatch):
         "wall": lambda data: rp.wall_pictures(data, 32, 16),
         "coping": lambda data: rp.coping_pictures(data, 32, 16),
         "fence": lambda data: rp.fence_pictures(data, 32, 16),
+        "material": lambda data: rp.material_pictures(data, 32, 16),
     }
     assert set(small) == set(rp.PICTURES)
     monkeypatch.setattr(rp, "PICTURES", small)
@@ -1107,3 +1111,11 @@ def test_fence_pictures_stand_on_the_ground_with_their_posts():
     # a thick fence throws a wider shadow on the ground
     thick = np.array(rp.fence_picture(FENCE | {"thickness": 0.3}, 96))[:, :, 3]
     assert (thick > 0).sum() > (np.array(image)[:, :, 3] > 0).sum()
+
+
+def test_material_pictures_show_a_swatch_of_it():
+    image, thumb = rp.material_pictures(MATERIAL, 64, 24)
+    assert (image.size, thumb.size) == ((64, 64), (24, 24))
+    alpha = np.array(image)[:, :, 3]
+    assert alpha[0, 0] == 0 and alpha[32, 32] == 255
+    assert pixels(image, "#c9a46c", tolerance=90) > 600  # the oak

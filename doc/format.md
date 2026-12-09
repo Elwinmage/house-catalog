@@ -372,6 +372,20 @@ window╱             ╲
 A silhouette is picked from a list of names under its icon: these entries
 carry no picture, like the sprinklers.
 
+## Materials
+
+What the parts of a placed piece of furniture may be covered with instead of
+their plain colour (the card offers it for each colour of the object, so all
+the parts of one colour change together).
+
+| Field | Meaning |
+|---|---|
+| `category` | `wood`, `fabric`, `leather`, `stone`, `metal`, `ceramic`, `plastic`, `paint` or `other`: the family the lists sort it in. |
+| `metalness` | 0 (default) to 1: how much it mirrors its surroundings; only a metal has some. |
+| `surface` | A painted surface (above). Its `tile` is small, a few tens of centimetres: the weave of a fabric, the grain of a wood. Stretched grains (`speckles` with a `stretch`) suggest the grain of a wood, the veins of a marble or the lines of a brushed metal; a wood laid in boards takes `joints`. |
+
+The texture is wrapped over every face of the parts at its real scale.
+
 ## Shared fields
 
 | Field | Meaning |

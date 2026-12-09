@@ -44,6 +44,7 @@ of car is a pull request here, not a new release of the integration or of the ca
 | `fences` | kinds of fences: height, thickness, posts, see-through or solid, hedges | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `sprinklers` | models of lawn sprinkler: what they throw, how far they reach, the arc they cover | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `vehicles` | silhouettes of cars: a few lengths, and how the body is shared out between bonnet, windows, roof and boot | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `materials` | what the parts of a placed piece of furniture may be covered with: woods, fabrics, leathers, stones, metals, painted from a few numbers | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 
 The catalog follows the conventions of
 [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog): one folder
@@ -112,6 +113,10 @@ vehicles/
     vehicle.json                name, size, wheelbase, wheels, shares of the length
                                 (bonnet, windows, boot), belt line, roof
                                 (no picture: a silhouette is picked by name, under its icon)
+materials/
+  items/<material_id>/
+    material.json               name, family, metalness, painted surface
+    image.webp, thumb.webp      a square of it (render_previews.py)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -428,12 +433,13 @@ own may replace them.
 </details>
 
 <details>
-<summary><b>Objects</b> (55)</summary>
+<summary><b>Objects</b> (58)</summary>
 
 |  | Id | Object | Category | Width x depth x height | Parts |
 |---|---|---|---|---|---|
 | <img src="objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | American fridge | appliance | 0.91 x 0.75 x 1.78 m | 5 |
 | <img src="objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Built-in oven | appliance | 0.6 x 0.6 x 0.6 m | 4 |
+| <img src="objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer | appliance | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cooker | appliance | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Dishwasher | appliance | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Extractor hood | appliance | 0.6 x 0.5 x 2.43 m | 3 |
@@ -442,6 +448,7 @@ own may replace them.
 | <img src="objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Microwave | appliance | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="objects/items/television/thumb.webp" width="48" alt=""> | `television` | Television | appliance | 1.24 x 0.22 x 0.82 m | 4 |
 | <img src="objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Tumble dryer | appliance | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Wall-mounted TV | appliance | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Washing machine | appliance | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Double bed | bed | 1.66 x 2.1 x 0.9 m | 6 |
 | <img src="objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Single bed | bed | 0.96 x 2.1 x 0.9 m | 5 |
@@ -466,6 +473,7 @@ own may replace them.
 | <img src="objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Bar stool | seating | 0.42 x 0.42 x 0.76 m | 4 |
 | <img src="objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Bench | seating | 1.4 x 0.36 x 0.47 m | 5 |
 | <img src="objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Chair | seating | 0.42 x 0.42 x 0.9 m | 7 |
+| <img src="objects/items/gaming-chair/thumb.webp" width="48" alt=""> | `gaming-chair` | Gaming chair | seating | 0.68 x 0.71 x 1.34 m | 18 |
 | <img src="objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Office chair | seating | 0.64 x 0.64 x 1.1 m | 13 |
 | <img src="objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Stool | seating | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Three-seat sofa | seating | 2.1 x 0.9 x 0.58 m | 8 |
@@ -678,6 +686,34 @@ own may replace them.
 | Hatchback<br>`hatchback` | 4.32 × 1.8 × 1.45 m | 2.67 m | hard |
 | Saloon<br>`sedan` | 4.75 × 1.83 × 1.44 m | 2.85 m | hard |
 | SUV<br>`suv` | 4.72 × 1.89 × 1.68 m | 2.86 m | hard |
+
+</details>
+
+<details>
+<summary><b>Materials</b> (20)</summary>
+
+|  | Material | Family | Finish |
+|---|---|---|---|
+| <img src="materials/items/white-ceramic/thumb.webp" width="48" alt=""> | White ceramic<br>`white-ceramic` | ceramic | glossy |
+| <img src="materials/items/beige-linen/thumb.webp" width="48" alt=""> | Beige linen<br>`beige-linen` | fabric | matt |
+| <img src="materials/items/blue-velvet/thumb.webp" width="48" alt=""> | Blue velvet<br>`blue-velvet` | fabric | matt |
+| <img src="materials/items/green-velvet/thumb.webp" width="48" alt=""> | Green velvet<br>`green-velvet` | fabric | matt |
+| <img src="materials/items/grey-fabric/thumb.webp" width="48" alt=""> | Grey fabric<br>`grey-fabric` | fabric | matt |
+| <img src="materials/items/black-leather/thumb.webp" width="48" alt=""> | Black leather<br>`black-leather` | leather | satin |
+| <img src="materials/items/cognac-leather/thumb.webp" width="48" alt=""> | Cognac leather<br>`cognac-leather` | leather | satin |
+| <img src="materials/items/brass/thumb.webp" width="48" alt=""> | Brass<br>`brass` | metal | glossy, metallic |
+| <img src="materials/items/brushed-steel/thumb.webp" width="48" alt=""> | Brushed steel<br>`brushed-steel` | metal | satin, metallic |
+| <img src="materials/items/black-metal/thumb.webp" width="48" alt=""> | Matt black metal<br>`black-metal` | metal | matt, metallic |
+| <img src="materials/items/black-lacquer/thumb.webp" width="48" alt=""> | Black lacquer<br>`black-lacquer` | paint | glossy |
+| <img src="materials/items/white-lacquer/thumb.webp" width="48" alt=""> | White lacquer<br>`white-lacquer` | paint | glossy |
+| <img src="materials/items/white-plastic/thumb.webp" width="48" alt=""> | White plastic<br>`white-plastic` | plastic | satin |
+| <img src="materials/items/black-granite/thumb.webp" width="48" alt=""> | Black granite<br>`black-granite` | stone | glossy |
+| <img src="materials/items/white-marble/thumb.webp" width="48" alt=""> | White marble<br>`white-marble` | stone | glossy |
+| <img src="materials/items/light-oak/thumb.webp" width="48" alt=""> | Light oak<br>`light-oak` | wood | matt |
+| <img src="materials/items/oak-boards/thumb.webp" width="48" alt=""> | Oak boards<br>`oak-boards` | wood | matt |
+| <img src="materials/items/pine/thumb.webp" width="48" alt=""> | Pine<br>`pine` | wood | matt |
+| <img src="materials/items/rattan/thumb.webp" width="48" alt=""> | Rattan<br>`rattan` | wood | matt |
+| <img src="materials/items/walnut/thumb.webp" width="48" alt=""> | Walnut<br>`walnut` | wood | matt |
 
 </details>
 

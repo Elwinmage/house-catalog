@@ -44,6 +44,7 @@ czy karty.
 | `fences` | rodzaje ogrodzeń: wysokość, grubość, słupki, ażurowe lub pełne, żywopłoty | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `sprinklers` | modele zraszaczy trawnikowych: czym zraszają, jak daleko sięgają, jaki sektor obejmują | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `vehicles` | sylwetki samochodów: kilka długości i podział nadwozia na maskę, szyby, dach i bagażnik | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `materials` | czym można pokryć części postawionego mebla: drewno, tkaniny, skóry, kamienie, metale, malowane z kilku liczb | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 
 Katalog stosuje konwencje
 [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog): jeden folder na wpis,
@@ -112,6 +113,10 @@ vehicles/
     vehicle.json                name, size, wheelbase, wheels, shares of the length
                                 (bonnet, windows, boot), belt line, roof
                                 (no picture: a silhouette is picked by name, under its icon)
+materials/
+  items/<material_id>/
+    material.json               name, family, metalness, painted surface
+    image.webp, thumb.webp      a square of it (render_previews.py)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -425,7 +430,7 @@ rysunkiem.
 </details>
 
 <details>
-<summary><b>Obiekty</b> (55)</summary>
+<summary><b>Obiekty</b> (58)</summary>
 
 |  | Id | Obiekt | Kategoria | Szerokość x głębokość x wysokość | Części |
 |---|---|---|---|---|---|
@@ -459,6 +464,7 @@ rysunkiem.
 | <img src="../../objects/items/washbasin/thumb.webp" width="48" alt=""> | `washbasin` | Umywalka | sanitariaty | 0.56 x 0.44 x 1.04 m | 5 |
 | <img src="../../objects/items/bathtub/thumb.webp" width="48" alt=""> | `bathtub` | Wanna | sanitariaty | 0.75 x 1.7 x 0.75 m | 4 |
 | <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Fotel | siedzisko | 0.84 x 0.84 x 0.6 m | 5 |
+| <img src="../../objects/items/gaming-chair/thumb.webp" width="48" alt=""> | `gaming-chair` | Fotel gamingowy | siedzisko | 0.68 x 0.71 x 1.34 m | 18 |
 | <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Hoker | siedzisko | 0.42 x 0.42 x 0.76 m | 4 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Krzesło | siedzisko | 0.42 x 0.42 x 0.9 m | 7 |
 | <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Krzesło biurowe | siedzisko | 0.64 x 0.64 x 1.1 m | 13 |
@@ -466,6 +472,7 @@ rysunkiem.
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Sofa 3-osobowa | siedzisko | 2.1 x 0.9 x 0.58 m | 8 |
 | <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Taboret | siedzisko | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="../../objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Ławka | siedzisko | 1.4 x 0.36 x 0.47 m | 5 |
+| <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Komputer | sprzęt AGD | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Kuchenka | sprzęt AGD | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Lodówka | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 4 |
 | <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Lodówka side by side | sprzęt AGD | 0.91 x 0.75 x 1.78 m | 5 |
@@ -476,6 +483,7 @@ rysunkiem.
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Płyta grzewcza | sprzęt AGD | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Suszarka | sprzęt AGD | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Telewizor | sprzęt AGD | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Telewizor ścienny | sprzęt AGD | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Zmywarka | sprzęt AGD | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Biurko | stół | 1.4 x 0.74 x 0.75 m | 10 |
 | <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Okrągły stół | stół | 1.1 x 1.1 x 0.77 m | 3 |
@@ -675,6 +683,34 @@ rysunkiem.
 | Kombi<br>`estate` | 4.75 × 1.83 × 1.46 m | 2.85 m | sztywny |
 | Sedan<br>`sedan` | 4.75 × 1.83 × 1.44 m | 2.85 m | sztywny |
 | SUV<br>`suv` | 4.72 × 1.89 × 1.68 m | 2.86 m | sztywny |
+
+</details>
+
+<details>
+<summary><b>Materiały</b> (20)</summary>
+
+|  | Materiał | Rodzina | Wykończenie |
+|---|---|---|---|
+| <img src="../../materials/items/white-ceramic/thumb.webp" width="48" alt=""> | Biała ceramika<br>`white-ceramic` | ceramika | błyszczące |
+| <img src="../../materials/items/oak-boards/thumb.webp" width="48" alt=""> | Deski dębowe<br>`oak-boards` | drewno | matowe |
+| <img src="../../materials/items/light-oak/thumb.webp" width="48" alt=""> | Jasny dąb<br>`light-oak` | drewno | matowe |
+| <img src="../../materials/items/walnut/thumb.webp" width="48" alt=""> | Orzech<br>`walnut` | drewno | matowe |
+| <img src="../../materials/items/rattan/thumb.webp" width="48" alt=""> | Rattan<br>`rattan` | drewno | matowe |
+| <img src="../../materials/items/pine/thumb.webp" width="48" alt=""> | Sosna<br>`pine` | drewno | matowe |
+| <img src="../../materials/items/white-lacquer/thumb.webp" width="48" alt=""> | Biały lakier<br>`white-lacquer` | farba | błyszczące |
+| <img src="../../materials/items/black-lacquer/thumb.webp" width="48" alt=""> | Czarny lakier<br>`black-lacquer` | farba | błyszczące |
+| <img src="../../materials/items/white-marble/thumb.webp" width="48" alt=""> | Biały marmur<br>`white-marble` | kamień | błyszczące |
+| <img src="../../materials/items/black-granite/thumb.webp" width="48" alt=""> | Czarny granit<br>`black-granite` | kamień | błyszczące |
+| <img src="../../materials/items/black-metal/thumb.webp" width="48" alt=""> | Czarny matowy metal<br>`black-metal` | metal | matowe, metaliczne |
+| <img src="../../materials/items/brass/thumb.webp" width="48" alt=""> | Mosiądz<br>`brass` | metal | błyszczące, metaliczne |
+| <img src="../../materials/items/brushed-steel/thumb.webp" width="48" alt=""> | Szczotkowana stal<br>`brushed-steel` | metal | satynowe, metaliczne |
+| <img src="../../materials/items/black-leather/thumb.webp" width="48" alt=""> | Czarna skóra<br>`black-leather` | skóra | satynowe |
+| <img src="../../materials/items/cognac-leather/thumb.webp" width="48" alt=""> | Skóra koniakowa<br>`cognac-leather` | skóra | satynowe |
+| <img src="../../materials/items/beige-linen/thumb.webp" width="48" alt=""> | Beżowy len<br>`beige-linen` | tkanina | matowe |
+| <img src="../../materials/items/blue-velvet/thumb.webp" width="48" alt=""> | Niebieski welur<br>`blue-velvet` | tkanina | matowe |
+| <img src="../../materials/items/grey-fabric/thumb.webp" width="48" alt=""> | Szara tkanina<br>`grey-fabric` | tkanina | matowe |
+| <img src="../../materials/items/green-velvet/thumb.webp" width="48" alt=""> | Zielony welur<br>`green-velvet` | tkanina | matowe |
+| <img src="../../materials/items/white-plastic/thumb.webp" width="48" alt=""> | Biały plastik<br>`white-plastic` | tworzywo | satynowe |
 
 </details>
 

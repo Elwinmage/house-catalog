@@ -92,6 +92,7 @@ DESCRIPTORS = {
     "light": "light.json",
     "solar_panel": "solar_panel.json",
     "vehicle": "vehicle.json",
+    "material": "material.json",
 }
 #: Folder of each kind, from the root of the repository
 FOLDERS = {
@@ -107,6 +108,7 @@ FOLDERS = {
     "light": "lights/items",
     "solar_panel": "solar/items",
     "vehicle": "vehicles/items",
+    "material": "materials/items",
 }
 
 
@@ -140,6 +142,7 @@ class Context:
     lights: dict[str, dict[str, Any]] = field(default_factory=dict)
     solar_panels: dict[str, dict[str, Any]] = field(default_factory=dict)
     vehicles: dict[str, dict[str, Any]] = field(default_factory=dict)
+    materials: dict[str, dict[str, Any]] = field(default_factory=dict)
 
 
 def where_of(kind: str, entry_id: str) -> str:
@@ -727,6 +730,19 @@ def _check_vehicle(report, where, entry_id, data, files, ctx) -> None:
     # (no picture is asked for: a silhouette is picked from a list of names, under its icon)
 
 
+def _check_material(report, where, entry_id, data, files, ctx) -> None:
+    _check_i18n(report, where, data["name"])
+    _check_surface(report, where, data["surface"])
+    if data.get("metalness", 0) > 0 and data["category"] != "metal":
+        report.warn(
+            where,
+            f"metalness {data['metalness']} on a {data['category']}: "
+            "only a metal mirrors its surroundings",
+        )
+    if not _has_image(files):
+        report.warn(where, "no picture, only the icon will be shown")
+
+
 _RULES = {
     "tree": _check_tree,
     "object": _check_object,
@@ -740,6 +756,7 @@ _RULES = {
     "light": _check_light,
     "solar_panel": _check_solar_panel,
     "vehicle": _check_vehicle,
+    "material": _check_material,
 }
 #: Group of `Context` the accepted entries of each kind join
 _GROUPS = {
@@ -755,6 +772,7 @@ _GROUPS = {
     "light": "lights",
     "solar_panel": "solar_panels",
     "vehicle": "vehicles",
+    "material": "materials",
 }
 
 

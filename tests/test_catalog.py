@@ -44,14 +44,15 @@ def test_content_hash_follows_the_content_only(root: Path):
 def test_valid_catalog(root: Path, capsys):
     report = validate.validate(root)
     assert report.errors == []
-    # translations and pictures of each of the eight drawn entries, the names of the two varieties
+    # translations and pictures of each of the eight drawn entries, the names of the two varieties,
+    # the picture of the material
     # (a sprinkler is shown by its icon: it asks for neither)
-    assert len(report.warnings) == 18
+    assert len(report.warnings) == 19
     assert validate.main(["--root", str(root)]) == 0
     assert validate.main(["--root", str(root), "--strict"]) == 1
     out = capsys.readouterr().out
     assert "warning: trees/items/oak: missing translations" in out
-    assert "0 error(s), 18 warning(s)" in out
+    assert "0 error(s), 19 warning(s)" in out
 
 
 def test_broken_catalog(root: Path, capsys):

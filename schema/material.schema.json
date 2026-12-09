@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Elwinmage/house-catalog/schema/material.schema.json",
+  "title": "Material (materials/items/<id>/material.json)",
+  "description": "What the parts of a piece of furniture placed in the house view may be covered with instead of their plain colour: a wood, a fabric, a leather, a stone, a metal. Its texture is painted from a few numbers, like the surface of a terrace, and wrapped over the parts at its real scale.",
+  "type": "object",
+  "required": ["name", "category", "surface"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "$ref": "common.schema.json#/$defs/i18n" },
+    "icon": { "$ref": "common.schema.json#/$defs/icon" },
+    "category": {
+      "description": "Family of the material, to sort the lists.",
+      "enum": ["wood", "fabric", "leather", "stone", "metal", "ceramic", "plastic", "paint", "other"]
+    },
+    "metalness": {
+      "description": "0 for a material that is not a metal, 1 for a bare metal: how much it mirrors its surroundings.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 0
+    },
+    "surface": {
+      "description": "What is seen on the parts. `tile` is the metres one tile covers: a few tens of centimetres for the weave of a fabric or the grain of a wood. Stretched grains suggest the grain of a wood or the veins of a stone.",
+      "$ref": "common.schema.json#/$defs/surface"
+    }
+  }
+}

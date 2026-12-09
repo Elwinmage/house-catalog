@@ -44,6 +44,7 @@ non una nuova versione dell'integrazione o della scheda.
 | `fences` | tipi di recinzione: altezza, spessore, pali, traforate o piene, siepi | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `sprinklers` | modelli di irrigatori da prato: che cosa lanciano, fin dove arrivano, l'arco che coprono | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `vehicles` | sagome di automobili: poche lunghezze e la ripartizione della carrozzeria tra cofano, vetri, tetto e bagagliaio | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `materials` | ciò di cui si possono rivestire le parti di un mobile posato: legni, tessuti, pelli, pietre, metalli, dipinti da pochi numeri | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 
 Il catalogo segue le convenzioni di
 [reeftech-catalog](https://github.com/Elwinmage/reeftech-catalog): una cartella per
@@ -112,6 +113,10 @@ vehicles/
     vehicle.json                name, size, wheelbase, wheels, shares of the length
                                 (bonnet, windows, boot), belt line, roof
                                 (no picture: a silhouette is picked by name, under its icon)
+materials/
+  items/<material_id>/
+    material.json               name, family, metalness, painted surface
+    image.webp, thumb.webp      a square of it (render_previews.py)
 scripts/                        validate.py, make_release.py, render_previews.py,
                                 readme_catalog.py, sync_client.py (description and
                                 rules into the editor, description and built-in
@@ -432,7 +437,7 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 </details>
 
 <details>
-<summary><b>Oggetti</b> (55)</summary>
+<summary><b>Oggetti</b> (58)</summary>
 
 |  | Id | Oggetto | Categoria | Larghezza x profondità x altezza | Parti |
 |---|---|---|---|---|---|
@@ -456,6 +461,7 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tappeto | decorazione | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Asciugatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Cappa | elettrodomestico | 0.6 x 0.5 x 2.43 m | 3 |
+| <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer fisso | elettrodomestico | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cucina a gas | elettrodomestico | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno | elettrodomestico | 0.6 x 0.6 x 0.6 m | 4 |
 | <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorifero | elettrodomestico | 0.6 x 0.67 x 1.85 m | 4 |
@@ -465,6 +471,7 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Microonde | elettrodomestico | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Piano cottura | elettrodomestico | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisore | elettrodomestico | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | TV a parete | elettrodomestico | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Barbecue a carbone | giardino | 0.91 x 0.5 x 1.17 m | 9 |
 | <img src="../../objects/items/planter/thumb.webp" width="48" alt=""> | `planter` | Fioriera | giardino | 1 x 0.4 x 0.68 m | 6 |
 | <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Lettino | giardino | 0.66 x 1.86 x 0.72 m | 6 |
@@ -484,6 +491,7 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/armchair/thumb.webp" width="48" alt=""> | `armchair` | Poltrona | seduta | 0.84 x 0.84 x 0.6 m | 5 |
 | <img src="../../objects/items/chair/thumb.webp" width="48" alt=""> | `chair` | Sedia | seduta | 0.42 x 0.42 x 0.9 m | 7 |
 | <img src="../../objects/items/office-chair/thumb.webp" width="48" alt=""> | `office-chair` | Sedia da ufficio | seduta | 0.64 x 0.64 x 1.1 m | 13 |
+| <img src="../../objects/items/gaming-chair/thumb.webp" width="48" alt=""> | `gaming-chair` | Sedia gaming | seduta | 0.68 x 0.71 x 1.34 m | 18 |
 | <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Sgabello basso | seduta | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="../../objects/items/bar-stool/thumb.webp" width="48" alt=""> | `bar-stool` | Sgabello da bar | seduta | 0.42 x 0.42 x 0.76 m | 4 |
 | <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Scrivania | tavolo | 1.4 x 0.74 x 0.75 m | 10 |
@@ -682,6 +690,34 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | Station wagon<br>`estate` | 4.75 × 1.83 × 1.46 m | 2.85 m | rigido |
 | SUV<br>`suv` | 4.72 × 1.89 × 1.68 m | 2.86 m | rigido |
 | Utilitaria<br>`city-car` | 3.85 × 1.73 × 1.5 m | 2.5 m | rigido |
+
+</details>
+
+<details>
+<summary><b>Materiali</b> (20)</summary>
+
+|  | Materiale | Famiglia | Finitura |
+|---|---|---|---|
+| <img src="../../materials/items/white-ceramic/thumb.webp" width="48" alt=""> | Ceramica bianca<br>`white-ceramic` | ceramica | lucido |
+| <img src="../../materials/items/oak-boards/thumb.webp" width="48" alt=""> | Doghe di rovere<br>`oak-boards` | legno | opaco |
+| <img src="../../materials/items/walnut/thumb.webp" width="48" alt=""> | Noce<br>`walnut` | legno | opaco |
+| <img src="../../materials/items/pine/thumb.webp" width="48" alt=""> | Pino<br>`pine` | legno | opaco |
+| <img src="../../materials/items/rattan/thumb.webp" width="48" alt=""> | Rattan<br>`rattan` | legno | opaco |
+| <img src="../../materials/items/light-oak/thumb.webp" width="48" alt=""> | Rovere chiaro<br>`light-oak` | legno | opaco |
+| <img src="../../materials/items/brushed-steel/thumb.webp" width="48" alt=""> | Acciaio spazzolato<br>`brushed-steel` | metallo | satinato, metallico |
+| <img src="../../materials/items/black-metal/thumb.webp" width="48" alt=""> | Metallo nero opaco<br>`black-metal` | metallo | opaco, metallico |
+| <img src="../../materials/items/brass/thumb.webp" width="48" alt=""> | Ottone<br>`brass` | metallo | lucido, metallico |
+| <img src="../../materials/items/cognac-leather/thumb.webp" width="48" alt=""> | Pelle cognac<br>`cognac-leather` | pelle | satinato |
+| <img src="../../materials/items/black-leather/thumb.webp" width="48" alt=""> | Pelle nera<br>`black-leather` | pelle | satinato |
+| <img src="../../materials/items/black-granite/thumb.webp" width="48" alt=""> | Granito nero<br>`black-granite` | pietra | lucido |
+| <img src="../../materials/items/white-marble/thumb.webp" width="48" alt=""> | Marmo bianco<br>`white-marble` | pietra | lucido |
+| <img src="../../materials/items/white-plastic/thumb.webp" width="48" alt=""> | Plastica bianca<br>`white-plastic` | plastica | satinato |
+| <img src="../../materials/items/beige-linen/thumb.webp" width="48" alt=""> | Lino beige<br>`beige-linen` | tessuto | opaco |
+| <img src="../../materials/items/grey-fabric/thumb.webp" width="48" alt=""> | Tessuto grigio<br>`grey-fabric` | tessuto | opaco |
+| <img src="../../materials/items/blue-velvet/thumb.webp" width="48" alt=""> | Velluto blu<br>`blue-velvet` | tessuto | opaco |
+| <img src="../../materials/items/green-velvet/thumb.webp" width="48" alt=""> | Velluto verde<br>`green-velvet` | tessuto | opaco |
+| <img src="../../materials/items/white-lacquer/thumb.webp" width="48" alt=""> | Laccato bianco<br>`white-lacquer` | vernice | lucido |
+| <img src="../../materials/items/black-lacquer/thumb.webp" width="48" alt=""> | Laccato nero<br>`black-lacquer` | vernice | lucido |
 
 </details>
 

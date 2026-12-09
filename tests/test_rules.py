@@ -47,6 +47,7 @@ def test_validators_cover_the_kinds_only(validators):
         "coping",
         "fence",
         "light",
+        "material",
         "object",
         "path",
         "pond_fish",
@@ -815,3 +816,25 @@ def test_a_lamp_post_shorter_than_a_bollard_is_a_warning(light, validators):
     assert report.warnings == [
         "lights/items/draft: a lamp post under 1.5 m is a bollard, got 0.9"
     ]
+
+
+def test_a_material_is_a_painted_surface_and_only_a_metal_mirrors(material, validators):
+    assert report_of("material", material, validators).errors == []
+    assert report_of("material", material, validators).warnings == []
+    bare = report_of("material", material, validators, files={"material.json": 400})
+    assert bare.warnings == [
+        "materials/items/draft: no picture, only the icon will be shown"
+    ]
+
+    shiny = material | {"metalness": 0.8}
+    assert report_of("material", shiny, validators).warnings == [
+        "materials/items/draft: metalness 0.8 on a wood: only a metal mirrors its surroundings"
+    ]
+    steel = material | {"category": "metal", "metalness": 0.8}
+    assert report_of("material", steel, validators).warnings == []
+
+    material["surface"]["speckles"][0]["amount"] = 0
+    assert report_of("material", material, validators).warnings == [
+        "materials/items/draft: a grain of #9c7643 covers nothing"
+    ]
+    assert where_of("material", "oak") == "materials/items/oak"

@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import pytest
-from conftest import FENCE, PATH, TERRACE, TREE, VEHICLE, WALL, dump
+from conftest import FENCE, MATERIAL, PATH, TERRACE, TREE, VEHICLE, WALL, dump
 
 import readme_catalog
 
@@ -334,3 +334,50 @@ def test_command_refreshes_the_translations(root: Path, capsys):
     assert "README.md: " in captured.err and "markers" in captured.err
     assert "doc/fr/README.fr.md updated" in captured.out
     assert "<b>Arbres</b> (1)" in french.read_text(encoding="utf-8")
+
+
+def test_the_materials_table(root: Path):
+    dump(
+        root / "materials/items/steel/material.json",
+        MATERIAL
+        | {
+            "name": {"en": "Steel", "fr": "Acier"},
+            "category": "metal",
+            "metalness": 0.9,
+            "surface": {"color": "#b4b9be", "roughness": 0.3},
+        },
+    )
+    dump(
+        root / "materials/items/linen/material.json",
+        MATERIAL
+        | {
+            "name": {"en": "Linen"},
+            "category": "fabric",
+            "surface": {"color": "#d6c8ad", "roughness": 0.5},
+        },
+    )
+    dump(
+        root / "materials/items/raw/material.json",
+        MATERIAL
+        | {"name": {"en": "Raw"}, "category": "other", "surface": {"color": "#d6c8ad"}},
+    )
+    block = readme_catalog.render(root)
+    assert "<summary><b>Materials</b> (4)</summary>" in block
+    assert "|  | Material | Family | Finish |" in block
+    rows = [
+        line
+        for line in block.splitlines()
+        if "`light-oak`" in line
+        or "`steel`" in line
+        or "`linen`" in line
+        or "`raw`" in line
+    ]
+    assert rows == [
+        "|  | Linen<br>`linen` | fabric | satin |",
+        "|  | Steel<br>`steel` | metal | glossy, metallic |",
+        "|  | Raw<br>`raw` | other | matt |",
+        "|  | Oak<br>`light-oak` | wood | matt |",
+    ]
+    french = readme_catalog.render(root, "fr")
+    assert "<summary><b>Matières</b> (4)</summary>" in french
+    assert "|  | Acier<br>`steel` | métal | brillant, métallique |" in french
