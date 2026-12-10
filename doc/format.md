@@ -108,6 +108,7 @@ Each part:
 | `yaw`, `pitch`, `roll` | Rotations about the centre of the part: `yaw` about y (positive turns the front toward +x), `pitch` about x (positive leans the top toward the front), `roll` about z (positive leans the top toward -x). Applied as `Ry(yaw) · Rx(pitch) · Rz(roll)`, the `YXZ` order of three.js. |
 | `color` | Colour of the part. |
 | `tint` | `true`: the part takes the colour chosen for the object when it is placed; `color` is then its default one. |
+| `glow` | What lights up on the part when the entity linked to the placed object is on: `screen` (a box: its front face, toward +z, shows the picture of a television or a monitor), `led` (a power light: lit when on, red on standby), `lamp` (the shade or the bulb of a light). |
 
 The centre of a part is at `(x, elevation + height / 2, z)`. The size of the
 object is the box around its parts (`object_size` in

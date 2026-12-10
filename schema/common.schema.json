@@ -138,6 +138,10 @@
           "description": "Painted with the colour chosen for the object when it is placed; the colour above is then its default one.",
           "type": "boolean",
           "default": false
+        },
+        "glow": {
+          "description": "What lights up on the part when the entity linked to the object is on: `screen` the panel of a television or a monitor (a box: its front face, toward +z, shows the picture), `led` a power light (on, off, red on standby), `lamp` the shade or the bulb of a light.",
+          "enum": ["screen", "led", "lamp"]
         }
       }
     },

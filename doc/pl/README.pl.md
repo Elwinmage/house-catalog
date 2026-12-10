@@ -430,7 +430,7 @@ rysunkiem.
 </details>
 
 <details>
-<summary><b>Obiekty</b> (58)</summary>
+<summary><b>Obiekty</b> (71)</summary>
 
 |  | Id | Obiekt | Kategoria | Szerokość x głębokość x wysokość | Części |
 |---|---|---|---|---|---|
@@ -472,18 +472,31 @@ rysunkiem.
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Sofa 3-osobowa | siedzisko | 2.1 x 0.9 x 0.58 m | 8 |
 | <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Taboret | siedzisko | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="../../objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Ławka | siedzisko | 1.4 x 0.36 x 0.47 m | 5 |
+| <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Klawiatura | sprzęt AGD | 0.44 x 0.14 x 0.03 m | 2 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Komputer | sprzęt AGD | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Kuchenka | sprzęt AGD | 0.6 x 0.64 x 0.95 m | 15 |
+| <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Laptop | sprzęt AGD | 0.34 x 0.29 x 0.23 m | 4 |
 | <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Lodówka | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 4 |
 | <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Lodówka side by side | sprzęt AGD | 0.91 x 0.75 x 1.78 m | 5 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Mikrofalówka | sprzęt AGD | 0.48 x 0.37 x 0.28 m | 3 |
+| <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Monitor | sprzęt AGD | 0.62 x 0.18 x 0.49 m | 4 |
+| <img src="../../objects/items/mouse/thumb.webp" width="48" alt=""> | `mouse` | Myszka | sprzęt AGD | 0.06 x 0.1 x 0.04 m | 2 |
+| <img src="../../objects/items/nintendo-switch/thumb.webp" width="48" alt=""> | `nintendo-switch` | Nintendo Switch | sprzęt AGD | 0.21 x 0.06 x 0.16 m | 6 |
+| <img src="../../objects/items/nintendo-switch-2/thumb.webp" width="48" alt=""> | `nintendo-switch-2` | Nintendo Switch 2 | sprzęt AGD | 0.25 x 0.07 x 0.17 m | 8 |
+| <img src="../../objects/items/nintendo-wii/thumb.webp" width="48" alt=""> | `nintendo-wii` | Nintendo Wii | sprzęt AGD | 0.09 x 0.21 x 0.18 m | 3 |
+| <img src="../../objects/items/nintendo-wii-u/thumb.webp" width="48" alt=""> | `nintendo-wii-u` | Nintendo Wii U | sprzęt AGD | 0.27 x 0.17 x 0.05 m | 3 |
+| <img src="../../objects/items/pc-tower/thumb.webp" width="48" alt=""> | `pc-tower` | Obudowa PC | sprzęt AGD | 0.2 x 0.44 x 0.45 m | 3 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Okap | sprzęt AGD | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Piekarnik | sprzęt AGD | 0.6 x 0.6 x 0.6 m | 4 |
+| <img src="../../objects/items/playstation-4/thumb.webp" width="48" alt=""> | `playstation-4` | PlayStation 4 | sprzęt AGD | 0.28 x 0.3 x 0.06 m | 3 |
+| <img src="../../objects/items/playstation-5/thumb.webp" width="48" alt=""> | `playstation-5` | PlayStation 5 | sprzęt AGD | 0.16 x 0.26 x 0.41 m | 5 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Pralka | sprzęt AGD | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Płyta grzewcza | sprzęt AGD | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Suszarka | sprzęt AGD | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Telewizor | sprzęt AGD | 1.24 x 0.22 x 0.82 m | 4 |
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Telewizor ścienny | sprzęt AGD | 1.44 x 0.09 x 1.72 m | 3 |
+| <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | sprzęt AGD | 0.07 x 0.15 x 0.28 m | 3 |
+| <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | sprzęt AGD | 0.15 x 0.15 x 0.31 m | 4 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Zmywarka | sprzęt AGD | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Biurko | stół | 1.4 x 0.74 x 0.75 m | 10 |
 | <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Okrągły stół | stół | 1.1 x 1.1 x 0.77 m | 3 |

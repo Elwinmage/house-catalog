@@ -437,7 +437,7 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 </details>
 
 <details>
-<summary><b>Oggetti</b> (58)</summary>
+<summary><b>Oggetti</b> (71)</summary>
 
 |  | Id | Oggetto | Categoria | Larghezza x profondità x altezza | Parti |
 |---|---|---|---|---|---|
@@ -461,7 +461,9 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tappeto | decorazione | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Asciugatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Cappa | elettrodomestico | 0.6 x 0.5 x 2.43 m | 3 |
+| <img src="../../objects/items/pc-tower/thumb.webp" width="48" alt=""> | `pc-tower` | Case PC | elettrodomestico | 0.2 x 0.44 x 0.45 m | 3 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer fisso | elettrodomestico | 0.91 x 0.44 x 0.49 m | 9 |
+| <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Computer portatile | elettrodomestico | 0.34 x 0.29 x 0.23 m | 4 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cucina a gas | elettrodomestico | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno | elettrodomestico | 0.6 x 0.6 x 0.6 m | 4 |
 | <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorifero | elettrodomestico | 0.6 x 0.67 x 1.85 m | 4 |
@@ -469,9 +471,20 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Lavastoviglie | elettrodomestico | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Lavatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Microonde | elettrodomestico | 0.48 x 0.37 x 0.28 m | 3 |
+| <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Monitor | elettrodomestico | 0.62 x 0.18 x 0.49 m | 4 |
+| <img src="../../objects/items/mouse/thumb.webp" width="48" alt=""> | `mouse` | Mouse | elettrodomestico | 0.06 x 0.1 x 0.04 m | 2 |
+| <img src="../../objects/items/nintendo-switch/thumb.webp" width="48" alt=""> | `nintendo-switch` | Nintendo Switch | elettrodomestico | 0.21 x 0.06 x 0.16 m | 6 |
+| <img src="../../objects/items/nintendo-switch-2/thumb.webp" width="48" alt=""> | `nintendo-switch-2` | Nintendo Switch 2 | elettrodomestico | 0.25 x 0.07 x 0.17 m | 8 |
+| <img src="../../objects/items/nintendo-wii/thumb.webp" width="48" alt=""> | `nintendo-wii` | Nintendo Wii | elettrodomestico | 0.09 x 0.21 x 0.18 m | 3 |
+| <img src="../../objects/items/nintendo-wii-u/thumb.webp" width="48" alt=""> | `nintendo-wii-u` | Nintendo Wii U | elettrodomestico | 0.27 x 0.17 x 0.05 m | 3 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Piano cottura | elettrodomestico | 0.6 x 0.52 x 0.01 m | 5 |
+| <img src="../../objects/items/playstation-4/thumb.webp" width="48" alt=""> | `playstation-4` | PlayStation 4 | elettrodomestico | 0.28 x 0.3 x 0.06 m | 3 |
+| <img src="../../objects/items/playstation-5/thumb.webp" width="48" alt=""> | `playstation-5` | PlayStation 5 | elettrodomestico | 0.16 x 0.26 x 0.41 m | 5 |
+| <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Tastiera | elettrodomestico | 0.44 x 0.14 x 0.03 m | 2 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisore | elettrodomestico | 1.24 x 0.22 x 0.82 m | 4 |
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | TV a parete | elettrodomestico | 1.44 x 0.09 x 1.72 m | 3 |
+| <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | elettrodomestico | 0.07 x 0.15 x 0.28 m | 3 |
+| <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | elettrodomestico | 0.15 x 0.15 x 0.31 m | 4 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Barbecue a carbone | giardino | 0.91 x 0.5 x 1.17 m | 9 |
 | <img src="../../objects/items/planter/thumb.webp" width="48" alt=""> | `planter` | Fioriera | giardino | 1 x 0.4 x 0.68 m | 6 |
 | <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Lettino | giardino | 0.66 x 1.86 x 0.72 m | 6 |

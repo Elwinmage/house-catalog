@@ -369,6 +369,13 @@ def _check_object(report, where, entry_id, data, files, ctx) -> None:
                 where,
                 f"footprint off centre along {name}: shift every part by {-offset:+.3f} m",
             )
+    for index, part in enumerate(data["parts"]):
+        if part.get("glow") == "screen" and part["shape"] != "box":
+            report.error(
+                where,
+                f"part {index}: a screen is a box (its front face shows the picture), "
+                f"not a {part['shape']}",
+            )
     if not _has_image(files):
         report.warn(where, "no picture, only the icon will be shown")
 

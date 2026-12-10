@@ -436,7 +436,7 @@ fotografia ou um desenho seu pode substituí-las.
 </details>
 
 <details>
-<summary><b>Objetos</b> (58)</summary>
+<summary><b>Objetos</b> (71)</summary>
 
 |  | Id | Objeto | Categoria | Largura x profundidade x altura | Peças |
 |---|---|---|---|---|---|
@@ -476,12 +476,25 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano duplo | eletrodoméstico | 0.91 x 0.75 x 1.78 m | 5 |
 | <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico combinado | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 4 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Micro-ondas | eletrodoméstico | 0.48 x 0.37 x 0.28 m | 3 |
+| <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Monitor | eletrodoméstico | 0.62 x 0.18 x 0.49 m | 4 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Máquina de lavar loiça | eletrodoméstico | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Máquina de lavar roupa | eletrodoméstico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Máquina de secar | eletrodoméstico | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/nintendo-switch/thumb.webp" width="48" alt=""> | `nintendo-switch` | Nintendo Switch | eletrodoméstico | 0.21 x 0.06 x 0.16 m | 6 |
+| <img src="../../objects/items/nintendo-switch-2/thumb.webp" width="48" alt=""> | `nintendo-switch-2` | Nintendo Switch 2 | eletrodoméstico | 0.25 x 0.07 x 0.17 m | 8 |
+| <img src="../../objects/items/nintendo-wii/thumb.webp" width="48" alt=""> | `nintendo-wii` | Nintendo Wii | eletrodoméstico | 0.09 x 0.21 x 0.18 m | 3 |
+| <img src="../../objects/items/nintendo-wii-u/thumb.webp" width="48" alt=""> | `nintendo-wii-u` | Nintendo Wii U | eletrodoméstico | 0.27 x 0.17 x 0.05 m | 3 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Placa | eletrodoméstico | 0.6 x 0.52 x 0.01 m | 5 |
+| <img src="../../objects/items/playstation-4/thumb.webp" width="48" alt=""> | `playstation-4` | PlayStation 4 | eletrodoméstico | 0.28 x 0.3 x 0.06 m | 3 |
+| <img src="../../objects/items/playstation-5/thumb.webp" width="48" alt=""> | `playstation-5` | PlayStation 5 | eletrodoméstico | 0.16 x 0.26 x 0.41 m | 5 |
+| <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Portátil | eletrodoméstico | 0.34 x 0.29 x 0.23 m | 4 |
+| <img src="../../objects/items/mouse/thumb.webp" width="48" alt=""> | `mouse` | Rato | eletrodoméstico | 0.06 x 0.1 x 0.04 m | 2 |
+| <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Teclado de computador | eletrodoméstico | 0.44 x 0.14 x 0.03 m | 2 |
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisão | eletrodoméstico | 1.24 x 0.22 x 0.82 m | 4 |
+| <img src="../../objects/items/pc-tower/thumb.webp" width="48" alt=""> | `pc-tower` | Torre de PC | eletrodoméstico | 0.2 x 0.44 x 0.45 m | 3 |
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | TV de parede | eletrodoméstico | 1.44 x 0.09 x 1.72 m | 3 |
+| <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | eletrodoméstico | 0.07 x 0.15 x 0.28 m | 3 |
+| <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | eletrodoméstico | 0.15 x 0.15 x 0.31 m | 4 |
 | <img src="../../objects/items/garden-chair/thumb.webp" width="48" alt=""> | `garden-chair` | Cadeira de jardim | jardim | 0.5 x 0.5 x 0.89 m | 8 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Churrasqueira | jardim | 0.91 x 0.5 x 1.17 m | 9 |
 | <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Espreguiçadeira | jardim | 0.66 x 1.86 x 0.72 m | 6 |

@@ -838,3 +838,14 @@ def test_a_material_is_a_painted_surface_and_only_a_metal_mirrors(material, vali
         "materials/items/draft: a grain of #9c7643 covers nothing"
     ]
     assert where_of("material", "oak") == "materials/items/oak"
+
+
+def test_a_screen_is_a_box(thing, validators):
+    thing["parts"][0]["glow"] = "led"
+    assert report_of("object", thing, validators).errors == []
+    thing["parts"][0]["glow"] = "screen"
+    thing["parts"][0]["shape"] = "cylinder"
+    assert report_of("object", thing, validators).errors == [
+        "objects/items/draft: part 0: a screen is a box (its front face shows the "
+        "picture), not a cylinder"
+    ]
