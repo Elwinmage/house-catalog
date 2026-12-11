@@ -500,14 +500,14 @@ Una foto o un dibujo propio puede sustituirlas.
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lámpara de pie | decoración | 0.4 x 0.4 x 1.68 m | 3 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano vertical | decoración | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Planta en maceta | decoración | 0.62 x 0.62 x 1.18 m | 3 |
-| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arcón congelador (grande) | electrodoméstico | 1.4 x 0.71 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arcón congelador (mediano) | electrodoméstico | 0.95 x 0.61 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arcón congelador (pequeño) | electrodoméstico | 0.55 x 0.58 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arcón congelador (grande) | electrodoméstico | 1.4 x 0.71 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arcón congelador (mediano) | electrodoméstico | 0.95 x 0.61 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arcón congelador (pequeño) | electrodoméstico | 0.55 x 0.58 x 0.85 m | 5 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Campana extractora | electrodoméstico | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cocina | electrodoméstico | 0.6 x 0.64 x 0.95 m | 15 |
-| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelador vertical | electrodoméstico | 0.6 x 0.67 x 1.85 m | 4 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico | electrodoméstico | 0.6 x 0.67 x 1.85 m | 5 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano | electrodoméstico | 0.91 x 0.75 x 1.78 m | 6 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelador vertical | electrodoméstico | 0.6 x 0.67 x 1.85 m | 9 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico | electrodoméstico | 0.6 x 0.67 x 1.85 m | 10 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano | electrodoméstico | 0.91 x 0.75 x 1.78 m | 10 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Horno | electrodoméstico | 0.6 x 0.6 x 0.6 m | 4 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Lavadora | electrodoméstico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Lavavajillas | electrodoméstico | 0.6 x 0.64 x 0.85 m | 3 |
@@ -528,7 +528,7 @@ Una foto o un dibujo propio puede sustituirlas.
 | <img src="../../objects/items/television/thumb.webp" width="48" alt=""> | `television` | Televisor | electrodoméstico | 1.24 x 0.22 x 0.82 m | 4 |
 | <img src="../../objects/items/pc-tower/thumb.webp" width="48" alt=""> | `pc-tower` | Torre de PC | electrodoméstico | 0.2 x 0.44 x 0.45 m | 3 |
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | TV de pared | electrodoméstico | 1.44 x 0.09 x 1.72 m | 3 |
-| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Vinoteca | electrodoméstico | 0.6 x 0.6 x 0.85 m | 4 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Vinoteca | electrodoméstico | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | electrodoméstico | 0.07 x 0.15 x 0.28 m | 3 |
 | <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | electrodoméstico | 0.15 x 0.15 x 0.31 m | 4 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Barbacoa | jardín | 0.91 x 0.5 x 1.17 m | 9 |

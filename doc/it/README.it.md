@@ -460,19 +460,19 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Specchio da terra | decorazione | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tappeto | decorazione | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Asciugatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
-| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Cantinetta frigo | elettrodomestico | 0.6 x 0.6 x 0.85 m | 4 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Cantinetta frigo | elettrodomestico | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Cappa | elettrodomestico | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/pc-tower/thumb.webp" width="48" alt=""> | `pc-tower` | Case PC | elettrodomestico | 0.2 x 0.44 x 0.45 m | 3 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer fisso | elettrodomestico | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Computer portatile | elettrodomestico | 0.34 x 0.29 x 0.23 m | 4 |
-| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Congelatore a pozzetto (grande) | elettrodomestico | 1.4 x 0.71 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Congelatore a pozzetto (medio) | elettrodomestico | 0.95 x 0.61 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Congelatore a pozzetto (piccolo) | elettrodomestico | 0.55 x 0.58 x 0.85 m | 4 |
-| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelatore verticale | elettrodomestico | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Congelatore a pozzetto (grande) | elettrodomestico | 1.4 x 0.71 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Congelatore a pozzetto (medio) | elettrodomestico | 0.95 x 0.61 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Congelatore a pozzetto (piccolo) | elettrodomestico | 0.55 x 0.58 x 0.85 m | 5 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelatore verticale | elettrodomestico | 0.6 x 0.67 x 1.85 m | 9 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cucina a gas | elettrodomestico | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno | elettrodomestico | 0.6 x 0.6 x 0.6 m | 4 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorifero | elettrodomestico | 0.6 x 0.67 x 1.85 m | 5 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorifero americano | elettrodomestico | 0.91 x 0.75 x 1.78 m | 6 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorifero | elettrodomestico | 0.6 x 0.67 x 1.85 m | 10 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorifero americano | elettrodomestico | 0.91 x 0.75 x 1.78 m | 10 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Lavastoviglie | elettrodomestico | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Lavatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Microonde | elettrodomestico | 0.48 x 0.37 x 0.28 m | 3 |

@@ -504,13 +504,13 @@ rysunkiem.
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Sofa 3-osobowa | siedzisko | 2.1 x 0.9 x 0.58 m | 8 |
 | <img src="../../objects/items/stool/thumb.webp" width="48" alt=""> | `stool` | Taboret | siedzisko | 0.34 x 0.34 x 0.46 m | 5 |
 | <img src="../../objects/items/bench/thumb.webp" width="48" alt=""> | `bench` | Ławka | siedzisko | 1.4 x 0.36 x 0.47 m | 5 |
-| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Chłodziarka do wina | sprzęt AGD | 0.6 x 0.6 x 0.85 m | 4 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Chłodziarka do wina | sprzęt AGD | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Klawiatura | sprzęt AGD | 0.44 x 0.14 x 0.03 m | 2 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Komputer | sprzęt AGD | 0.91 x 0.44 x 0.49 m | 9 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Kuchenka | sprzęt AGD | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Laptop | sprzęt AGD | 0.34 x 0.29 x 0.23 m | 4 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Lodówka | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 5 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Lodówka side by side | sprzęt AGD | 0.91 x 0.75 x 1.78 m | 6 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Lodówka | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 10 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Lodówka side by side | sprzęt AGD | 0.91 x 0.75 x 1.78 m | 10 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Mikrofalówka | sprzęt AGD | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Monitor | sprzęt AGD | 0.62 x 0.18 x 0.49 m | 4 |
 | <img src="../../objects/items/mouse/thumb.webp" width="48" alt=""> | `mouse` | Myszka | sprzęt AGD | 0.06 x 0.1 x 0.04 m | 2 |
@@ -530,10 +530,10 @@ rysunkiem.
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Telewizor ścienny | sprzęt AGD | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | sprzęt AGD | 0.07 x 0.15 x 0.28 m | 3 |
 | <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | sprzęt AGD | 0.15 x 0.15 x 0.31 m | 4 |
-| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Zamrażarka skrzyniowa (duża) | sprzęt AGD | 1.4 x 0.71 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Zamrażarka skrzyniowa (mała) | sprzęt AGD | 0.55 x 0.58 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Zamrażarka skrzyniowa (średnia) | sprzęt AGD | 0.95 x 0.61 x 0.85 m | 4 |
-| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Zamrażarka szufladowa | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Zamrażarka skrzyniowa (duża) | sprzęt AGD | 1.4 x 0.71 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Zamrażarka skrzyniowa (mała) | sprzęt AGD | 0.55 x 0.58 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Zamrażarka skrzyniowa (średnia) | sprzęt AGD | 0.95 x 0.61 x 0.85 m | 5 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Zamrażarka szufladowa | sprzęt AGD | 0.6 x 0.67 x 1.85 m | 9 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Zmywarka | sprzęt AGD | 0.6 x 0.64 x 0.85 m | 3 |
 | <img src="../../objects/items/desk/thumb.webp" width="48" alt=""> | `desk` | Biurko | stół | 1.4 x 0.74 x 0.75 m | 10 |
 | <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Okrągły stół | stół | 1.1 x 1.1 x 0.77 m | 3 |

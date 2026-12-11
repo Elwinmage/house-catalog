@@ -518,12 +518,12 @@ Une photo ou un dessin de votre main peut les remplacer.
 | <img src="../../objects/items/coffee-table/thumb.webp" width="48" alt=""> | `coffee-table` | Table basse | table | 1.1 x 0.6 x 0.42 m | 6 |
 | <img src="../../objects/items/dining-table/thumb.webp" width="48" alt=""> | `dining-table` | Table de salle à manger | table | 1.6 x 0.9 x 0.76 m | 5 |
 | <img src="../../objects/items/round-table/thumb.webp" width="48" alt=""> | `round-table` | Table ronde | table | 1.1 x 1.1 x 0.77 m | 3 |
-| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Cave à vin | électroménager | 0.6 x 0.6 x 0.85 m | 4 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Cave à vin | électroménager | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Clavier | électroménager | 0.44 x 0.14 x 0.03 m | 2 |
-| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congélateur armoire | électroménager | 0.6 x 0.67 x 1.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Congélateur coffre (grand) | électroménager | 1.4 x 0.71 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Congélateur coffre (moyen) | électroménager | 0.95 x 0.61 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Congélateur coffre (petit) | électroménager | 0.55 x 0.58 x 0.85 m | 4 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congélateur armoire | électroménager | 0.6 x 0.67 x 1.85 m | 9 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Congélateur coffre (grand) | électroménager | 1.4 x 0.71 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Congélateur coffre (moyen) | électroménager | 0.95 x 0.61 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Congélateur coffre (petit) | électroménager | 0.55 x 0.58 x 0.85 m | 5 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Cuisinière | électroménager | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Four encastrable | électroménager | 0.6 x 0.6 x 0.6 m | 4 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Hotte | électroménager | 0.6 x 0.5 x 2.43 m | 3 |
@@ -539,8 +539,8 @@ Une photo ou un dessin de votre main peut les remplacer.
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Plaque de cuisson | électroménager | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/playstation-4/thumb.webp" width="48" alt=""> | `playstation-4` | PlayStation 4 | électroménager | 0.28 x 0.3 x 0.06 m | 3 |
 | <img src="../../objects/items/playstation-5/thumb.webp" width="48" alt=""> | `playstation-5` | PlayStation 5 | électroménager | 0.16 x 0.26 x 0.41 m | 5 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Réfrigérateur | électroménager | 0.6 x 0.67 x 1.85 m | 5 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Réfrigérateur américain | électroménager | 0.91 x 0.75 x 1.78 m | 6 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Réfrigérateur | électroménager | 0.6 x 0.67 x 1.85 m | 10 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Réfrigérateur américain | électroménager | 0.91 x 0.75 x 1.78 m | 10 |
 | <img src="../../objects/items/mouse/thumb.webp" width="48" alt=""> | `mouse` | Souris | électroménager | 0.06 x 0.1 x 0.04 m | 2 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Sèche-linge | électroménager | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/pc-tower/thumb.webp" width="48" alt=""> | `pc-tower` | Tour de PC | électroménager | 0.2 x 0.44 x 0.45 m | 3 |

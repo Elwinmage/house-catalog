@@ -501,17 +501,17 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano vertical de parede | decoração | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Planta em vaso | decoração | 0.62 x 0.62 x 1.18 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tapete | decoração | 2 x 1.4 x 0.01 m | 2 |
-| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arca congeladora (grande) | eletrodoméstico | 1.4 x 0.71 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arca congeladora (média) | eletrodoméstico | 0.95 x 0.61 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arca congeladora (pequena) | eletrodoméstico | 0.55 x 0.58 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arca congeladora (grande) | eletrodoméstico | 1.4 x 0.71 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arca congeladora (média) | eletrodoméstico | 0.95 x 0.61 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arca congeladora (pequena) | eletrodoméstico | 0.55 x 0.58 x 0.85 m | 5 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computador | eletrodoméstico | 0.91 x 0.44 x 0.49 m | 9 |
-| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelador vertical | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelador vertical | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 9 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Exaustor | eletrodoméstico | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Fogão | eletrodoméstico | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno encastrável | eletrodoméstico | 0.6 x 0.6 x 0.6 m | 4 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano duplo | eletrodoméstico | 0.91 x 0.75 x 1.78 m | 6 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico combinado | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 5 |
-| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Garrafeira refrigerada | eletrodoméstico | 0.6 x 0.6 x 0.85 m | 4 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano duplo | eletrodoméstico | 0.91 x 0.75 x 1.78 m | 10 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico combinado | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 10 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Garrafeira refrigerada | eletrodoméstico | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Micro-ondas | eletrodoméstico | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Monitor | eletrodoméstico | 0.62 x 0.18 x 0.49 m | 4 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Máquina de lavar loiça | eletrodoméstico | 0.6 x 0.64 x 0.85 m | 3 |

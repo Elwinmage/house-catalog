@@ -480,14 +480,14 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Tafellamp | decoratie | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Vloerkleed | decoratie | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Afzuigkap | huishoudtoestel | 0.6 x 0.5 x 2.43 m | 3 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Amerikaanse koelkast | huishoudtoestel | 0.91 x 0.75 x 1.78 m | 6 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Amerikaanse koelkast | huishoudtoestel | 0.91 x 0.75 x 1.78 m | 10 |
 | <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Beeldscherm | huishoudtoestel | 0.62 x 0.18 x 0.49 m | 4 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer | huishoudtoestel | 0.91 x 0.44 x 0.49 m | 9 |
-| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Diepvrieskast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Diepvrieskast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 9 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Droger | huishoudtoestel | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Fornuis | huishoudtoestel | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Inbouwoven | huishoudtoestel | 0.6 x 0.6 x 0.6 m | 4 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Koelkast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 5 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Koelkast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 10 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Kookplaat | huishoudtoestel | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Laptop | huishoudtoestel | 0.34 x 0.29 x 0.23 m | 4 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Magnetron | huishoudtoestel | 0.48 x 0.37 x 0.28 m | 3 |
@@ -503,11 +503,11 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Toetsenbord | huishoudtoestel | 0.44 x 0.14 x 0.03 m | 2 |
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Tv aan de muur | huishoudtoestel | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Vaatwasser | huishoudtoestel | 0.6 x 0.64 x 0.85 m | 3 |
-| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Vrieskist (groot) | huishoudtoestel | 1.4 x 0.71 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Vrieskist (klein) | huishoudtoestel | 0.55 x 0.58 x 0.85 m | 4 |
-| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Vrieskist (middel) | huishoudtoestel | 0.95 x 0.61 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Vrieskist (groot) | huishoudtoestel | 1.4 x 0.71 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Vrieskist (klein) | huishoudtoestel | 0.55 x 0.58 x 0.85 m | 5 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Vrieskist (middel) | huishoudtoestel | 0.95 x 0.61 x 0.85 m | 5 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Wasmachine | huishoudtoestel | 0.6 x 0.66 x 0.85 m | 5 |
-| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Wijnklimaatkast | huishoudtoestel | 0.6 x 0.6 x 0.85 m | 4 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Wijnklimaatkast | huishoudtoestel | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | huishoudtoestel | 0.07 x 0.15 x 0.28 m | 3 |
 | <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | huishoudtoestel | 0.15 x 0.15 x 0.31 m | 4 |
 | <img src="../../objects/items/bookcase/thumb.webp" width="48" alt=""> | `bookcase` | Boekenkast | opbergruimte | 0.8 x 0.32 x 2 m | 18 |
