@@ -35,7 +35,7 @@ een pull request, geen nieuwe release van de integratie of van de kaart.
 | Sectie | Inhoud | Gedownload door | Getoond door |
 |---|---|---|---|
 | `trees` | bomen, struiken en waterplanten (waterlelie, lotus): een eenvoudige vorm en tot vier weergaven, één per seizoen | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
-| `objects` | meubels en buitenobjecten, opgebouwd uit enkele eenvoudige lichamen | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `objects` | meubels, huishoudapparaten (koelkasten en vriezers waarvan de deur opengaat) en buitenobjecten, en de camera's met hun kijkhoek, opgebouwd uit enkele eenvoudige lichamen | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `pond_fish` | vijvervissen: een lichaam, de vinnen en de kleurvariëteiten | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `paths` | waar een oprit of een tuinpad van gemaakt is: een oppervlak, of modules die na elkaar worden gelegd | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `terraces` | waarmee een terras, een patio of een vlonder bedekt is: planken, tegels, steen, beton | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
@@ -435,12 +435,44 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 </details>
 
 <details>
-<summary><b>Objecten</b> (71)</summary>
+<summary><b>Objecten</b> (108)</summary>
 
 |  | Id | Object | Categorie | Breedte x diepte x hoogte | Onderdelen |
 |---|---|---|---|---|---|
 | <img src="../../objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Eenpersoonsbed | bed | 0.96 x 2.1 x 0.9 m | 5 |
 | <img src="../../objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Tweepersoonsbed | bed | 1.66 x 2.1 x 0.9 m | 6 |
+| <img src="../../objects/items/blink-outdoor-4/thumb.webp" width="48" alt=""> | `blink-outdoor-4` | Blink Outdoor 4 | camera | 0.07 x 0.09 x 0.07 m | 4 |
+| <img src="../../objects/items/camera-bullet/thumb.webp" width="48" alt=""> | `camera-bullet` | Bulletcamera | camera | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/camera-dome/thumb.webp" width="48" alt=""> | `camera-dome` | Domecamera | camera | 0.14 x 0.14 x 0.11 m | 2 |
+| <img src="../../objects/items/camera-pan-tilt/thumb.webp" width="48" alt=""> | `camera-pan-tilt` | Draai-kantelcamera binnen | camera | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/eufy-video-doorbell-e340/thumb.webp" width="48" alt=""> | `eufy-video-doorbell-e340` | eufy Video Doorbell E340 | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/eufy-video-doorbell-s330/thumb.webp" width="48" alt=""> | `eufy-video-doorbell-s330` | eufy Video Doorbell S330 | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/eufycam-3-s330/thumb.webp" width="48" alt=""> | `eufycam-3-s330` | eufyCam 3 (S330) | camera | 0.09 x 0.09 x 0.1 m | 4 |
+| <img src="../../objects/items/ezviz-c8c/thumb.webp" width="48" alt=""> | `ezviz-c8c` | EZVIZ C8c | camera | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/ezviz-h8c/thumb.webp" width="48" alt=""> | `ezviz-h8c` | EZVIZ H8c | camera | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/camera-fisheye/thumb.webp" width="48" alt=""> | `camera-fisheye` | Fisheye-plafondcamera | camera | 0.12 x 0.12 x 0.05 m | 2 |
+| <img src="../../objects/items/nest-cam-battery/thumb.webp" width="48" alt=""> | `nest-cam-battery` | Google Nest Cam (accu) | camera | 0.08 x 0.09 x 0.08 m | 3 |
+| <img src="../../objects/items/nest-cam-indoor-wired/thumb.webp" width="48" alt=""> | `nest-cam-indoor-wired` | Google Nest Cam Indoor (wired, 3rd gen) | camera | 0.08 x 0.09 x 0.08 m | 3 |
+| <img src="../../objects/items/reolink-duo-2/thumb.webp" width="48" alt=""> | `reolink-duo-2` | Reolink Duo 2 (WiFi / accu) | camera | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-duo-2-poe/thumb.webp" width="48" alt=""> | `reolink-duo-2-poe` | Reolink Duo 2 PoE | camera | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-duo-2v-poe/thumb.webp" width="48" alt=""> | `reolink-duo-2v-poe` | Reolink Duo 2V PoE | camera | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-duo-poe/thumb.webp" width="48" alt=""> | `reolink-duo-poe` | Reolink Duo PoE | camera | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-rlc-510a/thumb.webp" width="48" alt=""> | `reolink-rlc-510a` | Reolink RLC-510A | camera | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/reolink-rlc-520a/thumb.webp" width="48" alt=""> | `reolink-rlc-520a` | Reolink RLC-520A | camera | 0.14 x 0.14 x 0.11 m | 2 |
+| <img src="../../objects/items/reolink-rlc-810a/thumb.webp" width="48" alt=""> | `reolink-rlc-810a` | Reolink RLC-810A | camera | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/reolink-video-doorbell-battery/thumb.webp" width="48" alt=""> | `reolink-video-doorbell-battery` | Reolink Video Doorbell Battery | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/reolink-video-doorbell-poe/thumb.webp" width="48" alt=""> | `reolink-video-doorbell-poe` | Reolink Video Doorbell PoE | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/ring-battery-doorbell-pro/thumb.webp" width="48" alt=""> | `ring-battery-doorbell-pro` | Ring Battery Doorbell Pro | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/ring-outdoor-cam/thumb.webp" width="48" alt=""> | `ring-outdoor-cam` | Ring Outdoor Cam (Stick Up Cam) | camera | 0.07 x 0.09 x 0.08 m | 4 |
+| <img src="../../objects/items/ring-spotlight-cam-plus/thumb.webp" width="48" alt=""> | `ring-spotlight-cam-plus` | Ring Spotlight Cam Plus | camera | 0.11 x 0.09 x 0.11 m | 5 |
+| <img src="../../objects/items/tapo-c200/thumb.webp" width="48" alt=""> | `tapo-c200` | Tapo C200 | camera | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/tapo-c500/thumb.webp" width="48" alt=""> | `tapo-c500` | Tapo C500 | camera | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/camera-turret/thumb.webp" width="48" alt=""> | `camera-turret` | Turretcamera | camera | 0.12 x 0.13 x 0.12 m | 3 |
+| <img src="../../objects/items/unifi-g4-bullet/thumb.webp" width="48" alt=""> | `unifi-g4-bullet` | UniFi G4 Bullet | camera | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/unifi-g4-doorbell-pro/thumb.webp" width="48" alt=""> | `unifi-g4-doorbell-pro` | UniFi G4 Doorbell Pro | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/unifi-g4-pro/thumb.webp" width="48" alt=""> | `unifi-g4-pro` | UniFi G4 Pro | camera | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/unifi-g5-bullet/thumb.webp" width="48" alt=""> | `unifi-g5-bullet` | UniFi G5 Bullet | camera | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/video-doorbell/thumb.webp" width="48" alt=""> | `video-doorbell` | Videodeurbel | camera | 0.05 x 0.03 x 0.13 m | 3 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Kamerplant | decoratie | 0.62 x 0.62 x 1.18 m | 3 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano | decoratie | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Staande lamp | decoratie | 0.4 x 0.4 x 1.68 m | 3 |
@@ -448,13 +480,14 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Tafellamp | decoratie | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Vloerkleed | decoratie | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Afzuigkap | huishoudtoestel | 0.6 x 0.5 x 2.43 m | 3 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Amerikaanse koelkast | huishoudtoestel | 0.91 x 0.75 x 1.78 m | 5 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Amerikaanse koelkast | huishoudtoestel | 0.91 x 0.75 x 1.78 m | 6 |
 | <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Beeldscherm | huishoudtoestel | 0.62 x 0.18 x 0.49 m | 4 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computer | huishoudtoestel | 0.91 x 0.44 x 0.49 m | 9 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Diepvrieskast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 4 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Droger | huishoudtoestel | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Fornuis | huishoudtoestel | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Inbouwoven | huishoudtoestel | 0.6 x 0.6 x 0.6 m | 4 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Koelkast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Koelkast | huishoudtoestel | 0.6 x 0.67 x 1.85 m | 5 |
 | <img src="../../objects/items/cooktop/thumb.webp" width="48" alt=""> | `cooktop` | Kookplaat | huishoudtoestel | 0.6 x 0.52 x 0.01 m | 5 |
 | <img src="../../objects/items/laptop/thumb.webp" width="48" alt=""> | `laptop` | Laptop | huishoudtoestel | 0.34 x 0.29 x 0.23 m | 4 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Magnetron | huishoudtoestel | 0.48 x 0.37 x 0.28 m | 3 |
@@ -470,7 +503,11 @@ hoogte, met de palen. Een eigen foto of tekening mag ze vervangen.
 | <img src="../../objects/items/keyboard/thumb.webp" width="48" alt=""> | `keyboard` | Toetsenbord | huishoudtoestel | 0.44 x 0.14 x 0.03 m | 2 |
 | <img src="../../objects/items/wall-tv/thumb.webp" width="48" alt=""> | `wall-tv` | Tv aan de muur | huishoudtoestel | 1.44 x 0.09 x 1.72 m | 3 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Vaatwasser | huishoudtoestel | 0.6 x 0.64 x 0.85 m | 3 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Vrieskist (groot) | huishoudtoestel | 1.4 x 0.71 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Vrieskist (klein) | huishoudtoestel | 0.55 x 0.58 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Vrieskist (middel) | huishoudtoestel | 0.95 x 0.61 x 0.85 m | 4 |
 | <img src="../../objects/items/washing-machine/thumb.webp" width="48" alt=""> | `washing-machine` | Wasmachine | huishoudtoestel | 0.6 x 0.66 x 0.85 m | 5 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Wijnklimaatkast | huishoudtoestel | 0.6 x 0.6 x 0.85 m | 4 |
 | <img src="../../objects/items/xbox-series-s/thumb.webp" width="48" alt=""> | `xbox-series-s` | Xbox Series S | huishoudtoestel | 0.07 x 0.15 x 0.28 m | 3 |
 | <img src="../../objects/items/xbox-series-x/thumb.webp" width="48" alt=""> | `xbox-series-x` | Xbox Series X | huishoudtoestel | 0.15 x 0.15 x 0.31 m | 4 |
 | <img src="../../objects/items/bookcase/thumb.webp" width="48" alt=""> | `bookcase` | Boekenkast | opbergruimte | 0.8 x 0.32 x 2 m | 18 |

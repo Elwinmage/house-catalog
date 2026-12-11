@@ -142,6 +142,10 @@
         "glow": {
           "description": "What lights up on the part when the entity linked to the object is on: `screen` the panel of a television or a monitor (a box: its front face, toward +z, shows the picture), `led` a power light (on, off, red on standby), `lamp` the shade or the bulb of a light.",
           "enum": ["screen", "led", "lamp"]
+        },
+        "door": {
+          "description": "The part is (part of) a door of the object, drawn open while the door sensor linked to the placed object says it is open: `left` or `right` a door hinged on that side of its front, `lid` a lid hinged at the back of its top (a chest freezer), `down` a door hinged at the bottom of its front (an oven). The parts of a same kind turn together, about the edge of all of them.",
+          "enum": ["left", "right", "lid", "down"]
         }
       }
     },

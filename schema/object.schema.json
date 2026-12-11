@@ -10,7 +10,7 @@
     "name": { "$ref": "common.schema.json#/$defs/i18n" },
     "category": {
       "description": "Family of the object, to sort the lists.",
-      "enum": ["seating", "table", "bed", "storage", "appliance", "sanitary", "garden", "vehicle", "decoration", "other"]
+      "enum": ["seating", "table", "bed", "storage", "appliance", "sanitary", "garden", "vehicle", "decoration", "camera", "other"]
     },
     "icon": { "$ref": "common.schema.json#/$defs/icon" },
     "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
@@ -20,6 +20,45 @@
       "items": { "$ref": "common.schema.json#/$defs/part" },
       "minItems": 1,
       "maxItems": 64
+    },
+    "camera": {
+      "description": "For a camera (category camera): what it sees, and the models of its maker it stands for, to be found from the device Home Assistant knows.",
+      "type": "object",
+      "required": ["hfov", "vfov", "range"],
+      "additionalProperties": false,
+      "properties": {
+        "brand": {
+          "description": "The maker, as Home Assistant names the manufacturer of the device (left out for a generic camera).",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "models": {
+          "description": "Models of the maker this entry stands for, as the device names them (RLC-810A…): the longest match wins.",
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "uniqueItems": true,
+          "maxItems": 20
+        },
+        "hfov": { "description": "Horizontal angle of view, in degrees (360: all around).", "type": "number", "minimum": 10, "maximum": 360 },
+        "vfov": { "description": "Vertical angle of view, in degrees.", "type": "number", "minimum": 5, "maximum": 170 },
+        "range": {
+          "description": "How far it sees, in metres (the reach of its night vision, as its maker gives it).",
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 100
+        },
+        "mount": { "description": "Where it is usually fixed: on a wall (its back against it) or under a ceiling.", "enum": ["wall", "ceiling"], "default": "wall" }
+      }
+    },
+    "cold": {
+      "description": "For a fridge or a freezer: the highest temperature it should keep. The view raises an alarm above it, and when its door stays open.",
+      "type": "object",
+      "required": ["max"],
+      "additionalProperties": false,
+      "properties": {
+        "max": { "description": "Highest temperature, in °C (a fridge: 8, a freezer: -15).", "type": "number", "minimum": -40, "maximum": 20 }
+      }
     }
   }
 }

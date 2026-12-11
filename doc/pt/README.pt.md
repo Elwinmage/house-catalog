@@ -35,7 +35,7 @@ integração ou do cartão.
 | Secção | Conteúdo | Descarregada por | Mostrada por |
 |---|---|---|---|
 | `trees` | árvores, arbustos e plantas aquáticas (nenúfar, lótus): uma forma simples e até quatro representações, uma por estação | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
-| `objects` | mobiliário e objetos de exterior, feitos de alguns sólidos simples | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
+| `objects` | mobiliário, eletrodomésticos (frigoríficos e congeladores cuja porta abre) e objetos de exterior, e as câmaras com o seu ângulo de visão, feitos de alguns sólidos simples | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `pond_fish` | peixes de lago: um corpo, as suas barbatanas e as suas variedades de cor | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `paths` | aquilo de que é feito um acesso de viaturas ou um caminho de jardim: uma superfície, ou módulos colocados uns a seguir aos outros | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
 | `terraces` | aquilo com que se cobre um terraço, um pátio ou um deck: ripas, ladrilhos, pedra, betão | [house_view](https://github.com/Elwinmage/ha-house-view-component) | house-view-card |
@@ -436,7 +436,7 @@ fotografia ou um desenho seu pode substituí-las.
 </details>
 
 <details>
-<summary><b>Objetos</b> (71)</summary>
+<summary><b>Objetos</b> (108)</summary>
 
 |  | Id | Objeto | Categoria | Largura x profundidade x altura | Peças |
 |---|---|---|---|---|---|
@@ -463,18 +463,55 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/sofa-3-seats/thumb.webp" width="48" alt=""> | `sofa-3-seats` | Sofá de 3 lugares | assento | 2.1 x 0.9 x 0.58 m | 8 |
 | <img src="../../objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Cama de casal | cama | 1.66 x 2.1 x 0.9 m | 6 |
 | <img src="../../objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Cama de solteiro | cama | 0.96 x 2.1 x 0.9 m | 5 |
+| <img src="../../objects/items/blink-outdoor-4/thumb.webp" width="48" alt=""> | `blink-outdoor-4` | Blink Outdoor 4 | câmara | 0.07 x 0.09 x 0.07 m | 4 |
+| <img src="../../objects/items/video-doorbell/thumb.webp" width="48" alt=""> | `video-doorbell` | Campainha com vídeo | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/camera-bullet/thumb.webp" width="48" alt=""> | `camera-bullet` | Câmara bullet | câmara | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/camera-dome/thumb.webp" width="48" alt=""> | `camera-dome` | Câmara dome | câmara | 0.14 x 0.14 x 0.11 m | 2 |
+| <img src="../../objects/items/camera-pan-tilt/thumb.webp" width="48" alt=""> | `camera-pan-tilt` | Câmara motorizada de interior | câmara | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/camera-fisheye/thumb.webp" width="48" alt=""> | `camera-fisheye` | Câmara olho de peixe de teto | câmara | 0.12 x 0.12 x 0.05 m | 2 |
+| <img src="../../objects/items/camera-turret/thumb.webp" width="48" alt=""> | `camera-turret` | Câmara torre | câmara | 0.12 x 0.13 x 0.12 m | 3 |
+| <img src="../../objects/items/eufy-video-doorbell-e340/thumb.webp" width="48" alt=""> | `eufy-video-doorbell-e340` | eufy Video Doorbell E340 | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/eufy-video-doorbell-s330/thumb.webp" width="48" alt=""> | `eufy-video-doorbell-s330` | eufy Video Doorbell S330 | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/eufycam-3-s330/thumb.webp" width="48" alt=""> | `eufycam-3-s330` | eufyCam 3 (S330) | câmara | 0.09 x 0.09 x 0.1 m | 4 |
+| <img src="../../objects/items/ezviz-c8c/thumb.webp" width="48" alt=""> | `ezviz-c8c` | EZVIZ C8c | câmara | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/ezviz-h8c/thumb.webp" width="48" alt=""> | `ezviz-h8c` | EZVIZ H8c | câmara | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/nest-cam-battery/thumb.webp" width="48" alt=""> | `nest-cam-battery` | Google Nest Cam (bateria) | câmara | 0.08 x 0.09 x 0.08 m | 3 |
+| <img src="../../objects/items/nest-cam-indoor-wired/thumb.webp" width="48" alt=""> | `nest-cam-indoor-wired` | Google Nest Cam Indoor (wired, 3rd gen) | câmara | 0.08 x 0.09 x 0.08 m | 3 |
+| <img src="../../objects/items/reolink-duo-2/thumb.webp" width="48" alt=""> | `reolink-duo-2` | Reolink Duo 2 (WiFi / bateria) | câmara | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-duo-2-poe/thumb.webp" width="48" alt=""> | `reolink-duo-2-poe` | Reolink Duo 2 PoE | câmara | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-duo-2v-poe/thumb.webp" width="48" alt=""> | `reolink-duo-2v-poe` | Reolink Duo 2V PoE | câmara | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-duo-poe/thumb.webp" width="48" alt=""> | `reolink-duo-poe` | Reolink Duo PoE | câmara | 0.21 x 0.13 x 0.12 m | 6 |
+| <img src="../../objects/items/reolink-rlc-510a/thumb.webp" width="48" alt=""> | `reolink-rlc-510a` | Reolink RLC-510A | câmara | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/reolink-rlc-520a/thumb.webp" width="48" alt=""> | `reolink-rlc-520a` | Reolink RLC-520A | câmara | 0.14 x 0.14 x 0.11 m | 2 |
+| <img src="../../objects/items/reolink-rlc-810a/thumb.webp" width="48" alt=""> | `reolink-rlc-810a` | Reolink RLC-810A | câmara | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/reolink-video-doorbell-battery/thumb.webp" width="48" alt=""> | `reolink-video-doorbell-battery` | Reolink Video Doorbell Battery | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/reolink-video-doorbell-poe/thumb.webp" width="48" alt=""> | `reolink-video-doorbell-poe` | Reolink Video Doorbell PoE | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/ring-battery-doorbell-pro/thumb.webp" width="48" alt=""> | `ring-battery-doorbell-pro` | Ring Battery Doorbell Pro | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/ring-outdoor-cam/thumb.webp" width="48" alt=""> | `ring-outdoor-cam` | Ring Outdoor Cam (Stick Up Cam) | câmara | 0.07 x 0.09 x 0.08 m | 4 |
+| <img src="../../objects/items/ring-spotlight-cam-plus/thumb.webp" width="48" alt=""> | `ring-spotlight-cam-plus` | Ring Spotlight Cam Plus | câmara | 0.11 x 0.09 x 0.11 m | 5 |
+| <img src="../../objects/items/tapo-c200/thumb.webp" width="48" alt=""> | `tapo-c200` | Tapo C200 | câmara | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/tapo-c500/thumb.webp" width="48" alt=""> | `tapo-c500` | Tapo C500 | câmara | 0.09 x 0.1 x 0.12 m | 3 |
+| <img src="../../objects/items/unifi-g4-bullet/thumb.webp" width="48" alt=""> | `unifi-g4-bullet` | UniFi G4 Bullet | câmara | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/unifi-g4-doorbell-pro/thumb.webp" width="48" alt=""> | `unifi-g4-doorbell-pro` | UniFi G4 Doorbell Pro | câmara | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="../../objects/items/unifi-g4-pro/thumb.webp" width="48" alt=""> | `unifi-g4-pro` | UniFi G4 Pro | câmara | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/unifi-g5-bullet/thumb.webp" width="48" alt=""> | `unifi-g5-bullet` | UniFi G5 Bullet | câmara | 0.09 x 0.24 x 0.13 m | 5 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Candeeiro de mesa | decoração | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Candeeiro de pé | decoração | 0.4 x 0.4 x 1.68 m | 3 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Espelho de pé | decoração | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano vertical de parede | decoração | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Planta em vaso | decoração | 0.62 x 0.62 x 1.18 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tapete | decoração | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arca congeladora (grande) | eletrodoméstico | 1.4 x 0.71 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arca congeladora (média) | eletrodoméstico | 0.95 x 0.61 x 0.85 m | 4 |
+| <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arca congeladora (pequena) | eletrodoméstico | 0.55 x 0.58 x 0.85 m | 4 |
 | <img src="../../objects/items/computer/thumb.webp" width="48" alt=""> | `computer` | Computador | eletrodoméstico | 0.91 x 0.44 x 0.49 m | 9 |
+| <img src="../../objects/items/upright-freezer/thumb.webp" width="48" alt=""> | `upright-freezer` | Congelador vertical | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 4 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Exaustor | eletrodoméstico | 0.6 x 0.5 x 2.43 m | 3 |
 | <img src="../../objects/items/cooker/thumb.webp" width="48" alt=""> | `cooker` | Fogão | eletrodoméstico | 0.6 x 0.64 x 0.95 m | 15 |
 | <img src="../../objects/items/oven/thumb.webp" width="48" alt=""> | `oven` | Forno encastrável | eletrodoméstico | 0.6 x 0.6 x 0.6 m | 4 |
-| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano duplo | eletrodoméstico | 0.91 x 0.75 x 1.78 m | 5 |
-| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico combinado | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 4 |
+| <img src="../../objects/items/american-fridge/thumb.webp" width="48" alt=""> | `american-fridge` | Frigorífico americano duplo | eletrodoméstico | 0.91 x 0.75 x 1.78 m | 6 |
+| <img src="../../objects/items/fridge/thumb.webp" width="48" alt=""> | `fridge` | Frigorífico combinado | eletrodoméstico | 0.6 x 0.67 x 1.85 m | 5 |
+| <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Garrafeira refrigerada | eletrodoméstico | 0.6 x 0.6 x 0.85 m | 4 |
 | <img src="../../objects/items/microwave/thumb.webp" width="48" alt=""> | `microwave` | Micro-ondas | eletrodoméstico | 0.48 x 0.37 x 0.28 m | 3 |
 | <img src="../../objects/items/monitor/thumb.webp" width="48" alt=""> | `monitor` | Monitor | eletrodoméstico | 0.62 x 0.18 x 0.49 m | 4 |
 | <img src="../../objects/items/dishwasher/thumb.webp" width="48" alt=""> | `dishwasher` | Máquina de lavar loiça | eletrodoméstico | 0.6 x 0.64 x 0.85 m | 3 |

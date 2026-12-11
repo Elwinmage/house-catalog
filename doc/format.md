@@ -109,11 +109,24 @@ Each part:
 | `color` | Colour of the part. |
 | `tint` | `true`: the part takes the colour chosen for the object when it is placed; `color` is then its default one. |
 | `glow` | What lights up on the part when the entity linked to the placed object is on: `screen` (a box: its front face, toward +z, shows the picture of a television or a monitor), `led` (a power light: lit when on, red on standby), `lamp` (the shade or the bulb of a light). |
+| `door` | The part belongs to a door, drawn open while the door sensor of the placed object says it is open: `left` or `right` (hinged on that side of the front), `lid` (hinged at the back of the top, a chest freezer), `down` (hinged at the bottom of the front, an oven). The parts of a same kind turn together about the edge of all of them: a door and its handle. |
 
 The centre of a part is at `(x, elevation + height / 2, z)`. The size of the
 object is the box around its parts (`object_size` in
 [`client/house_catalog_rules.py`](../client/house_catalog_rules.py)); a
 renderer fitting an object to a piece of furniture of a plan scales that box.
+
+Two fields of an object say more than its look:
+
+| Field | Meaning |
+|---|---|
+| `camera` | Only for the category `camera` (and required there): what it sees. `hfov` and `vfov` its angles of view in degrees (360: all around), `range` how far it sees in metres (the night vision its maker gives), `mount` `wall` (its back on the wall, the default) or `ceiling` (hanging under it). `brand` and `models` (the names its maker gives the device, `RLC-810A`) let the view find the entry from the device Home Assistant knows: models need a brand, the longest match wins. The card draws the camera with these parts, and its field of view in front of it. |
+| `cold` | Only for an appliance: a fridge or a freezer. `max`, the highest temperature it should keep in °C (a fridge 8, a freezer -15): the view raises an alarm above it, and when its door stays open. |
+
+A camera is drawn on a wall with its back on it: its parts stand on the ground
+in the frame of the object like any other, the view lifts them so that their
+middle is at the height the camera hangs. A camera fixed under a ceiling
+(`mount: ceiling`) is drawn upside down from the ground: its base on top.
 
 ## Fish
 

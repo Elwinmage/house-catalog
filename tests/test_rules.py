@@ -849,3 +849,31 @@ def test_a_screen_is_a_box(thing, validators):
         "objects/items/draft: part 0: a screen is a box (its front face shows the "
         "picture), not a cylinder"
     ]
+
+
+def test_a_camera_says_what_it_sees(thing, validators):
+    thing["category"] = "camera"
+    assert report_of("object", thing, validators).errors == [
+        "objects/items/draft: a camera says what it sees: add `camera`"
+    ]
+    thing["camera"] = {"hfov": 87, "vfov": 44, "range": 30, "models": ["RLC-810A"]}
+    assert report_of("object", thing, validators).errors == [
+        "objects/items/draft: models without a brand: they are matched with its maker"
+    ]
+    thing["camera"]["brand"] = "Reolink"
+    assert report_of("object", thing, validators).errors == []
+    thing["category"] = "decoration"
+    assert report_of("object", thing, validators).errors == [
+        "objects/items/draft: `camera` on a decoration: only for a camera"
+    ]
+
+
+def test_only_an_appliance_keeps_cold(thing, validators):
+    thing["category"] = "appliance"
+    thing["cold"] = {"max": -15}
+    thing["parts"][0]["door"] = "lid"
+    assert report_of("object", thing, validators).errors == []
+    thing["category"] = "storage"
+    assert report_of("object", thing, validators).errors == [
+        "objects/items/draft: `cold` on a storage: only for an appliance"
+    ]

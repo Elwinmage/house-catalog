@@ -376,6 +376,15 @@ def _check_object(report, where, entry_id, data, files, ctx) -> None:
                 f"part {index}: a screen is a box (its front face shows the picture), "
                 f"not a {part['shape']}",
             )
+    camera = data.get("camera")
+    if data["category"] == "camera" and camera is None:
+        report.error(where, "a camera says what it sees: add `camera`")
+    if camera is not None and data["category"] != "camera":
+        report.error(where, f"`camera` on a {data['category']}: only for a camera")
+    if camera is not None and camera.get("models") and not camera.get("brand"):
+        report.error(where, "models without a brand: they are matched with its maker")
+    if data.get("cold") is not None and data["category"] != "appliance":
+        report.error(where, f"`cold` on a {data['category']}: only for an appliance")
     if not _has_image(files):
         report.warn(where, "no picture, only the icon will be shown")
 
