@@ -437,7 +437,7 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 </details>
 
 <details>
-<summary><b>Oggetti</b> (108)</summary>
+<summary><b>Oggetti</b> (114)</summary>
 
 |  | Id | Oggetto | Categoria | Larghezza x profondità x altezza | Parti |
 |---|---|---|---|---|---|
@@ -453,12 +453,18 @@ sua altezza abituale, con i suoi pali. Una foto o un disegno proprio può sostit
 | <img src="../../objects/items/kitchen-sink-unit/thumb.webp" width="48" alt=""> | `kitchen-sink-unit` | Mobile lavello | contenitore | 1.2 x 0.62 x 1.16 m | 11 |
 | <img src="../../objects/items/tv-stand/thumb.webp" width="48" alt=""> | `tv-stand` | Mobile TV | contenitore | 1.6 x 0.41 x 0.46 m | 4 |
 | <img src="../../objects/items/kitchen-wall-cabinet/thumb.webp" width="48" alt=""> | `kitchen-wall-cabinet` | Pensile da cucina | contenitore | 0.6 x 0.38 x 2.15 m | 5 |
+| <img src="../../objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Albero di Natale | decorazione | 1.54 x 1.5 x 2.32 m | 35 |
+| <img src="../../objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Cestino di uova di Pasqua | decorazione | 0.52 x 0.5 x 0.52 m | 20 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lampada da tavolo | decorazione | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lampada da terra | decorazione | 0.4 x 0.4 x 1.68 m | 3 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Pianoforte verticale | decorazione | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Pianta in vaso | decorazione | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Pupazzo di neve | decorazione | 1.45 x 0.86 x 1.77 m | 15 |
+| <img src="../../objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Regali di Natale | decorazione | 0.93 x 0.72 x 0.49 m | 12 |
+| <img src="../../objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Renna luminosa | decorazione | 0.71 x 1.32 x 1.83 m | 15 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Specchio da terra | decorazione | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tappeto | decorazione | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Zucca di Halloween | decorazione | 0.5 x 0.51 x 0.5 m | 13 |
 | <img src="../../objects/items/tumble-dryer/thumb.webp" width="48" alt=""> | `tumble-dryer` | Asciugatrice | elettrodomestico | 0.6 x 0.66 x 0.85 m | 5 |
 | <img src="../../objects/items/wine-cooler/thumb.webp" width="48" alt=""> | `wine-cooler` | Cantinetta frigo | elettrodomestico | 0.6 x 0.6 x 0.85 m | 8 |
 | <img src="../../objects/items/extractor-hood/thumb.webp" width="48" alt=""> | `extractor-hood` | Cappa | elettrodomestico | 0.6 x 0.5 x 2.43 m | 3 |

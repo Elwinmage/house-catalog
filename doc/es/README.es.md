@@ -435,7 +435,7 @@ Una foto o un dibujo propio puede sustituirlas.
 </details>
 
 <details>
-<summary><b>Objetos</b> (108)</summary>
+<summary><b>Objetos</b> (114)</summary>
 
 |  | Id | Objeto | Categoría | Anchura x profundidad x altura | Piezas |
 |---|---|---|---|---|---|
@@ -495,11 +495,17 @@ Una foto o un dibujo propio puede sustituirlas.
 | <img src="../../objects/items/unifi-g5-bullet/thumb.webp" width="48" alt=""> | `unifi-g5-bullet` | UniFi G5 Bullet | cámara | 0.09 x 0.24 x 0.13 m | 5 |
 | <img src="../../objects/items/video-doorbell/thumb.webp" width="48" alt=""> | `video-doorbell` | Videoportero | cámara | 0.05 x 0.03 x 0.13 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Alfombra | decoración | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Calabaza de Halloween | decoración | 0.5 x 0.51 x 0.5 m | 13 |
+| <img src="../../objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Cesta de huevos de Pascua | decoración | 0.52 x 0.5 x 0.52 m | 20 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Espejo de pie | decoración | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lámpara de mesa | decoración | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lámpara de pie | decoración | 0.4 x 0.4 x 1.68 m | 3 |
+| <img src="../../objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Muñeco de nieve | decoración | 1.45 x 0.86 x 1.77 m | 15 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano vertical | decoración | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Planta en maceta | decoración | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Regalos de Navidad | decoración | 0.93 x 0.72 x 0.49 m | 12 |
+| <img src="../../objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Reno luminoso | decoración | 0.71 x 1.32 x 1.83 m | 15 |
+| <img src="../../objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Árbol de Navidad | decoración | 1.54 x 1.5 x 2.32 m | 35 |
 | <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arcón congelador (grande) | electrodoméstico | 1.4 x 0.71 x 0.85 m | 5 |
 | <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arcón congelador (mediano) | electrodoméstico | 0.95 x 0.61 x 0.85 m | 5 |
 | <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arcón congelador (pequeño) | electrodoméstico | 0.55 x 0.58 x 0.85 m | 5 |

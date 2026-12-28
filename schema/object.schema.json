@@ -14,6 +14,10 @@
     },
     "icon": { "$ref": "common.schema.json#/$defs/icon" },
     "keywords": { "$ref": "common.schema.json#/$defs/keywords" },
+    "festive": {
+      "description": "Made for a feast: the view only shows the object while that feast lasts.",
+      "enum": ["christmas", "halloween", "easter"]
+    },
     "parts": {
       "description": "The solids of the object, in any order.",
       "type": "array",

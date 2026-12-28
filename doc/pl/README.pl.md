@@ -430,16 +430,22 @@ rysunkiem.
 </details>
 
 <details>
-<summary><b>Obiekty</b> (108)</summary>
+<summary><b>Obiekty</b> (114)</summary>
 
 |  | Id | Obiekt | Kategoria | Szerokość x głębokość x wysokość | Części |
 |---|---|---|---|---|---|
+| <img src="../../objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Bałwan | dekoracja | 1.45 x 0.86 x 1.77 m | 15 |
+| <img src="../../objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Choinka | dekoracja | 1.54 x 1.5 x 2.32 m | 35 |
+| <img src="../../objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Dynia na Halloween | dekoracja | 0.5 x 0.51 x 0.5 m | 13 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Dywan | dekoracja | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Koszyk z pisankami | dekoracja | 0.52 x 0.5 x 0.52 m | 20 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lampa podłogowa | dekoracja | 0.4 x 0.4 x 1.68 m | 3 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lampka nocna | dekoracja | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Lustro stojące | dekoracja | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Pianino | dekoracja | 1.5 x 0.6 x 1.25 m | 5 |
+| <img src="../../objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Prezenty świąteczne | dekoracja | 0.93 x 0.72 x 0.49 m | 12 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Roślina w doniczce | dekoracja | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Świecący renifer | dekoracja | 0.71 x 1.32 x 1.83 m | 15 |
 | <img src="../../objects/items/blink-outdoor-4/thumb.webp" width="48" alt=""> | `blink-outdoor-4` | Blink Outdoor 4 | kamera | 0.07 x 0.09 x 0.07 m | 4 |
 | <img src="../../objects/items/eufy-video-doorbell-e340/thumb.webp" width="48" alt=""> | `eufy-video-doorbell-e340` | eufy Video Doorbell E340 | kamera | 0.05 x 0.03 x 0.13 m | 3 |
 | <img src="../../objects/items/eufy-video-doorbell-s330/thumb.webp" width="48" alt=""> | `eufy-video-doorbell-s330` | eufy Video Doorbell S330 | kamera | 0.05 x 0.03 x 0.13 m | 3 |

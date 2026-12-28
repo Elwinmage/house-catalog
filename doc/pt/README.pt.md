@@ -436,7 +436,7 @@ fotografia ou um desenho seu pode substituí-las.
 </details>
 
 <details>
-<summary><b>Objetos</b> (108)</summary>
+<summary><b>Objetos</b> (114)</summary>
 
 |  | Id | Objeto | Categoria | Largura x profundidade x altura | Peças |
 |---|---|---|---|---|---|
@@ -495,12 +495,18 @@ fotografia ou um desenho seu pode substituí-las.
 | <img src="../../objects/items/unifi-g4-doorbell-pro/thumb.webp" width="48" alt=""> | `unifi-g4-doorbell-pro` | UniFi G4 Doorbell Pro | câmara | 0.05 x 0.03 x 0.13 m | 3 |
 | <img src="../../objects/items/unifi-g4-pro/thumb.webp" width="48" alt=""> | `unifi-g4-pro` | UniFi G4 Pro | câmara | 0.09 x 0.24 x 0.13 m | 5 |
 | <img src="../../objects/items/unifi-g5-bullet/thumb.webp" width="48" alt=""> | `unifi-g5-bullet` | UniFi G5 Bullet | câmara | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Abóbora de Halloween | decoração | 0.5 x 0.51 x 0.5 m | 13 |
+| <img src="../../objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Boneco de neve | decoração | 1.45 x 0.86 x 1.77 m | 15 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Candeeiro de mesa | decoração | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Candeeiro de pé | decoração | 0.4 x 0.4 x 1.68 m | 3 |
+| <img src="../../objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Cesto de ovos da Páscoa | decoração | 0.52 x 0.5 x 0.52 m | 20 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Espelho de pé | decoração | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano vertical de parede | decoração | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Planta em vaso | decoração | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Presentes de Natal | decoração | 0.93 x 0.72 x 0.49 m | 12 |
+| <img src="../../objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Rena luminosa | decoração | 0.71 x 1.32 x 1.83 m | 15 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tapete | decoração | 2 x 1.4 x 0.01 m | 2 |
+| <img src="../../objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Árvore de Natal | decoração | 1.54 x 1.5 x 2.32 m | 35 |
 | <img src="../../objects/items/chest-freezer-large/thumb.webp" width="48" alt=""> | `chest-freezer-large` | Arca congeladora (grande) | eletrodoméstico | 1.4 x 0.71 x 0.85 m | 5 |
 | <img src="../../objects/items/chest-freezer-medium/thumb.webp" width="48" alt=""> | `chest-freezer-medium` | Arca congeladora (média) | eletrodoméstico | 0.95 x 0.61 x 0.85 m | 5 |
 | <img src="../../objects/items/chest-freezer-small/thumb.webp" width="48" alt=""> | `chest-freezer-small` | Arca congeladora (pequena) | eletrodoméstico | 0.55 x 0.58 x 0.85 m | 5 |

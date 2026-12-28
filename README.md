@@ -433,7 +433,7 @@ own may replace them.
 </details>
 
 <details>
-<summary><b>Objects</b> (108)</summary>
+<summary><b>Objects</b> (114)</summary>
 
 |  | Id | Object | Category | Width x depth x height | Parts |
 |---|---|---|---|---|---|
@@ -502,9 +502,15 @@ own may replace them.
 | <img src="objects/items/unifi-g4-pro/thumb.webp" width="48" alt=""> | `unifi-g4-pro` | UniFi G4 Pro | camera | 0.09 x 0.24 x 0.13 m | 5 |
 | <img src="objects/items/unifi-g5-bullet/thumb.webp" width="48" alt=""> | `unifi-g5-bullet` | UniFi G5 Bullet | camera | 0.09 x 0.24 x 0.13 m | 5 |
 | <img src="objects/items/video-doorbell/thumb.webp" width="48" alt=""> | `video-doorbell` | Video doorbell | camera | 0.05 x 0.03 x 0.13 m | 3 |
+| <img src="objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Basket of Easter eggs | decoration | 0.52 x 0.5 x 0.52 m | 20 |
+| <img src="objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Christmas presents | decoration | 0.93 x 0.72 x 0.49 m | 12 |
+| <img src="objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Christmas tree | decoration | 1.54 x 1.5 x 2.32 m | 35 |
 | <img src="objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Floor lamp | decoration | 0.4 x 0.4 x 1.68 m | 3 |
+| <img src="objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Jack-o'-lantern | decoration | 0.5 x 0.51 x 0.5 m | 13 |
 | <img src="objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Potted plant | decoration | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Reindeer of light | decoration | 0.71 x 1.32 x 1.83 m | 15 |
 | <img src="objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Rug | decoration | 2 x 1.4 x 0.01 m | 2 |
+| <img src="objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Snowman | decoration | 1.45 x 0.86 x 1.77 m | 15 |
 | <img src="objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Standing mirror | decoration | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Table lamp | decoration | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Upright piano | decoration | 1.5 x 0.6 x 1.25 m | 5 |

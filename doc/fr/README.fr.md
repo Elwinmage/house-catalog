@@ -437,7 +437,7 @@ Une photo ou un dessin de votre main peut les remplacer.
 </details>
 
 <details>
-<summary><b>Objets</b> (108)</summary>
+<summary><b>Objets</b> (114)</summary>
 
 |  | Id | Objet | Catégorie | Largeur x profondeur x hauteur | Pièces |
 |---|---|---|---|---|---|
@@ -482,11 +482,17 @@ Une photo ou un dessin de votre main peut les remplacer.
 | <img src="../../objects/items/unifi-g4-doorbell-pro/thumb.webp" width="48" alt=""> | `unifi-g4-doorbell-pro` | UniFi G4 Doorbell Pro | caméra | 0.05 x 0.03 x 0.13 m | 3 |
 | <img src="../../objects/items/unifi-g4-pro/thumb.webp" width="48" alt=""> | `unifi-g4-pro` | UniFi G4 Pro | caméra | 0.09 x 0.24 x 0.13 m | 5 |
 | <img src="../../objects/items/unifi-g5-bullet/thumb.webp" width="48" alt=""> | `unifi-g5-bullet` | UniFi G5 Bullet | caméra | 0.09 x 0.24 x 0.13 m | 5 |
+| <img src="../../objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Bonhomme de neige | décoration | 1.45 x 0.86 x 1.77 m | 15 |
+| <img src="../../objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Cadeaux de Noël | décoration | 0.93 x 0.72 x 0.49 m | 12 |
+| <img src="../../objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Citrouille d’Halloween | décoration | 0.5 x 0.51 x 0.5 m | 13 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Lampadaire | décoration | 0.4 x 0.4 x 1.68 m | 3 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Lampe de chevet | décoration | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Miroir sur pied | décoration | 0.6 x 0.67 x 1.69 m | 3 |
+| <img src="../../objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Panier d’œufs de Pâques | décoration | 0.52 x 0.5 x 0.52 m | 20 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Piano droit | décoration | 1.5 x 0.6 x 1.25 m | 5 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Plante en pot | décoration | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Renne lumineux | décoration | 0.71 x 1.32 x 1.83 m | 15 |
+| <img src="../../objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Sapin de Noël | décoration | 1.54 x 1.5 x 2.32 m | 35 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Tapis | décoration | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/sun-lounger/thumb.webp" width="48" alt=""> | `sun-lounger` | Bain de soleil | jardin | 0.66 x 1.86 x 0.72 m | 6 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Barbecue | jardin | 0.91 x 0.5 x 1.17 m | 9 |

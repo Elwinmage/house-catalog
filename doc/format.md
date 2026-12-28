@@ -116,12 +116,13 @@ object is the box around its parts (`object_size` in
 [`client/house_catalog_rules.py`](../client/house_catalog_rules.py)); a
 renderer fitting an object to a piece of furniture of a plan scales that box.
 
-Two fields of an object say more than its look:
+Three fields of an object say more than its look:
 
 | Field | Meaning |
 |---|---|
 | `camera` | Only for the category `camera` (and required there): what it sees. `hfov` and `vfov` its angles of view in degrees (360: all around), `range` how far it sees in metres (the night vision its maker gives), `mount` `wall` (its back on the wall, the default) or `ceiling` (hanging under it). `brand` and `models` (the names its maker gives the device, `RLC-810A`) let the view find the entry from the device Home Assistant knows: models need a brand, the longest match wins. The card draws the camera with these parts, and its field of view in front of it. |
 | `cold` | Only for an appliance: a fridge or a freezer. `max`, the highest temperature it should keep in °C (a fridge 8, a freezer -15): the view raises an alarm above it, and when its door stays open. |
+| `festive` | The object is made for a feast: `christmas`, `halloween` or `easter`. Once placed, the view only shows it while that feast lasts (its dates are set in the card), and all the time while the objects are being arranged. |
 
 A camera is drawn on a wall with its back on it: its parts stand on the ground
 in the frame of the object like any other, the view lifts them so that their

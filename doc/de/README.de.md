@@ -438,18 +438,24 @@ Höhe, mit seinen Pfosten. Ein eigenes Foto oder eine eigene Zeichnung kann sie 
 </details>
 
 <details>
-<summary><b>Objekte</b> (108)</summary>
+<summary><b>Objekte</b> (114)</summary>
 
 |  | ID | Objekt | Kategorie | Breite x Tiefe x Höhe | Teile |
 |---|---|---|---|---|---|
 | <img src="../../objects/items/double-bed/thumb.webp" width="48" alt=""> | `double-bed` | Doppelbett | Bett | 1.66 x 2.1 x 0.9 m | 6 |
 | <img src="../../objects/items/single-bed/thumb.webp" width="48" alt=""> | `single-bed` | Einzelbett | Bett | 0.96 x 2.1 x 0.9 m | 5 |
+| <img src="../../objects/items/jack-o-lantern/thumb.webp" width="48" alt=""> | `jack-o-lantern` | Halloween-Kürbis | Dekoration | 0.5 x 0.51 x 0.5 m | 13 |
 | <img src="../../objects/items/piano/thumb.webp" width="48" alt=""> | `piano` | Klavier | Dekoration | 1.5 x 0.6 x 1.25 m | 5 |
+| <img src="../../objects/items/light-reindeer/thumb.webp" width="48" alt=""> | `light-reindeer` | Leuchtrentier | Dekoration | 0.71 x 1.32 x 1.83 m | 15 |
+| <img src="../../objects/items/easter-basket/thumb.webp" width="48" alt=""> | `easter-basket` | Osterkorb | Dekoration | 0.52 x 0.5 x 0.52 m | 20 |
+| <img src="../../objects/items/snowman/thumb.webp" width="48" alt=""> | `snowman` | Schneemann | Dekoration | 1.45 x 0.86 x 1.77 m | 15 |
 | <img src="../../objects/items/mirror/thumb.webp" width="48" alt=""> | `mirror` | Standspiegel | Dekoration | 0.6 x 0.67 x 1.69 m | 3 |
 | <img src="../../objects/items/floor-lamp/thumb.webp" width="48" alt=""> | `floor-lamp` | Stehlampe | Dekoration | 0.4 x 0.4 x 1.68 m | 3 |
 | <img src="../../objects/items/rug/thumb.webp" width="48" alt=""> | `rug` | Teppich | Dekoration | 2 x 1.4 x 0.01 m | 2 |
 | <img src="../../objects/items/table-lamp/thumb.webp" width="48" alt=""> | `table-lamp` | Tischlampe | Dekoration | 0.28 x 0.28 x 0.5 m | 4 |
 | <img src="../../objects/items/plant-pot/thumb.webp" width="48" alt=""> | `plant-pot` | Topfpflanze | Dekoration | 0.62 x 0.62 x 1.18 m | 3 |
+| <img src="../../objects/items/christmas-tree/thumb.webp" width="48" alt=""> | `christmas-tree` | Weihnachtsbaum | Dekoration | 1.54 x 1.5 x 2.32 m | 35 |
+| <img src="../../objects/items/christmas-presents/thumb.webp" width="48" alt=""> | `christmas-presents` | Weihnachtsgeschenke | Dekoration | 0.93 x 0.72 x 0.49 m | 12 |
 | <img src="../../objects/items/garden-chair/thumb.webp" width="48" alt=""> | `garden-chair` | Gartenstuhl | Garten | 0.5 x 0.5 x 0.89 m | 8 |
 | <img src="../../objects/items/garden-table/thumb.webp" width="48" alt=""> | `garden-table` | Gartentisch | Garten | 1.5 x 0.9 x 0.74 m | 5 |
 | <img src="../../objects/items/barbecue/thumb.webp" width="48" alt=""> | `barbecue` | Grill | Garten | 0.91 x 0.5 x 1.17 m | 9 |
